@@ -4,7 +4,7 @@
 
 **Pick a task, find the right open-source video / animation tool.**
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) ![tools](https://img.shields.io/badge/tools-98-blue) ![license](https://img.shields.io/badge/data-CC0--1.0-lightgrey) ![updated](https://img.shields.io/badge/updated-2026--12--07-green) [![awesome-hub-gh](https://img.shields.io/badge/family-awesome--hub--gh-purple)](https://github.com/romanticamaj/awesome-hub-gh)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) ![tools](https://img.shields.io/badge/tools-114-blue) ![license](https://img.shields.io/badge/data-CC0--1.0-lightgrey) ![updated](https://img.shields.io/badge/updated-2026--12--07-green) [![awesome-hub-gh](https://img.shields.io/badge/family-awesome--hub--gh-purple)](https://github.com/romanticamaj/awesome-hub-gh)
 
 [繁體中文](README.zh-TW.md)
 
@@ -44,17 +44,17 @@ A **task-indexed, machine-readable** map of open-source tools. Every entry is ve
 ## I want to…
 
 - **Planning** — [Storyboard / scene sketch](#task-plan-storyboard) (2)
-- **Editing** — [Jump cut / silence removal](#task-edit-jump-cut) (2) · [Trim & concat](#task-edit-trim-concat) (7) · [Reframe to 9:16](#task-edit-reframe) (1) · [Highlight / clip extraction](#task-edit-highlight) (1)
-- **Captions** — [Speech-to-text](#task-captions-asr) (14) · [Word-level timestamps](#task-captions-word-timing) (2) · [Styled burn-in captions](#task-captions-burn-in) (1) · [Subtitle translation](#task-captions-translate) (3)
-- **Audio** — [Sound effects](#task-audio-sfx) (4) · [Denoise / enhance](#task-audio-denoise) (2) · [Loudness / mastering](#task-audio-loudness) (2) · [Vocal / stem separation](#task-audio-separation) (3)
-- **Motion graphics** — [Programmatic video (code→video)](#task-motion-code-video) (14) · [Web animation libraries (timelines](#task-motion-web-animation) (5) · [Keyframe / timeline editor](#task-motion-keyframe-editor) (1) · [Vector / Lottie animation](#task-motion-vector-lottie) (2) · [Hand-drawn / painted 2D](#task-motion-hand-drawn) (3) · [Kinetic typography](#task-motion-kinetic-type) (1) · [Explainer / math animation](#task-motion-explainer) (1) · [Audio-reactive visuals](#task-motion-audio-reactive) (2)
-- **3D** — [Web 3D (browser)](#task-3d-web) (3) · [Blender automation](#task-3d-blender) (2) · [Headless 3D / VFX engines for agents](#task-3d-engine) (1)
-- **AI generation** — [Text to video](#task-gen-text-to-video) (5) · [Image to video](#task-gen-image-to-video) (3) · [Talking avatar / lip-sync](#task-gen-avatar) (2) · [Generation workflow / node graph](#task-gen-workflow) (2)
+- **Editing** — [Jump cut / silence removal](#task-edit-jump-cut) (2) · [Trim & concat](#task-edit-trim-concat) (8) · [Reframe to 9:16](#task-edit-reframe) (1) · [Highlight / clip extraction](#task-edit-highlight) (2)
+- **Captions** — [Speech-to-text](#task-captions-asr) (18) · [Word-level timestamps](#task-captions-word-timing) (2) · [Styled burn-in captions](#task-captions-burn-in) (1) · [Subtitle translation](#task-captions-translate) (3)
+- **Audio** — [Sound effects](#task-audio-sfx) (4) · [Denoise / enhance](#task-audio-denoise) (3) · [Loudness / mastering](#task-audio-loudness) (2) · [Vocal / stem separation](#task-audio-separation) (3)
+- **Motion graphics** — [Programmatic video (code→video)](#task-motion-code-video) (19) · [Web animation libraries (timelines](#task-motion-web-animation) (5) · [Keyframe / timeline editor](#task-motion-keyframe-editor) (1) · [Vector / Lottie animation](#task-motion-vector-lottie) (2) · [Hand-drawn / painted 2D](#task-motion-hand-drawn) (3) · [Kinetic typography](#task-motion-kinetic-type) (1) · [Explainer / math animation](#task-motion-explainer) (2) · [Audio-reactive visuals](#task-motion-audio-reactive) (2)
+- **3D** — [Web 3D (browser)](#task-3d-web) (3) · [Blender automation](#task-3d-blender) (3) · [Headless 3D / VFX engines for agents](#task-3d-engine) (1)
+- **AI generation** — [Text to video](#task-gen-text-to-video) (6) · [Image to video](#task-gen-image-to-video) (3) · [Talking avatar / lip-sync](#task-gen-avatar) (2) · [Generation workflow / node graph](#task-gen-workflow) (2)
 - **Effects & enhancement** — [Upscale / restore](#task-fx-upscale) (2) · [Background removal](#task-fx-matting) (2) · [Face swap / face manipulation](#task-fx-face-swap) (1)
 - **Design & taste** — [Anti-"AI look" design](#task-design-anti-slop) (2) · [Motion design principles](#task-design-motion-principles) (1) · [AI design workspace](#task-design-workspace) (1)
 - **Styles** — [Style packs / prompt libraries](#task-style-library) (5)
 - **Render & encode** — [HTML → MP4](#task-render-html-to-video) (2) · [Code framework render](#task-render-code-to-video) (1) · [Encode / convert](#task-render-encode) (2)
-- **Analysis** — [Scene detection](#task-analysis-scene-detect) (1)
+- **Analysis** — [Scene detection](#task-analysis-scene-detect) (2)
 - **End-to-end pipelines** — [Short-form / talking-head auto pipeline](#task-pipeline-short-form) (5) · [Agentic long-form / film production](#task-pipeline-film) (4)
 - **Assets** — [Media download](#task-asset-download) (1)
 - **Meta** — [Other curated lists](#task-meta-collection) (2)
@@ -110,6 +110,7 @@ From a raw 1–3 min talking-head take to a captioned 9:16 short — the maintai
 | [FFmpeg](https://github.com/FFmpeg/FFmpeg) | CLI | 68.4k | 🟡 | ⌨️📚 | Universal audio/video encode, decode, filter and mux toolkit |
 | [video-use](https://github.com/browser-use/video-use) | skill | 31.7k | 🟢 | 🤖 | Edit videos with coding agents |
 | [MoviePy](https://github.com/Zulko/moviepy) 🏠 | library | 15.2k | 🟢 | 📚 | Video editing with Python (cut, concat, titles, compositing) |
+| [davinci-resolve-mcp](https://github.com/samuelgursky/davinci-resolve-mcp) | MCP | 4.8k | 🟢 | 🔌 | MCP server for DaVinci Resolve Studio enabling Claude, Cursor, and other agents to control timelines, clips, and color workflows directly. |
 | [OpenChatCut](https://github.com/0xsline/OpenChatCut) | app | 3.4k | 🟡 | 🔌 | Open-source, local-first conversational AI video editor with a professional multi-track timeline, Agent Skills, MCP integration, and Remotion rendering. |
 | [agent-plugin](https://github.com/ChatCut-Inc/agent-plugin) | MCP | 1.1k | 🟢 | 🤖🔌 | AI video editor for agents. ChatCut plugin and MCP server for Codex, ChatGPT, Claude Code, Cursor, Grok, Gemini CLI, WorkBuddy, Doubao Work and Qwen Work: edit your own footage by chatting, add captio |
 
@@ -125,6 +126,7 @@ From a raw 1–3 min talking-head take to a captioned 9:16 short — the maintai
 
 | Tool | Kind | ⭐ | License | Agent | What it does |
 |---|---|--:|:-:|:-:|---|
+| [AutoClip](https://github.com/zhouxiaoka/autoclip) | app | 24.4k | 🟢 | 🔌 | Local-first open-source OpusClip alternative with MCP server: turns long videos and podcasts into captioned short clips with titles and hooks. |
 | [AI-Youtube-Shorts-Generator](https://github.com/Anil-matcha/AI-Youtube-Shorts-Generator) 🏠 | app | 6.6k | 🟢 | ⌨️ | Long videos → 9:16 shorts: LLM highlight detection, Whisper, auto vertical crop |
 
 <a id="task-captions"></a>
@@ -142,10 +144,14 @@ From a raw 1–3 min talking-head take to a captioned 9:16 short — the maintai
 | [Buzz](https://github.com/chidiwilliams/buzz) 🏠 | app | 23.2k | 🟢 | — | Offline desktop transcription & translation powered by Whisper |
 | [VideoCaptioner 卡卡字幕助手](https://github.com/WEIFENG2333/VideoCaptioner) 🏠 | app | 16.7k | 🟡 | 🤖 | LLM-powered subtitle assistant: transcribe, segment, correct, translate, burn in |
 | [FluidVoice](https://github.com/altic-dev/FluidVoice) | app | 13.4k | 🟡 | — | Fastest and only macOS Dictation app with on-device STT and custom trained AI enhancement model. Windows, iOS testflight!  Android, Linux waitlist open! A local Wispr Flow alternative. Follow https:// |
+| [Hex](https://github.com/anomalyco/hex) | app | 11.0k | 🟢 | — | Cross-platform local voice dictation app (macOS, Windows, Linux): hold a hotkey to speak and paste, with Traditional Chinese UI support. |
 | [AutoCut](https://github.com/mli/autocut) 🏠 | CLI | 7.9k | 🟢 | ⌨️ | Edit video by editing its transcript in a text editor |
+| [Cicada (知了)](https://github.com/wquguru/cicada) | app | 4.7k | 🟢 | — | Free open-source live bilingual subtitles, simultaneous interpretation, and AI meeting notes from system audio across macOS, Windows, Linux, and Android. |
 | [flycut-caption](https://github.com/x007xyz/flycut-caption) | library | 1.8k | ⚪ | 📚 | A complete video subtitle editing React component with AI-powered speech recognition and visual editing capabilities. |
 | [Fun-ASR](https://github.com/QwenAudio/Fun-ASR) | model | 1.6k | 🟢 | 📚 | Fun-ASR speech recognition models, with native Hugging Face Transformers support for Fun-ASR-Nano and separate FunASR, vLLM and llama.cpp deployment paths. |
 | [FireRedASR2S](https://github.com/FireRedTeam/FireRedASR2S) | model | 750 | 🟢 | 📚 | A SOTA Industrial-Grade All-in-One ASR system with ASR, VAD, LID, and Punc modules. FireRedASR2 supports Chinese (Mandarin, 20+ dialects/accents), English, code-switching, and both speech and singing  |
+| [BlackBear-ASR (黑熊)](https://github.com/OpenFormosa/blackbear-asr) | model | 39 | 🟢 | ⌨️📚 | Open-source streaming ASR model that recognizes both Taiwanese Mandarin and Taiwanese Hokkien (Taigi) in a single model. |
+| [ListenMiao](https://github.com/Scorpio-meow/ListenMiao) | app | 5 | 🟢 | 🤖🔌⌨️ | Local subtitle and transcription tool powered by Breeze ASR 25/26 for Taiwanese Mandarin, code-switching, and Taiwanese Hokkien, with diarization, SRT export, CLI, MCP, and Agent Skill. |
 | [Breeze ASR 25](https://huggingface.co/MediaTek-Research/Breeze-ASR-25) 🏠 | model | 🤗 | 🟢 | 📚 | MediaTek Research ASR fine-tuned from Whisper large-v2 for Taiwanese Mandarin & code-switching |
 | [asr-crosscheck](https://github.com/romanticamaj/asr-crosscheck) 🏠 | CLI | 0 | 🟢 | ⌨️ | Cross-model transcription for recordings a single ASR pass can't handle — flags only the segments a human needs to review |
 | [haoji](https://github.com/romanticamaj/haoji) 🏠 | app | 0 | 🟢 | — | 好記 — account-free Traditional-Chinese meeting recorder. iOS/Android app + self-hosted GPU backend (Breeze ASR, pyannote, Ollama) with a web control console. |
@@ -193,6 +199,7 @@ From a raw 1–3 min talking-head take to a captioned 9:16 short — the maintai
 | Tool | Kind | ⭐ | License | Agent | What it does |
 |---|---|--:|:-:|:-:|---|
 | [DeepFilterNet](https://github.com/Rikorose/DeepFilterNet) 🏠 | model | 5.1k | 🟢 | ⌨️📚 | Real-time noise suppression using deep filtering |
+| [Inworld Voice Isolator](https://github.com/inworld-ai/voice-isolator) | model | 713 | 🟢 | 📚 | Apache-2.0 48 kHz voice isolation models (64M offline and 58M real-time) for separating clean speech from background noise and mixed audio. |
 | [openaudiofix](https://github.com/romanticamaj/openaudiofix) 🏠 | app | 0 | 🟢 | — | Repair damaged recordings on your own computer: rebuild clipped peaks, fix dropouts, remove noise, keep only speech. Samples outside repairs stay bit-exact. |
 
 <a id="task-audio-loudness"></a>
@@ -229,11 +236,16 @@ From a raw 1–3 min talking-head take to a captioned 9:16 short — the maintai
 | [Motion Canvas](https://github.com/motion-canvas/motion-canvas) | framework | 20.6k | 🟢 | 📚 | Visualize ideas with code — animated explainers in TypeScript with an editor |
 | [openmotion](https://github.com/nexu-io/openmotion) | app | 17.5k | 🟢 | 🤖 | The open-source Claude Motion & CapCut alternative. Turn a reference video into editable motion graphics with your brand kit. Export MP4s for YouTube, YouTube Shorts, Instagram Reels, and TikTok. A fu |
 | [Remotion Agent Skills](https://github.com/remotion-dev/skills) | skill | 8.4k | ⚪ | 🤖 | Official Remotion agent skills (best practices for Remotion projects) |
+| [claude-animated-shorts](https://github.com/mromidev/claude-animated-shorts) | skill | 7.2k | 🟢 | 🤖 | Claude skill for local 55–70s vertical animated story shorts (2D characters in a 3D world) built with Three.js and Remotion. |
 | [mg-styles-15](https://github.com/Vincentwei1021/mg-styles-15) | style pack | 4.1k | 🟢 | — | 15 motion-design styles, each a film coded by an LLM from one prompt, with prompts and full source |
+| [huashu-motion](https://github.com/alchaincyf/huashu-motion) | skill | 3.8k | 🟢 | 🤖 | Agent skill for commercial-grade product launch films: composes music and supports point-at-the-frame editing with your coding agent. |
+| [CineCode](https://github.com/sarpstar/cinecode) | skill | 3.5k | 🟢 | 🤖 | Code-driven filmmaking skill for Claude Code and Cursor: writes the script, generates every frame in code, designs sound, and exports MP4. |
 | [fframes](https://github.com/dmtrKovalenko/fframes) | framework | 3.2k | 🟢 | 📚 | programmatic video rendering framework that is actually fast |
+| [claude-animation-skills](https://github.com/artemnovitckii/claude-animation-skills) | skill | 3.1k | 🟢 | 🤖 | 16 Claude Code skills for making animated Reels with no footage needed: 3D cartoon explainers, stick figures, 3D map routes, exploded views, charts, and more. |
 | [Cinetic](https://github.com/Leonxlnx/cinetic) 🎯 | skill | 2.9k | 🟢 | 🤖🧩 | Motion design skill for coding agents (v3): give it a brief for a launch film, feature demo, product update or explainer, and Cinetic Studio helps the agent write the script, animate original artwork, cut to music and sound effects, and check the export. Delivers the film plus editable source. Default 1920×1080 at 60 fps. Also ships the older Cinetic 2 Remotion kit for existing projects. Studio tools need Python 3.10+ and FFmpeg; the Remotion kit needs Node 22+ and ffmpeg 6+. |
 | [motion-skills](https://github.com/iart-ai/motion-skills) | skill | 2.4k | 🟢 | 🤖🔌 | 56 open-source skills that teach your AI coding agent to make motion graphics, animation & video — kinetic typography, data-viz, explainers, TikTok/Reels, WebGL, Manim. 19 installable packs. By iart.a |
 | [anidoodle](https://github.com/alexgreensh/anidoodle) | skill | 2.3k | 🟢 | 🤖🧩 | Agent plugin/skills: art & animation written as code (loops, illustrations, launch videos), deterministic renders |
+| [LumReels](https://github.com/lumtekvn/lumreels) | skill | 902 | 🟢 | 🤖⌨️ | Text-to-vertical-video tool in 160+ styles: AI codes each HTML/SVG/WebGL scene and renders 9:16 1080×1920 MP4s. |
 
 <a id="task-motion-web-animation"></a>
 #### Web animation libraries (timelines
@@ -283,6 +295,7 @@ From a raw 1–3 min talking-head take to a captioned 9:16 short — the maintai
 | Tool | Kind | ⭐ | License | Agent | What it does |
 |---|---|--:|:-:|:-:|---|
 | [Motion Canvas](https://github.com/motion-canvas/motion-canvas) | framework | 20.6k | 🟢 | 📚 | Visualize ideas with code — animated explainers in TypeScript with an editor |
+| [explainer-video](https://github.com/doorlessai/explainer-video) | skill | 3.2k | 🟢 | 🤖 | Agent skill that generates 1080p explainer videos from a prompt using 132 Three.js, WebGL, and Canvas templates across 100+ YouTube animation styles (Vox, Kurzgesagt, etc.). |
 
 <a id="task-motion-audio-reactive"></a>
 #### Audio-reactive visuals
@@ -310,6 +323,7 @@ From a raw 1–3 min talking-head take to a captioned 9:16 short — the maintai
 | Tool | Kind | ⭐ | License | Agent | What it does |
 |---|---|--:|:-:|:-:|---|
 | [Blender MCP](https://github.com/ahujasid/mcp-for-blender) | MCP | 36.3k | 🟠 | 🔌🧩 | Community MCP server + add-on to control Blender with any LLM |
+| [blender-skills](https://github.com/EL4CTEO/blender-skills) | skill | 6.6k | 🟢 | 🤖 | Professional Blender 5.x workflows (modeling, UV, PBR, baking, rigging, animation, export, QA) packaged as Agent Skills for Claude Code, Codex, Gemini CLI, and Cursor. |
 | [blender-claymation-skill](https://github.com/angrypenguinpng/blender-claymation-skill) | skill | 40 | 🟢 | 🤖 | Claude skill: stop-motion claymation films in Blender from one prompt |
 
 <a id="task-3d-engine"></a>
@@ -331,6 +345,7 @@ From a raw 1–3 min talking-head take to a captioned 9:16 short — the maintai
 | [Wan 2.2](https://github.com/Wan-Video/Wan2.2) 🏠 | model | 19.0k | 🟢 | ⌨️ | Open large-scale video generation models — major upgrade of Wan2.1 |
 | [HunyuanVideo](https://github.com/Tencent-Hunyuan/HunyuanVideo) | model | 12.8k | 🟠¹ | ⌨️ | Tencent's systematic framework for large video generation models |
 | [LTX-2 / LTX-2.5](https://github.com/Lightricks/LTX-2) 🏠 | model | 10.4k | 🟢 | ⌨️📚 | Python inference + LoRA trainer for the LTX-2 audio–video model (hosts LTX-2.5) |
+| [FreeVideo](https://github.com/FlashML-org/FreeVideo) | app | 6.4k | 🟢 | — | Local desktop app for AI video generation running MiniMax H3 in as little as 8 GB VRAM + 16 GB RAM. |
 | [FastVideo](https://github.com/hao-ai-lab/FastVideo) | framework | 4.9k | 🟢 | 📚 | A unified inference and post-training framework for accelerated video generation. |
 
 <a id="task-gen-image-to-video"></a>
@@ -458,6 +473,7 @@ From a raw 1–3 min talking-head take to a captioned 9:16 short — the maintai
 | Tool | Kind | ⭐ | License | Agent | What it does |
 |---|---|--:|:-:|:-:|---|
 | [PySceneDetect](https://github.com/Breakthrough/PySceneDetect) 🏠 | CLI | 5.7k | 🟢 | ⌨️📚 | Scene cut / transition detection CLI and Python library |
+| [Clipy](https://github.com/clipy-recorder/clipy) | app | 4.0k | 🟢 | — | Open-source, AI-native screen recorder designed so coding agents can understand your screen recordings and voice narration; ships a Claude Code watch plugin. |
 
 <a id="task-pipeline"></a>
 ### End-to-end pipelines

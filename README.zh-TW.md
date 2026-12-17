@@ -4,7 +4,7 @@
 
 **依任務找到對的開源影片／動畫工具**
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) ![tools](https://img.shields.io/badge/tools-98-blue) ![license](https://img.shields.io/badge/data-CC0--1.0-lightgrey) ![updated](https://img.shields.io/badge/更新-2026--12--07-green) [![awesome-hub-gh](https://img.shields.io/badge/family-awesome--hub--gh-purple)](https://github.com/romanticamaj/awesome-hub-gh)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) ![tools](https://img.shields.io/badge/tools-114-blue) ![license](https://img.shields.io/badge/data-CC0--1.0-lightgrey) ![updated](https://img.shields.io/badge/更新-2026--12--07-green) [![awesome-hub-gh](https://img.shields.io/badge/family-awesome--hub--gh-purple)](https://github.com/romanticamaj/awesome-hub-gh)
 
 [English](README.md)
 
@@ -44,17 +44,17 @@
 ## 我想要…
 
 - **企劃** — [分鏡草圖](#task-plan-storyboard) (2)
-- **剪輯** — [跳剪／去停頓](#task-edit-jump-cut) (2) · [裁切與拼接](#task-edit-trim-concat) (7) · [直式重構圖](#task-edit-reframe) (1) · [精華切片](#task-edit-highlight) (1)
-- **字幕** — [語音辨識](#task-captions-asr) (14) · [逐字時間軸](#task-captions-word-timing) (2) · [燒錄動態字幕](#task-captions-burn-in) (1) · [字幕翻譯](#task-captions-translate) (3)
-- **音訊** — [音效](#task-audio-sfx) (4) · [降噪／人聲增強](#task-audio-denoise) (2) · [響度標準化](#task-audio-loudness) (2) · [人聲／分軌分離](#task-audio-separation) (3)
-- **動態圖像** — [程式化影片](#task-motion-code-video) (14) · [網頁動畫函式庫](#task-motion-web-animation) (5) · [關鍵影格編輯器](#task-motion-keyframe-editor) (1) · [向量／Lottie 動畫](#task-motion-vector-lottie) (2) · [手繪 2D 動畫](#task-motion-hand-drawn) (3) · [動態文字](#task-motion-kinetic-type) (1) · [解說／數學動畫](#task-motion-explainer) (1) · [聲音驅動視覺](#task-motion-audio-reactive) (2)
-- **3D** — [網頁 3D](#task-3d-web) (3) · [Blender 自動化](#task-3d-blender) (2) · [給 agent 用的無頭 3D／特效引擎](#task-3d-engine) (1)
-- **AI 生成** — [文字生影片](#task-gen-text-to-video) (5) · [圖片生影片](#task-gen-image-to-video) (3) · [數位人／對嘴](#task-gen-avatar) (2) · [生成工作流（節點）](#task-gen-workflow) (2)
+- **剪輯** — [跳剪／去停頓](#task-edit-jump-cut) (2) · [裁切與拼接](#task-edit-trim-concat) (8) · [直式重構圖](#task-edit-reframe) (1) · [精華切片](#task-edit-highlight) (2)
+- **字幕** — [語音辨識](#task-captions-asr) (18) · [逐字時間軸](#task-captions-word-timing) (2) · [燒錄動態字幕](#task-captions-burn-in) (1) · [字幕翻譯](#task-captions-translate) (3)
+- **音訊** — [音效](#task-audio-sfx) (4) · [降噪／人聲增強](#task-audio-denoise) (3) · [響度標準化](#task-audio-loudness) (2) · [人聲／分軌分離](#task-audio-separation) (3)
+- **動態圖像** — [程式化影片](#task-motion-code-video) (19) · [網頁動畫函式庫](#task-motion-web-animation) (5) · [關鍵影格編輯器](#task-motion-keyframe-editor) (1) · [向量／Lottie 動畫](#task-motion-vector-lottie) (2) · [手繪 2D 動畫](#task-motion-hand-drawn) (3) · [動態文字](#task-motion-kinetic-type) (1) · [解說／數學動畫](#task-motion-explainer) (2) · [聲音驅動視覺](#task-motion-audio-reactive) (2)
+- **3D** — [網頁 3D](#task-3d-web) (3) · [Blender 自動化](#task-3d-blender) (3) · [給 agent 用的無頭 3D／特效引擎](#task-3d-engine) (1)
+- **AI 生成** — [文字生影片](#task-gen-text-to-video) (6) · [圖片生影片](#task-gen-image-to-video) (3) · [數位人／對嘴](#task-gen-avatar) (2) · [生成工作流（節點）](#task-gen-workflow) (2)
 - **特效與畫質** — [超解析／修復](#task-fx-upscale) (2) · [去背](#task-fx-matting) (2) · [換臉／臉部編修](#task-fx-face-swap) (1)
 - **設計與質感** — [去 AI 味](#task-design-anti-slop) (2) · [動態設計原則](#task-design-motion-principles) (1) · [AI 設計工作區](#task-design-workspace) (1)
 - **風格** — [風格包／提示詞庫](#task-style-library) (5)
 - **算圖與轉檔** — [HTML 轉影片](#task-render-html-to-video) (2) · [程式框架算圖](#task-render-code-to-video) (1) · [編碼轉檔](#task-render-encode) (2)
-- **影片分析** — [場景偵測](#task-analysis-scene-detect) (1)
+- **影片分析** — [場景偵測](#task-analysis-scene-detect) (2)
 - **一條龍流程** — [短影音／口播自動化](#task-pipeline-short-form) (5) · [Agent 化長片／影視製作流程](#task-pipeline-film) (4)
 - **素材** — [影音下載](#task-asset-download) (1)
 - **其他清單** — [其他精選清單](#task-meta-collection) (2)
@@ -110,6 +110,7 @@
 | [FFmpeg](https://github.com/FFmpeg/FFmpeg) | CLI | 68.4k | 🟡 | ⌨️📚 | 影音轉檔、剪接、濾鏡的萬用工具 |
 | [video-use](https://github.com/browser-use/video-use) | skill | 31.7k | 🟢 | 🤖 | 讓寫程式的 agent 幫你剪影片（browser-use 出品） |
 | [MoviePy](https://github.com/Zulko/moviepy) 🏠 | 函式庫 | 15.2k | 🟢 | 📚 | 用 Python 剪片（剪接、字卡、合成） |
+| [davinci-resolve-mcp](https://github.com/samuelgursky/davinci-resolve-mcp) | MCP | 4.8k | 🟢 | 🔌 | DaVinci Resolve Studio 的 MCP server，讓 Claude／Cursor 等 agent 直接操控剪輯時間軸與調色流程 |
 | [OpenChatCut](https://github.com/0xsline/OpenChatCut) | 應用程式 | 3.4k | 🟡 | 🔌 | 開源、本機優先的對話式 AI 剪輯器，有專業多軌時間軸、Agent Skills、MCP 與 Remotion 算圖 |
 | [agent-plugin](https://github.com/ChatCut-Inc/agent-plugin) | MCP | 1.1k | 🟢 | 🤖🔌 | 給 agent 用的 AI 剪輯器：ChatCut 外掛與 MCP 伺服器，支援 Codex、Claude Code、Cursor、Gemini CLI 等 |
 
@@ -125,6 +126,7 @@
 
 | 工具 | 類型 | ⭐ | 授權 | Agent | 用途 |
 |---|---|--:|:-:|:-:|---|
+| [AutoClip](https://github.com/zhouxiaoka/autoclip) | 應用程式 | 24.4k | 🟢 | 🔌 | 開源本機優先的 OpusClip 替代品（附 MCP server）：把長片與 podcast 自動剪成帶字幕短影音，附封面與發佈文案 |
 | [AI-Youtube-Shorts-Generator](https://github.com/Anil-matcha/AI-Youtube-Shorts-Generator) 🏠 | 應用程式 | 6.6k | 🟢 | ⌨️ | 長片轉 9:16 短影音：LLM 挑精華、Whisper 字幕、自動直式裁切 |
 
 <a id="task-captions"></a>
@@ -142,10 +144,14 @@
 | [Buzz](https://github.com/chidiwilliams/buzz) 🏠 | 應用程式 | 23.2k | 🟢 | — | 離線桌面版語音轉文字與翻譯（Whisper） |
 | [VideoCaptioner 卡卡字幕助手](https://github.com/WEIFENG2333/VideoCaptioner) 🏠 | 應用程式 | 16.7k | 🟡 | 🤖 | 以 LLM 做字幕：辨識、斷句、校正、翻譯、燒錄 |
 | [FluidVoice](https://github.com/altic-dev/FluidVoice) | 應用程式 | 13.4k | 🟡 | — | macOS 聽寫 app，裝置端語音辨識加自訂 AI 潤飾 |
+| [Hex](https://github.com/anomalyco/hex) | 應用程式 | 11.0k | 🟢 | — | 跨平台本機語音輸入工具（按住快捷鍵說話即貼上），介面支援繁體中文 |
 | [AutoCut](https://github.com/mli/autocut) 🏠 | CLI | 7.9k | 🟢 | ⌨️ | 用文字編輯器剪影片（改逐字稿＝剪片） |
+| [Cicada (知了)](https://github.com/wquguru/cicada) | 應用程式 | 4.7k | 🟢 | — | 知了 Cicada：直接監聽系統音訊，替任何會議或直播提供即時雙語字幕、同步口譯與 AI 會議紀要 |
 | [flycut-caption](https://github.com/x007xyz/flycut-caption) | 函式庫 | 1.8k | ⚪ | 📚 | 完整的影片字幕編輯 React 元件，內建 AI 語音辨識與視覺化編輯 |
 | [Fun-ASR](https://github.com/QwenAudio/Fun-ASR) | 模型 | 1.6k | 🟢 | 📚 | Fun-ASR 語音辨識模型，原生支援 Hugging Face Transformers，也能用 FunASR、vLLM、llama.cpp 部署 |
 | [FireRedASR2S](https://github.com/FireRedTeam/FireRedASR2S) | 模型 | 750 | 🟢 | 📚 | 工業級一體化語音辨識系統：ASR、VAD、語言辨識與標點；支援普通話與 20 多種方言、英文與中英夾雜 |
+| [BlackBear-ASR (黑熊)](https://github.com/OpenFormosa/blackbear-asr) | 模型 | 39 | 🟢 | ⌨️📚 | OpenFormosa 黑熊 ASR：單一模型同時聽得懂台灣華語與台語的開源串流語音辨識 |
+| [ListenMiao](https://github.com/Scorpio-meow/ListenMiao) | 應用程式 | 5 | 🟢 | 🤖🔌⌨️ | 用 Breeze ASR 25／26 在本機把錄音與影片轉成字幕，支援台灣華語、中英夾雜與台語，附講者分離、SRT 匯出、MCP 與 Agent Skill |
 | [Breeze ASR 25](https://huggingface.co/MediaTek-Research/Breeze-ASR-25) 🏠 | 模型 | 🤗 | 🟢 | 📚 | 聯發科創新基地的語音辨識模型（Whisper large-v2 微調，強化台灣華語與中英夾雜） |
 | [asr-crosscheck](https://github.com/romanticamaj/asr-crosscheck) 🏠 | CLI | 0 | 🟢 | ⌨️ | 單次 ASR 搞不定的錄音，用多個模型交叉轉錄，只標出需要人工檢查的片段 |
 | [haoji](https://github.com/romanticamaj/haoji) 🏠 | 應用程式 | 0 | 🟢 | — | 好記：免帳號的繁中會議錄音 app（iOS／Android）＋自架 GPU 後端（Breeze ASR、pyannote、Ollama） |
@@ -193,6 +199,7 @@
 | 工具 | 類型 | ⭐ | 授權 | Agent | 用途 |
 |---|---|--:|:-:|:-:|---|
 | [DeepFilterNet](https://github.com/Rikorose/DeepFilterNet) 🏠 | 模型 | 5.1k | 🟢 | ⌨️📚 | 即時降噪（deep filtering） |
+| [Inworld Voice Isolator](https://github.com/inworld-ai/voice-isolator) | 模型 | 713 | 🟢 | 📚 | Apache-2.0 授權的 48kHz 人聲分離模型（64M 離線版／58M 即時版），可從噪音與混音中抽出乾淨人聲 |
 | [openaudiofix](https://github.com/romanticamaj/openaudiofix) 🏠 | 應用程式 | 0 | 🟢 | — | 在自己電腦修復受損錄音：重建削波峰值、補斷訊、降噪、只留人聲；未修的樣本位元級不變 |
 
 <a id="task-audio-loudness"></a>
@@ -229,11 +236,16 @@
 | [Motion Canvas](https://github.com/motion-canvas/motion-canvas) | 框架 | 20.6k | 🟢 | 📚 | 用 TypeScript 寫解說動畫，附即時編輯器 |
 | [openmotion](https://github.com/nexu-io/openmotion) | 應用程式 | 17.5k | 🟢 | 🤖 | 開源的 Claude Motion 與 CapCut 替代品：把參考影片變成套用品牌風格、可編輯的動態圖像，輸出各平台 MP4 |
 | [Remotion Agent Skills](https://github.com/remotion-dev/skills) | skill | 8.4k | ⚪ | 🤖 | Remotion 官方 agent skills |
+| [claude-animated-shorts](https://github.com/mromidev/claude-animated-shorts) | skill | 7.2k | 🟢 | 🤖 | 用 Three.js + Remotion 在本機做 55–70 秒直式動畫故事短片的 Claude skill（2D 角色＋3D 世界、鏡頭與配樂） |
 | [mg-styles-15](https://github.com/Vincentwei1021/mg-styles-15) | 風格包 | 4.1k | 🟢 | — | 15 種動態設計風格範例：每支片都由 LLM 從一句 prompt 寫程式產生，附 prompt 與原始碼 |
+| [huashu-motion](https://github.com/alchaincyf/huashu-motion) | skill | 3.8k | 🟢 | 🤖 | 花叔出的產品宣傳片 skill：讓 coding agent 一鍵做商業級發表片，會作曲、支援「指著畫面」修改 |
+| [CineCode](https://github.com/sarpstar/cinecode) | skill | 3.5k | 🟢 | 🤖 | 「用程式碼拍片」skill：讓 coding agent 寫腳本、用程式生成每一格畫面並設計聲音，直接輸出 MP4 |
 | [fframes](https://github.com/dmtrKovalenko/fframes) | 框架 | 3.2k | 🟢 | 📚 | 真正快速的程式化影片算圖框架（Rust） |
+| [claude-animation-skills](https://github.com/artemnovitckii/claude-animation-skills) | skill | 3.1k | 🟢 | 🤖 | 16 個免素材做 Reels 動畫的 Claude Code skills（3D 卡通解說、火柴人、3D 地圖路線、爆炸圖、圖表等） |
 | [Cinetic](https://github.com/Leonxlnx/cinetic) 🎯 | skill | 2.9k | 🟢 | 🤖🧩 | 給寫程式 agent 的動態設計 skill（v3）：給一份發表片、功能展示、產品更新或解說片的 brief，Cinetic Studio 會協助 agent 寫腳本、做原創動態、配合音樂與音效剪接，並檢查輸出。交付影片和可修改的原始碼，預設 1920×1080、60 fps。另附舊版 Cinetic 2 Remotion kit，給既有專案使用。Studio 工具需要 Python 3.10+ 與 FFmpeg；Remotion kit 需要 Node 22+ 與 ffmpeg 6+。 |
 | [motion-skills](https://github.com/iart-ai/motion-skills) | skill | 2.4k | 🟢 | 🤖🔌 | 56 個開源 skill，教寫程式的 agent 做動態圖像、動畫與影片：動態文字、資料視覺化、解說片、短影音、WebGL |
 | [anidoodle](https://github.com/alexgreensh/anidoodle) | skill | 2.3k | 🟢 | 🤖🧩 | 用程式碼做插畫與動畫的 agent 外掛／skill（循環動畫、發表影片），每次算圖結果一致 |
+| [LumReels](https://github.com/lumtekvn/lumreels) | skill | 902 | 🟢 | 🤖⌨️ | 文字轉 1080×1920 直式短片，支援 160+ 風格：讓 AI 現寫 HTML／SVG／WebGL 場景並直接算圖 |
 
 <a id="task-motion-web-animation"></a>
 #### 網頁動畫函式庫
@@ -283,6 +295,7 @@
 | 工具 | 類型 | ⭐ | 授權 | Agent | 用途 |
 |---|---|--:|:-:|:-:|---|
 | [Motion Canvas](https://github.com/motion-canvas/motion-canvas) | 框架 | 20.6k | 🟢 | 📚 | 用 TypeScript 寫解說動畫，附即時編輯器 |
+| [explainer-video](https://github.com/doorlessai/explainer-video) | skill | 3.2k | 🟢 | 🤖 | 一句 prompt 產出 1080p 解說影片的 skill，內含 132 個 Three.js／WebGL／Canvas 模板，仿 Vox、Kurzgesagt 等 100+ 頻道風格 |
 
 <a id="task-motion-audio-reactive"></a>
 #### 聲音驅動視覺
@@ -310,6 +323,7 @@
 | 工具 | 類型 | ⭐ | 授權 | Agent | 用途 |
 |---|---|--:|:-:|:-:|---|
 | [Blender MCP](https://github.com/ahujasid/mcp-for-blender) | MCP | 36.3k | 🟠 | 🔌🧩 | 讓任何 LLM 透過 MCP 操控 Blender 的社群外掛 |
+| [blender-skills](https://github.com/EL4CTEO/blender-skills) | skill | 6.6k | 🟢 | 🤖 | 把 Blender 5.x 專業流程（建模、UV、PBR、烘焙、綁定、動畫、匯出、QA）打包成跨平台 Agent Skills |
 | [blender-claymation-skill](https://github.com/angrypenguinpng/blender-claymation-skill) | skill | 40 | 🟢 | 🤖 | 一句 prompt 在 Blender 做黏土定格動畫的 Claude skill |
 
 <a id="task-3d-engine"></a>
@@ -331,6 +345,7 @@
 | [Wan 2.2](https://github.com/Wan-Video/Wan2.2) 🏠 | 模型 | 19.0k | 🟢 | ⌨️ | 開源影片生成模型，Wan2.1 的大幅升級版 |
 | [HunyuanVideo](https://github.com/Tencent-Hunyuan/HunyuanVideo) | 模型 | 12.8k | 🟠¹ | ⌨️ | 騰訊混元影片生成模型 |
 | [LTX-2 / LTX-2.5](https://github.com/Lightricks/LTX-2) 🏠 | 模型 | 10.4k | 🟢 | ⌨️📚 | LTX-2 影音生成模型的推論與 LoRA 訓練套件（含 LTX-2.5） |
+| [FreeVideo](https://github.com/FlashML-org/FreeVideo) | 應用程式 | 6.4k | 🟢 | — | 本機影片生成桌面 app，可跑 MiniMax H3 模型，最低 8GB VRAM＋16GB RAM 即可執行 |
 | [FastVideo](https://github.com/hao-ai-lab/FastVideo) | 框架 | 4.9k | 🟢 | 📚 | 加速影片生成的統一推論與後訓練框架 |
 
 <a id="task-gen-image-to-video"></a>
@@ -458,6 +473,7 @@
 | 工具 | 類型 | ⭐ | 授權 | Agent | 用途 |
 |---|---|--:|:-:|:-:|---|
 | [PySceneDetect](https://github.com/Breakthrough/PySceneDetect) 🏠 | CLI | 5.7k | 🟢 | ⌨️📚 | 場景切換偵測（CLI＋Python 套件） |
+| [Clipy](https://github.com/clipy-recorder/clipy) | 應用程式 | 4.0k | 🟢 | — | 開源 AI-native 螢幕錄影工具，讓 coding agent 看得懂錄下的畫面與口白，附 Claude Code watch 外掛 |
 
 <a id="task-pipeline"></a>
 ### 一條龍流程
