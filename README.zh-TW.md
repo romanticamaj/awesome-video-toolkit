@@ -4,7 +4,7 @@
 
 **依任務找到對的開源影片／動畫工具**
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) ![tools](https://img.shields.io/badge/tools-97-blue) ![license](https://img.shields.io/badge/data-CC0--1.0-lightgrey) ![updated](https://img.shields.io/badge/更新-2026--12--07-green) [![awesome-hub-gh](https://img.shields.io/badge/family-awesome--hub--gh-purple)](https://github.com/romanticamaj/awesome-hub-gh)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) ![tools](https://img.shields.io/badge/tools-98-blue) ![license](https://img.shields.io/badge/data-CC0--1.0-lightgrey) ![updated](https://img.shields.io/badge/更新-2026--12--07-green) [![awesome-hub-gh](https://img.shields.io/badge/family-awesome--hub--gh-purple)](https://github.com/romanticamaj/awesome-hub-gh)
 
 [English](README.md)
 
@@ -47,7 +47,7 @@
 - **剪輯** — [跳剪／去停頓](#task-edit-jump-cut) (2) · [裁切與拼接](#task-edit-trim-concat) (7) · [直式重構圖](#task-edit-reframe) (1) · [精華切片](#task-edit-highlight) (1)
 - **字幕** — [語音辨識](#task-captions-asr) (14) · [逐字時間軸](#task-captions-word-timing) (2) · [燒錄動態字幕](#task-captions-burn-in) (1) · [字幕翻譯](#task-captions-translate) (3)
 - **音訊** — [音效](#task-audio-sfx) (4) · [降噪／人聲增強](#task-audio-denoise) (2) · [響度標準化](#task-audio-loudness) (2) · [人聲／分軌分離](#task-audio-separation) (3)
-- **動態圖像** — [程式化影片](#task-motion-code-video) (13) · [網頁動畫函式庫](#task-motion-web-animation) (5) · [關鍵影格編輯器](#task-motion-keyframe-editor) (1) · [向量／Lottie 動畫](#task-motion-vector-lottie) (2) · [手繪 2D 動畫](#task-motion-hand-drawn) (3) · [動態文字](#task-motion-kinetic-type) (1) · [解說／數學動畫](#task-motion-explainer) (1) · [聲音驅動視覺](#task-motion-audio-reactive) (2)
+- **動態圖像** — [程式化影片](#task-motion-code-video) (14) · [網頁動畫函式庫](#task-motion-web-animation) (5) · [關鍵影格編輯器](#task-motion-keyframe-editor) (1) · [向量／Lottie 動畫](#task-motion-vector-lottie) (2) · [手繪 2D 動畫](#task-motion-hand-drawn) (3) · [動態文字](#task-motion-kinetic-type) (1) · [解說／數學動畫](#task-motion-explainer) (1) · [聲音驅動視覺](#task-motion-audio-reactive) (2)
 - **3D** — [網頁 3D](#task-3d-web) (3) · [Blender 自動化](#task-3d-blender) (2) · [給 agent 用的無頭 3D／特效引擎](#task-3d-engine) (1)
 - **AI 生成** — [文字生影片](#task-gen-text-to-video) (5) · [圖片生影片](#task-gen-image-to-video) (3) · [數位人／對嘴](#task-gen-avatar) (2) · [生成工作流（節點）](#task-gen-workflow) (2)
 - **特效與畫質** — [超解析／修復](#task-fx-upscale) (2) · [去背](#task-fx-matting) (2) · [換臉／臉部編修](#task-fx-face-swap) (1)
@@ -231,6 +231,7 @@
 | [Remotion Agent Skills](https://github.com/remotion-dev/skills) | skill | 8.4k | ⚪ | 🤖 | Remotion 官方 agent skills |
 | [mg-styles-15](https://github.com/Vincentwei1021/mg-styles-15) | 風格包 | 4.1k | 🟢 | — | 15 種動態設計風格範例：每支片都由 LLM 從一句 prompt 寫程式產生，附 prompt 與原始碼 |
 | [fframes](https://github.com/dmtrKovalenko/fframes) | 框架 | 3.2k | 🟢 | 📚 | 真正快速的程式化影片算圖框架（Rust） |
+| [Cinetic](https://github.com/Leonxlnx/cinetic) 🎯 | skill | 2.9k | 🟢 | 🤖🧩 | 給寫程式 agent 的動態設計 skill（v3）：給一份發表片、功能展示、產品更新或解說片的 brief，Cinetic Studio 會協助 agent 寫腳本、做原創動態、配合音樂與音效剪接，並檢查輸出。交付影片和可修改的原始碼，預設 1920×1080、60 fps。另附舊版 Cinetic 2 Remotion kit，給既有專案使用。Studio 工具需要 Python 3.10+ 與 FFmpeg；Remotion kit 需要 Node 22+ 與 ffmpeg 6+。 |
 | [motion-skills](https://github.com/iart-ai/motion-skills) | skill | 2.4k | 🟢 | 🤖🔌 | 56 個開源 skill，教寫程式的 agent 做動態圖像、動畫與影片：動態文字、資料視覺化、解說片、短影音、WebGL |
 | [anidoodle](https://github.com/alexgreensh/anidoodle) | skill | 2.3k | 🟢 | 🤖🧩 | 用程式碼做插畫與動畫的 agent 外掛／skill（循環動畫、發表影片），每次算圖結果一致 |
 
@@ -337,7 +338,7 @@
 
 | 工具 | 類型 | ⭐ | 授權 | Agent | 用途 |
 |---|---|--:|:-:|:-:|---|
-| [Stability generative-models (SDXL / SVD)](https://github.com/Stability-AI/generative-models) 🏠 | 模型 | 27.3k | 🟢 | 📚 | Stability AI 的 SDXL／SVD 參考程式 |
+| [Stability generative-models (SDXL / SVD)](https://github.com/Stability-AI/generative-models) 🏠 💤 | 模型 | 27.3k | 🟢 | 📚 | Stability AI 的 SDXL／SVD 參考程式 |
 | [Wan 2.2](https://github.com/Wan-Video/Wan2.2) 🏠 | 模型 | 19.0k | 🟢 | ⌨️ | 開源影片生成模型，Wan2.1 的大幅升級版 |
 | [LTX-2 / LTX-2.5](https://github.com/Lightricks/LTX-2) 🏠 | 模型 | 10.4k | 🟢 | ⌨️📚 | LTX-2 影音生成模型的推論與 LoRA 訓練套件（含 LTX-2.5） |
 
@@ -529,6 +530,7 @@
 | [Lottie (lottie-web)](https://github.com/airbnb/lottie-web) | 👀 watch | no push for 455 days |
 | [LTX-Video](https://github.com/Lightricks/LTX-Video) | ⛔ deprecated | superseded by ltx-2 → ltx-2 |
 | [Real-ESRGAN](https://github.com/xinntao/Real-ESRGAN) | 👀 watch | no push for 846 days |
+| [Stability generative-models (SDXL / SVD)](https://github.com/Stability-AI/generative-models) | 💤 listed | stale |
 | [Theatre.js](https://github.com/theatre-js/theatre) | 👀 watch | no push for 838 days |
 | [Wan 2.1](https://github.com/Wan-Video/Wan2.1) | ⛔ deprecated | superseded by wan2-2 → wan2-2 |
 

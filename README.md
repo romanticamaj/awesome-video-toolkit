@@ -4,7 +4,7 @@
 
 **Pick a task, find the right open-source video / animation tool.**
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) ![tools](https://img.shields.io/badge/tools-97-blue) ![license](https://img.shields.io/badge/data-CC0--1.0-lightgrey) ![updated](https://img.shields.io/badge/updated-2026--12--07-green) [![awesome-hub-gh](https://img.shields.io/badge/family-awesome--hub--gh-purple)](https://github.com/romanticamaj/awesome-hub-gh)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) ![tools](https://img.shields.io/badge/tools-98-blue) ![license](https://img.shields.io/badge/data-CC0--1.0-lightgrey) ![updated](https://img.shields.io/badge/updated-2026--12--07-green) [![awesome-hub-gh](https://img.shields.io/badge/family-awesome--hub--gh-purple)](https://github.com/romanticamaj/awesome-hub-gh)
 
 [繁體中文](README.zh-TW.md)
 
@@ -47,7 +47,7 @@ A **task-indexed, machine-readable** map of open-source tools. Every entry is ve
 - **Editing** — [Jump cut / silence removal](#task-edit-jump-cut) (2) · [Trim & concat](#task-edit-trim-concat) (7) · [Reframe to 9:16](#task-edit-reframe) (1) · [Highlight / clip extraction](#task-edit-highlight) (1)
 - **Captions** — [Speech-to-text](#task-captions-asr) (14) · [Word-level timestamps](#task-captions-word-timing) (2) · [Styled burn-in captions](#task-captions-burn-in) (1) · [Subtitle translation](#task-captions-translate) (3)
 - **Audio** — [Sound effects](#task-audio-sfx) (4) · [Denoise / enhance](#task-audio-denoise) (2) · [Loudness / mastering](#task-audio-loudness) (2) · [Vocal / stem separation](#task-audio-separation) (3)
-- **Motion graphics** — [Programmatic video (code→video)](#task-motion-code-video) (13) · [Web animation libraries (timelines](#task-motion-web-animation) (5) · [Keyframe / timeline editor](#task-motion-keyframe-editor) (1) · [Vector / Lottie animation](#task-motion-vector-lottie) (2) · [Hand-drawn / painted 2D](#task-motion-hand-drawn) (3) · [Kinetic typography](#task-motion-kinetic-type) (1) · [Explainer / math animation](#task-motion-explainer) (1) · [Audio-reactive visuals](#task-motion-audio-reactive) (2)
+- **Motion graphics** — [Programmatic video (code→video)](#task-motion-code-video) (14) · [Web animation libraries (timelines](#task-motion-web-animation) (5) · [Keyframe / timeline editor](#task-motion-keyframe-editor) (1) · [Vector / Lottie animation](#task-motion-vector-lottie) (2) · [Hand-drawn / painted 2D](#task-motion-hand-drawn) (3) · [Kinetic typography](#task-motion-kinetic-type) (1) · [Explainer / math animation](#task-motion-explainer) (1) · [Audio-reactive visuals](#task-motion-audio-reactive) (2)
 - **3D** — [Web 3D (browser)](#task-3d-web) (3) · [Blender automation](#task-3d-blender) (2) · [Headless 3D / VFX engines for agents](#task-3d-engine) (1)
 - **AI generation** — [Text to video](#task-gen-text-to-video) (5) · [Image to video](#task-gen-image-to-video) (3) · [Talking avatar / lip-sync](#task-gen-avatar) (2) · [Generation workflow / node graph](#task-gen-workflow) (2)
 - **Effects & enhancement** — [Upscale / restore](#task-fx-upscale) (2) · [Background removal](#task-fx-matting) (2) · [Face swap / face manipulation](#task-fx-face-swap) (1)
@@ -231,6 +231,7 @@ From a raw 1–3 min talking-head take to a captioned 9:16 short — the maintai
 | [Remotion Agent Skills](https://github.com/remotion-dev/skills) | skill | 8.4k | ⚪ | 🤖 | Official Remotion agent skills (best practices for Remotion projects) |
 | [mg-styles-15](https://github.com/Vincentwei1021/mg-styles-15) | style pack | 4.1k | 🟢 | — | 15 motion-design styles, each a film coded by an LLM from one prompt, with prompts and full source |
 | [fframes](https://github.com/dmtrKovalenko/fframes) | framework | 3.2k | 🟢 | 📚 | programmatic video rendering framework that is actually fast |
+| [Cinetic](https://github.com/Leonxlnx/cinetic) 🎯 | skill | 2.9k | 🟢 | 🤖🧩 | Motion design skill for coding agents (v3): give it a brief for a launch film, feature demo, product update or explainer, and Cinetic Studio helps the agent write the script, animate original artwork, cut to music and sound effects, and check the export. Delivers the film plus editable source. Default 1920×1080 at 60 fps. Also ships the older Cinetic 2 Remotion kit for existing projects. Studio tools need Python 3.10+ and FFmpeg; the Remotion kit needs Node 22+ and ffmpeg 6+. |
 | [motion-skills](https://github.com/iart-ai/motion-skills) | skill | 2.4k | 🟢 | 🤖🔌 | 56 open-source skills that teach your AI coding agent to make motion graphics, animation & video — kinetic typography, data-viz, explainers, TikTok/Reels, WebGL, Manim. 19 installable packs. By iart.a |
 | [anidoodle](https://github.com/alexgreensh/anidoodle) | skill | 2.3k | 🟢 | 🤖🧩 | Agent plugin/skills: art & animation written as code (loops, illustrations, launch videos), deterministic renders |
 
@@ -337,7 +338,7 @@ From a raw 1–3 min talking-head take to a captioned 9:16 short — the maintai
 
 | Tool | Kind | ⭐ | License | Agent | What it does |
 |---|---|--:|:-:|:-:|---|
-| [Stability generative-models (SDXL / SVD)](https://github.com/Stability-AI/generative-models) 🏠 | model | 27.3k | 🟢 | 📚 | Stability AI's reference code for SDXL, SD-Turbo and Stable Video Diffusion |
+| [Stability generative-models (SDXL / SVD)](https://github.com/Stability-AI/generative-models) 🏠 💤 | model | 27.3k | 🟢 | 📚 | Stability AI's reference code for SDXL, SD-Turbo and Stable Video Diffusion |
 | [Wan 2.2](https://github.com/Wan-Video/Wan2.2) 🏠 | model | 19.0k | 🟢 | ⌨️ | Open large-scale video generation models — major upgrade of Wan2.1 |
 | [LTX-2 / LTX-2.5](https://github.com/Lightricks/LTX-2) 🏠 | model | 10.4k | 🟢 | ⌨️📚 | Python inference + LoRA trainer for the LTX-2 audio–video model (hosts LTX-2.5) |
 
@@ -529,6 +530,7 @@ From a raw 1–3 min talking-head take to a captioned 9:16 short — the maintai
 | [Lottie (lottie-web)](https://github.com/airbnb/lottie-web) | 👀 watch | no push for 455 days |
 | [LTX-Video](https://github.com/Lightricks/LTX-Video) | ⛔ deprecated | superseded by ltx-2 → ltx-2 |
 | [Real-ESRGAN](https://github.com/xinntao/Real-ESRGAN) | 👀 watch | no push for 846 days |
+| [Stability generative-models (SDXL / SVD)](https://github.com/Stability-AI/generative-models) | 💤 listed | stale |
 | [Theatre.js](https://github.com/theatre-js/theatre) | 👀 watch | no push for 838 days |
 | [Wan 2.1](https://github.com/Wan-Video/Wan2.1) | ⛔ deprecated | superseded by wan2-2 → wan2-2 |
 
