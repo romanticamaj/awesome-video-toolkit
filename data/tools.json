@@ -8553,6 +8553,677 @@
    "url": "https://github.com/clipy-recorder/clipy"
   },
   {
+   "id": "langcore-live2d-studio",
+   "name": "LangCore Live2D Studio",
+   "kind": "app",
+   "source": {
+    "repo": "https://github.com/Misakago/langcore-live2d-studio",
+    "homepage": "https://langcore-live2d-studio.togetherconsider.workers.dev"
+   },
+   "summary": {
+    "en": "Open-source WebGL2 Live2D animation and local face-tracking studio: rig a character from layered art and drive it with your webcam",
+    "zh-TW": "開源 WebGL2 Live2D 動畫與本地面捕工作台：用分層素材綁定角色，透過網路攝影機即時驅動"
+   },
+   "tasks": [
+    "gen.avatar"
+   ],
+   "interfaces": [
+    "web-app",
+    "desktop-app"
+   ],
+   "license": {
+    "spdx": "AGPL-3.0",
+    "name": "AGPL-3.0",
+    "class": "copyleft",
+    "commercial_use": "yes"
+   },
+   "agent": {
+    "skills": false,
+    "mcp": false,
+    "agent_docs": [
+     "AGENTS.md"
+    ]
+   },
+   "github": {
+    "stars": 4153,
+    "last_push": "2026-12-27",
+    "created_at": "2026-12-09",
+    "latest_release": "v2.1.0",
+    "archived": false,
+    "language": "TypeScript",
+    "license_detected": "AGPL-3.0",
+    "description": "LangCore Live2D Studio · 语核酱公益站 · 开源 WebGL2 动画与本地面捕工作台"
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-12-28",
+    "history": [
+     {
+      "date": "2026-12-28",
+      "from": null,
+      "to": "listed",
+      "by": "@romanticamaj",
+      "reason": "Sub radar pick (2026-12-19 to 2026-12-28); Gary approved adding the recommended items (t45u)"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/Misakago/langcore-live2d-studio",
+      "author": "@romanticamaj",
+      "date": "2026-12-28",
+      "evidence": "Recommended in Sub's radar candidate report for 2026-12-19 to 2026-12-28; Gary said 加 (t45u). Repo, stars and license checked via GitHub API on 2026-12-28."
+     }
+    ],
+    "verified_on": "2026-12-28"
+   },
+   "notes": {
+    "en": "The README warns that third-party Windows installers (LangCore-Live2D-Studio-x64) are not official and may contain malware; download only from the official repo or releases.",
+    "zh-TW": "README 警告第三方散布的 Windows 安裝包（LangCore-Live2D-Studio-x64）非官方且疑似含惡意程式，請只從官方 repo 或 Releases 下載。"
+   },
+   "home_domain": "video",
+   "domains": [
+    "video"
+   ],
+   "health": "active",
+   "agent_score": 0,
+   "url": "https://github.com/Misakago/langcore-live2d-studio"
+  },
+  {
+   "id": "comfyui-h3-motion-context",
+   "name": "H3 Motion Context",
+   "kind": "plugin",
+   "source": {
+    "repo": "https://github.com/NikoDemon80/ComfyUI-H3-Motion-Context"
+   },
+   "summary": {
+    "en": "ComfyUI nodes that chain MiniMax H3 clips so motion and audio genuinely continue across joins",
+    "zh-TW": "ComfyUI 節點：串接 MiniMax H3 片段，讓動作與聲音在接縫處真正延續"
+   },
+   "tasks": [
+    "gen.workflow"
+   ],
+   "interfaces": [
+    "node-graph"
+   ],
+   "license": {
+    "spdx": "GPL-3.0",
+    "name": "GPL-3.0",
+    "class": "copyleft",
+    "commercial_use": "yes"
+   },
+   "agent": {
+    "skills": false,
+    "mcp": false
+   },
+   "github": {
+    "stars": 1624,
+    "last_push": "2026-12-27",
+    "created_at": "2026-08-07",
+    "latest_release": "v1.1.0",
+    "archived": false,
+    "language": "Python",
+    "license_detected": "GPL-3.0",
+    "description": "Clip chaining for MiniMax H3 in ComfyUI - motion and audio genuinely continue across joins"
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-12-28",
+    "history": [
+     {
+      "date": "2026-12-28",
+      "from": null,
+      "to": "listed",
+      "by": "@romanticamaj",
+      "reason": "Sub radar pick (2026-12-19 to 2026-12-28); Gary approved adding the recommended items (t45u)"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/NikoDemon80/ComfyUI-H3-Motion-Context",
+      "author": "@romanticamaj",
+      "date": "2026-12-28",
+      "evidence": "Recommended in Sub's radar candidate report for 2026-12-19 to 2026-12-28; Gary said 加 (t45u). Repo, stars and license checked via GitHub API on 2026-12-28."
+     }
+    ],
+    "verified_on": "2026-12-28"
+   },
+   "home_domain": "video",
+   "domains": [
+    "video",
+    "image"
+   ],
+   "health": "active",
+   "agent_score": 0,
+   "url": "https://github.com/NikoDemon80/ComfyUI-H3-Motion-Context"
+  },
+  {
+   "id": "physika",
+   "name": "Physika",
+   "kind": "library",
+   "source": {
+    "repo": "https://github.com/voyager-so/physika"
+   },
+   "summary": {
+    "en": "Open-source physics engine for AI agents, starting in Blender: cloth, soft bodies, rigid bodies, fracture, smoke, fire, liquid, particles and hair; bake in Blender or script it in Python",
+    "zh-TW": "給 AI agent 用的開源物理引擎，先從 Blender 開始：布料、軟體、剛體、破碎、煙、火、液體、粒子與毛髮；可在 Blender 烘焙或用 Python 撰寫"
+   },
+   "tasks": [
+    "3d.blender"
+   ],
+   "interfaces": [
+    "blender-addon",
+    "cli",
+    "library",
+    "agent-skill"
+   ],
+   "license": {
+    "spdx": null,
+    "name": "MIT OR Apache-2.0 (engine, CLI) + GPL-3.0-or-later (Blender add-on)",
+    "class": "mixed",
+    "commercial_use": "yes",
+    "note": "Engine and CLI are dual MIT/Apache-2.0; the Blender add-on is GPL-3.0-or-later; examples are MIT."
+   },
+   "agent": {
+    "skills": true,
+    "mcp": false
+   },
+   "github": {
+    "stars": 712,
+    "last_push": "2026-12-27",
+    "created_at": "2026-12-16",
+    "latest_release": "v0.4.0",
+    "archived": false,
+    "language": "C++",
+    "license_detected": "NOASSERTION",
+    "description": "Open-source physics engine for AI agents, starting in Blender. Cloth, soft bodies, rigid bodies, fracture and destruction, smoke, fire, liquid, particles and hair (preview). Keep your Blender scene and press Bake, or write it in Python."
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-12-28",
+    "history": [
+     {
+      "date": "2026-12-28",
+      "from": null,
+      "to": "listed",
+      "by": "@romanticamaj",
+      "reason": "Sub radar pick (2026-12-19 to 2026-12-28); Gary approved adding the recommended items (t45u)"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/voyager-so/physika",
+      "author": "@romanticamaj",
+      "date": "2026-12-28",
+      "evidence": "Recommended in Sub's radar candidate report for 2026-12-19 to 2026-12-28; Gary said 加 (t45u). Repo, stars and license checked via GitHub API on 2026-12-28."
+     }
+    ],
+    "verified_on": "2026-12-28"
+   },
+   "home_domain": "video",
+   "domains": [
+    "video"
+   ],
+   "health": "active",
+   "agent_score": 3,
+   "url": "https://github.com/voyager-so/physika"
+  },
+  {
+   "id": "sparkdiffusion",
+   "name": "SparkDiffusion",
+   "kind": "framework",
+   "source": {
+    "repo": "https://github.com/AlibabaResearch/SparkDiffusion",
+    "homepage": "https://sparkdiffusion.github.io/"
+   },
+   "summary": {
+    "en": "Video-generation acceleration framework (up to 265x on Wan) plus SparkStreamer for streaming audio-visual generation; community ComfyUI nodes available",
+    "zh-TW": "影片生成加速框架（Wan 最高加速 265 倍），另含串流影音生成的 SparkStreamer；社群提供 ComfyUI 節點"
+   },
+   "tasks": [
+    "gen.text-to-video"
+   ],
+   "interfaces": [
+    "library"
+   ],
+   "license": {
+    "spdx": "Apache-2.0",
+    "name": "Apache-2.0",
+    "class": "permissive",
+    "commercial_use": "yes"
+   },
+   "agent": {
+    "skills": false,
+    "mcp": false,
+    "agent_docs": [
+     "AGENTS.md",
+     "CLAUDE.md"
+    ]
+   },
+   "github": {
+    "stars": 544,
+    "last_push": "2026-12-25",
+    "created_at": "2026-12-17",
+    "latest_release": null,
+    "archived": false,
+    "language": "Python",
+    "license_detected": "Apache-2.0",
+    "description": "Unified acceleration for video and streaming audio-visual generation. SparkDiffusion: RoLA × CrossDistill × FP8, up to 265× on Wan. SparkStreamer: 33B MiniMax-H3 streaming video + s"
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-12-28",
+    "history": [
+     {
+      "date": "2026-12-28",
+      "from": null,
+      "to": "listed",
+      "by": "@romanticamaj",
+      "reason": "Sub radar pick (2026-12-19 to 2026-12-28); Gary approved adding the recommended items (t45u)"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/AlibabaResearch/SparkDiffusion",
+      "author": "@romanticamaj",
+      "date": "2026-12-28",
+      "evidence": "Recommended in Sub's radar candidate report for 2026-12-19 to 2026-12-28; Gary said 加 (t45u). Repo, stars and license checked via GitHub API on 2026-12-28."
+     }
+    ],
+    "verified_on": "2026-12-28"
+   },
+   "home_domain": "video",
+   "domains": [
+    "video"
+   ],
+   "health": "active",
+   "agent_score": 1,
+   "url": "https://github.com/AlibabaResearch/SparkDiffusion"
+  },
+  {
+   "id": "craft-flow",
+   "name": "Craft Flow",
+   "kind": "app",
+   "source": {
+    "repo": "https://github.com/ZSeven-W/craft-flow"
+   },
+   "summary": {
+    "en": "AI-native creative studio for Google Antigravity: generate images and videos with your Google Flow credits, then edit layers, SVG text and timelines locally",
+    "zh-TW": "給 Google Antigravity 的 AI 原生創作工作室：用自己的 Google Flow 額度產圖和影片，再在本機編輯圖層、SVG 文字與時間軸"
+   },
+   "tasks": [
+    "gen.workflow"
+   ],
+   "interfaces": [
+    "desktop-app",
+    "mcp",
+    "agent-skill"
+   ],
+   "license": {
+    "spdx": "MIT",
+    "name": "MIT",
+    "class": "permissive",
+    "commercial_use": "yes"
+   },
+   "agent": {
+    "skills": true,
+    "mcp": true
+   },
+   "github": {
+    "stars": 482,
+    "last_push": "2026-12-27",
+    "created_at": "2026-12-14",
+    "latest_release": "v0.5.9",
+    "archived": false,
+    "language": "JavaScript",
+    "license_detected": "NOASSERTION",
+    "description": "AI-native creative studio for Google Antigravity. Use your Google Flow credits to generate images and videos without an API key or Chrome extension. Edit layers, SVG text and timelines locally. Lyria 4 music is in"
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-12-28",
+    "history": [
+     {
+      "date": "2026-12-28",
+      "from": null,
+      "to": "listed",
+      "by": "@romanticamaj",
+      "reason": "Sub radar pick (2026-12-19 to 2026-12-28); Gary approved adding the recommended items (t45u)"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/ZSeven-W/craft-flow",
+      "author": "@romanticamaj",
+      "date": "2026-12-28",
+      "evidence": "Recommended in Sub's radar candidate report for 2026-12-19 to 2026-12-28; Gary said 加 (t45u). Repo, stars and license checked via GitHub API on 2026-12-28."
+     }
+    ],
+    "verified_on": "2026-12-28"
+   },
+   "home_domain": "video",
+   "domains": [
+    "video",
+    "image"
+   ],
+   "health": "active",
+   "agent_score": 3,
+   "url": "https://github.com/ZSeven-W/craft-flow"
+  },
+  {
+   "id": "zerochrome",
+   "name": "ZeroChrome",
+   "kind": "framework",
+   "source": {
+    "repo": "https://github.com/codejunkie99/zerochrome"
+   },
+   "summary": {
+    "en": "Experimental programmatic video engine rewritten from Remotion in Rattle, with no Chromium or Node.js runtime (native Linux x86-64; macOS via a Skia engine)",
+    "zh-TW": "實驗性程式化影片引擎，用 Rattle 從頭改寫 Remotion，不需 Chromium 或 Node.js（原生支援 Linux x86-64；macOS 改用 Skia 引擎）"
+   },
+   "tasks": [
+    "motion.code-video"
+   ],
+   "interfaces": [
+    "cli",
+    "library"
+   ],
+   "license": {
+    "spdx": null,
+    "name": "MIT with No-Anthropic / No-Claude Restriction",
+    "class": "source-available",
+    "commercial_use": "conditional",
+    "note": "MIT terms, but no rights are granted to Anthropic, PBC or for use in, by, or for the benefit of Claude models or products."
+   },
+   "agent": {
+    "skills": false,
+    "mcp": false
+   },
+   "github": {
+    "stars": 398,
+    "last_push": "2026-12-21",
+    "created_at": "2026-12-20",
+    "latest_release": null,
+    "archived": false,
+    "language": "Python",
+    "license_detected": "NOASSERTION",
+    "description": "Experimental zero-browser programmatic video engine in Rattle: 337 KB ELF, 150.65 fps pure engine (30.6x vs Remotion), 47.83 ms 1080p still, 9.25 MiB RAM, 502/502 AnTT proofs."
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-12-28",
+    "history": [
+     {
+      "date": "2026-12-28",
+      "from": null,
+      "to": "listed",
+      "by": "@romanticamaj",
+      "reason": "Sub radar pick (2026-12-19 to 2026-12-28); Gary approved adding the recommended items (t45u)"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/codejunkie99/zerochrome",
+      "author": "@romanticamaj",
+      "date": "2026-12-28",
+      "evidence": "Recommended in Sub's radar candidate report for 2026-12-19 to 2026-12-28; Gary said 加 (t45u). Repo, stars and license checked via GitHub API on 2026-12-28."
+     }
+    ],
+    "verified_on": "2026-12-28"
+   },
+   "home_domain": "video",
+   "domains": [
+    "video"
+   ],
+   "health": "active",
+   "agent_score": 2,
+   "url": "https://github.com/codejunkie99/zerochrome"
+  },
+  {
+   "id": "opus-5-6-blender-motion-graphics-skill",
+   "name": "Opus 5.6 Blender Motion Graphics Skill",
+   "kind": "agent-skill",
+   "source": {
+    "repo": "https://github.com/Hash-7777/Opus-5.6_blender_motion_graphics_skill"
+   },
+   "summary": {
+    "en": "Agent skill that turns one sentence into a 3D motion graphics video in Blender (launch films, explainers, trailers, logo animations), with voice cloning and original music",
+    "zh-TW": "把一句話變成 Blender 3D 動態圖像影片的 agent skill（發表影片、解說、預告、logo 動畫），附聲音複製與原創配樂"
+   },
+   "tasks": [
+    "3d.blender",
+    "motion.code-video"
+   ],
+   "interfaces": [
+    "agent-skill"
+   ],
+   "runs_in": [
+    "claude-code"
+   ],
+   "license": {
+    "spdx": "MIT",
+    "name": "MIT",
+    "class": "permissive",
+    "commercial_use": "yes"
+   },
+   "agent": {
+    "skills": true,
+    "mcp": false,
+    "agent_docs": [
+     "AGENTS.md"
+    ]
+   },
+   "github": {
+    "stars": 81,
+    "last_push": "2026-12-25",
+    "created_at": "2026-12-25",
+    "latest_release": null,
+    "archived": false,
+    "language": "Python",
+    "license_detected": "MIT",
+    "description": "Text in, film out: an open source AI agent skill that turns one sentence into a 3D motion graphics video in Blender, with voice cloning, original music and hooks"
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-12-28",
+    "history": [
+     {
+      "date": "2026-12-28",
+      "from": null,
+      "to": "listed",
+      "by": "@romanticamaj",
+      "reason": "Sub radar pick (2026-12-19 to 2026-12-28); Gary approved adding the recommended items (t45u)"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/Hash-7777/Opus-5.6_blender_motion_graphics_skill",
+      "author": "@romanticamaj",
+      "date": "2026-12-28",
+      "evidence": "Recommended in Sub's radar candidate report for 2026-12-19 to 2026-12-28; Gary said 加 (t45u). Repo, stars and license checked via GitHub API on 2026-12-28."
+     }
+    ],
+    "verified_on": "2026-12-28"
+   },
+   "home_domain": "video",
+   "domains": [
+    "video"
+   ],
+   "health": "active",
+   "agent_score": 3,
+   "url": "https://github.com/Hash-7777/Opus-5.6_blender_motion_graphics_skill"
+  },
+  {
+   "id": "openheygen",
+   "name": "OpenHeyGen",
+   "kind": "app",
+   "source": {
+    "repo": "https://github.com/imagine-art/OpenHeyGen",
+    "homepage": "https://imagine-art.github.io/OpenHeyGen/"
+   },
+   "summary": {
+    "en": "Open-source HeyGen alternative and presenter video studio: script, presenter photo and voice become a captioned talking video in the browser or with local model plugins",
+    "zh-TW": "開源 HeyGen 替代品與主持人影片工作室：用腳本、主持人照片與聲音，在瀏覽器或透過本地模型外掛做出有字幕的說話影片"
+   },
+   "tasks": [
+    "gen.avatar"
+   ],
+   "interfaces": [
+    "web-app"
+   ],
+   "license": {
+    "spdx": "Apache-2.0",
+    "name": "Apache-2.0",
+    "class": "permissive",
+    "commercial_use": "yes"
+   },
+   "agent": {
+    "skills": false,
+    "mcp": false
+   },
+   "github": {
+    "stars": 32,
+    "last_push": "2026-12-27",
+    "created_at": "2026-12-26",
+    "latest_release": null,
+    "archived": false,
+    "language": "TypeScript",
+    "license_detected": "Apache-2.0",
+    "description": "Open-source HeyGen alternative and presenter video studio: turn a script, presenter photo and voice into a captioned talking video in the browser or with local model plugins. Bring your own"
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-12-28",
+    "history": [
+     {
+      "date": "2026-12-28",
+      "from": null,
+      "to": "listed",
+      "by": "@romanticamaj",
+      "reason": "Sub radar pick (2026-12-19 to 2026-12-28); Gary approved adding the recommended items (t45u)"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/imagine-art/OpenHeyGen",
+      "author": "@romanticamaj",
+      "date": "2026-12-28",
+      "evidence": "Recommended in Sub's radar candidate report for 2026-12-19 to 2026-12-28; Gary said 加 (t45u). Repo, stars and license checked via GitHub API on 2026-12-28."
+     }
+    ],
+    "verified_on": "2026-12-28"
+   },
+   "home_domain": "video",
+   "domains": [
+    "video"
+   ],
+   "health": "active",
+   "agent_score": 0,
+   "url": "https://github.com/imagine-art/OpenHeyGen"
+  },
+  {
+   "id": "video-editing-as-coding",
+   "name": "Video Editing as Coding (vecode)",
+   "kind": "agent-skill",
+   "source": {
+    "repo": "https://github.com/nagara214/video-editing-as-coding",
+    "homepage": "https://nagara214.github.io/video-editing-as-coding/"
+   },
+   "summary": {
+    "en": "Turns a video into an executable 3D Blender scene program so coding agents edit camera, physics, layout and appearance by writing Blender code; ships as skill, MCP and CLI",
+    "zh-TW": "把影片轉成可執行的 3D Blender 場景程式，讓 coding agent 透過程式修改鏡頭、物理、構圖與外觀；提供 skill、MCP 與 CLI"
+   },
+   "tasks": [
+    "3d.blender",
+    "edit.trim-concat"
+   ],
+   "interfaces": [
+    "agent-skill",
+    "mcp",
+    "cli"
+   ],
+   "runs_in": [
+    "claude-code",
+    "codex",
+    "cursor"
+   ],
+   "license": {
+    "spdx": "Apache-2.0",
+    "name": "Apache-2.0",
+    "class": "permissive",
+    "commercial_use": "yes"
+   },
+   "agent": {
+    "skills": true,
+    "mcp": true,
+    "plugin_manifests": [
+     "claude",
+     "codex",
+     "cursor"
+    ],
+    "agent_docs": [
+     "AGENTS.md",
+     "CLAUDE.md"
+    ]
+   },
+   "github": {
+    "stars": 28,
+    "last_push": "2026-12-26",
+    "created_at": "2026-12-23",
+    "latest_release": null,
+    "archived": false,
+    "language": "Python",
+    "license_detected": "NOASSERTION",
+    "description": "Edit real videos by writing Blender 3D scene code with any Coding Agent (Claude Code, Codex, Antigravity, DSH, Gemini, Cursor) — Skill, MCP & CLI (arXiv:2612"
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-12-28",
+    "history": [
+     {
+      "date": "2026-12-28",
+      "from": null,
+      "to": "listed",
+      "by": "@romanticamaj",
+      "reason": "Sub radar pick (2026-12-19 to 2026-12-28); Gary approved adding the recommended items (t45u)"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/nagara214/video-editing-as-coding",
+      "author": "@romanticamaj",
+      "date": "2026-12-28",
+      "evidence": "Recommended in Sub's radar candidate report for 2026-12-19 to 2026-12-28; Gary said 加 (t45u). Repo, stars and license checked via GitHub API on 2026-12-28."
+     }
+    ],
+    "verified_on": "2026-12-28"
+   },
+   "home_domain": "video",
+   "domains": [
+    "video"
+   ],
+   "health": "active",
+   "agent_score": 3,
+   "url": "https://github.com/nagara214/video-editing-as-coding"
+  },
+  {
    "id": "spleeter",
    "name": "Spleeter",
    "kind": "model",
@@ -8887,6 +9558,79 @@
    "health": "active",
    "agent_score": 1,
    "url": "https://github.com/Stability-AI/stable-audio-tools"
+  },
+  {
+   "id": "deformer",
+   "name": "DeFormer",
+   "kind": "model",
+   "source": {
+    "repo": "https://github.com/facebookresearch/DeFormer",
+    "homepage": "https://facebookresearch.github.io/DeFormer/"
+   },
+   "summary": {
+    "en": "Meta's latent music source separation into 12 instrument stems (drums, bass, vocals, piano, guitars, wind, keys, strings and more); CC BY-NC 4.0, non-commercial",
+    "zh-TW": "Meta 的潛在空間音樂分軌模型，一次拆成 12 個樂器軌（鼓、貝斯、人聲、鋼琴、吉他、管樂、鍵盤、弦樂等）；CC BY-NC 4.0，禁止商用"
+   },
+   "tasks": [
+    "audio.separation"
+   ],
+   "interfaces": [
+    "library",
+    "cli"
+   ],
+   "license": {
+    "spdx": "CC-BY-NC-4.0",
+    "name": "CC BY-NC 4.0",
+    "class": "source-available",
+    "commercial_use": "no",
+    "note": "Creative Commons Attribution-NonCommercial 4.0: non-commercial use only."
+   },
+   "agent": {
+    "skills": false,
+    "mcp": false
+   },
+   "github": {
+    "stars": 1035,
+    "last_push": "2026-12-23",
+    "created_at": "2026-12-15",
+    "latest_release": null,
+    "archived": false,
+    "language": "Python",
+    "license_detected": "NOASSERTION",
+    "description": "Music Source Separation"
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-12-28",
+    "history": [
+     {
+      "date": "2026-12-28",
+      "from": null,
+      "to": "listed",
+      "by": "@romanticamaj",
+      "reason": "Sub radar pick (2026-12-19 to 2026-12-28); Gary approved adding the recommended items (t45u)"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/facebookresearch/DeFormer",
+      "author": "@romanticamaj",
+      "date": "2026-12-28",
+      "evidence": "Recommended in Sub's radar candidate report for 2026-12-19 to 2026-12-28; Gary said 加 (t45u). Repo, stars and license checked via GitHub API on 2026-12-28."
+     }
+    ],
+    "verified_on": "2026-12-28"
+   },
+   "home_domain": "music",
+   "domains": [
+    "music",
+    "video"
+   ],
+   "health": "active",
+   "agent_score": 2,
+   "url": "https://github.com/facebookresearch/DeFormer"
   },
   {
    "id": "birefnet",
@@ -10157,6 +10901,77 @@
    "health": "active",
    "agent_score": 1,
    "url": "https://github.com/inworld-ai/voice-isolator"
+  },
+  {
+   "id": "taiwan-tongues-asr-ce",
+   "name": "Taiwan Tongues ASR CE",
+   "kind": "model",
+   "source": {
+    "repo": "https://github.com/adi-gov-tw/Taiwan-Tongues-ASR-CE"
+   },
+   "summary": {
+    "en": "Open ASR for Taiwan's languages: Mandarin, Taiwanese Hokkien, Hakka and English, with training/fine-tuning scripts and offline + streaming API services",
+    "zh-TW": "台灣多元語言開源語音辨識：國語、台語、客語與英語，附訓練／微調流程與離線、即時 API 服務"
+   },
+   "tasks": [
+    "captions.asr"
+   ],
+   "interfaces": [
+    "library",
+    "http-api"
+   ],
+   "license": {
+    "spdx": "Apache-2.0",
+    "name": "Apache-2.0",
+    "class": "permissive",
+    "commercial_use": "yes"
+   },
+   "agent": {
+    "skills": false,
+    "mcp": false
+   },
+   "github": {
+    "stars": 128,
+    "last_push": "2026-12-18",
+    "created_at": "2025-10-01",
+    "latest_release": null,
+    "archived": false,
+    "language": "Python",
+    "license_detected": "Apache-2.0",
+    "description": "Taiwan Tongues ASR CE 是一個開源語音辨識（Automatic Speech Recognition, ASR）模型專案，專為台灣多元語言環境設計。 本模型支援 國語、台語、客語與英語，提供本地多語混合語音辨識，讓開發者與資訊服務業者可運用此開源模型進行 ASR 模型訓練、微調與發展在地化應用，以低成本、高效率進行 ASR 語音應用落地與智慧服務創新。 本專案為數位發展部數位產業署「114年數位產業跨域軟體基盤系統建置案」之實證成果之一，旨在推動台灣語音技術開源生態，協助資訊服務業者強化智慧應用能量，落實在地 AI 技術自主發展，由台灣大哥大執行與維護。"
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-12-28",
+    "history": [
+     {
+      "date": "2026-12-28",
+      "from": null,
+      "to": "listed",
+      "by": "@romanticamaj",
+      "reason": "Sub radar pick (2026-12-19 to 2026-12-28); Gary approved adding the recommended items (t45u)"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/adi-gov-tw/Taiwan-Tongues-ASR-CE",
+      "author": "@romanticamaj",
+      "date": "2026-12-28",
+      "evidence": "Recommended in Sub's radar candidate report for 2026-12-19 to 2026-12-28; Gary said 加 (t45u). Repo, stars and license checked via GitHub API on 2026-12-28."
+     }
+    ],
+    "verified_on": "2026-12-28"
+   },
+   "home_domain": "voice",
+   "domains": [
+    "voice",
+    "video"
+   ],
+   "health": "active",
+   "agent_score": 2,
+   "url": "https://github.com/adi-gov-tw/Taiwan-Tongues-ASR-CE"
   }
  ]
 }
