@@ -1,7 +1,7 @@
 {
  "schema": "awesome-hub/tool@v3",
  "domain": "video",
- "generated": "2026-12-07",
+ "generated": "2026-12-28",
  "tools": [
   {
    "id": "blender-mcp",
@@ -67,8 +67,8 @@
     }
    ],
    "github": {
-    "stars": 36272,
-    "last_push": "2026-11-29",
+    "stars": 41985,
+    "last_push": "2026-12-21",
     "latest_release": null,
     "archived": false,
     "language": "Python",
@@ -119,6 +119,224 @@
    "health": "active",
    "agent_score": 3,
    "url": "https://github.com/ahujasid/mcp-for-blender"
+  },
+  {
+   "id": "blender-skills",
+   "name": "blender-skills",
+   "kind": "agent-skill",
+   "source": {
+    "repo": "https://github.com/EL4CTEO/blender-skills"
+   },
+   "summary": {
+    "en": "Professional Blender 5.x workflows (modeling, UV, PBR, baking, rigging, animation, export, QA) packaged as Agent Skills for Claude Code, Codex, Gemini CLI, and Cursor.",
+    "zh-TW": "把 Blender 5.x 專業流程（建模、UV、PBR、烘焙、綁定、動畫、匯出、QA）打包成跨平台 Agent Skills"
+   },
+   "tasks": [
+    "3d.blender"
+   ],
+   "interfaces": [
+    "agent-skill"
+   ],
+   "license": {
+    "spdx": "MIT",
+    "name": "MIT",
+    "class": "permissive",
+    "commercial_use": "yes"
+   },
+   "agent": {
+    "skills": true,
+    "mcp": false
+   },
+   "github": {
+    "stars": 7913,
+    "last_push": "2026-12-26",
+    "created_at": "2026-10-14",
+    "latest_release": "v2.1.3",
+    "archived": false,
+    "language": "Python",
+    "license_detected": "MIT",
+    "description": "Professional Blender 5.3 workflows as Agent Skills for Claude Code, Codex, Gemini CLI, Copilot and Cursor: modeling, UVs, PBR, baking, rigging, animation, export and QA."
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-12-18",
+    "history": [
+     {
+      "date": "2026-12-18",
+      "from": null,
+      "to": "listed",
+      "by": "@romanticamaj",
+      "reason": "Sub 2-month radar Top Pick; Gary approved (t24u)"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/EL4CTEO/blender-skills",
+      "author": "@romanticamaj",
+      "date": "2026-12-18",
+      "evidence": "Sub radar (2026-10-22 tool-scout); Gary approved batch add (t24u)."
+     }
+    ],
+    "verified_on": "2026-12-18"
+   },
+   "home_domain": "video",
+   "domains": [
+    "video"
+   ],
+   "health": "active",
+   "agent_score": 3,
+   "url": "https://github.com/EL4CTEO/blender-skills"
+  },
+  {
+   "id": "physika",
+   "name": "Physika",
+   "kind": "library",
+   "source": {
+    "repo": "https://github.com/voyager-so/physika"
+   },
+   "summary": {
+    "en": "Open-source physics engine for AI agents, starting in Blender: cloth, soft bodies, rigid bodies, fracture, smoke, fire, liquid, particles and hair; bake in Blender or script it in Python",
+    "zh-TW": "給 AI agent 用的開源物理引擎，先從 Blender 開始：布料、軟體、剛體、破碎、煙、火、液體、粒子與毛髮；可在 Blender 烘焙或用 Python 撰寫"
+   },
+   "tasks": [
+    "3d.blender"
+   ],
+   "interfaces": [
+    "blender-addon",
+    "cli",
+    "library",
+    "agent-skill"
+   ],
+   "license": {
+    "spdx": null,
+    "name": "MIT OR Apache-2.0 (engine, CLI) + GPL-3.0-or-later (Blender add-on)",
+    "class": "mixed",
+    "commercial_use": "yes",
+    "note": "Engine and CLI are dual MIT/Apache-2.0; the Blender add-on is GPL-3.0-or-later; examples are MIT."
+   },
+   "agent": {
+    "skills": true,
+    "mcp": false
+   },
+   "github": {
+    "stars": 732,
+    "last_push": "2026-12-27",
+    "created_at": "2026-12-16",
+    "latest_release": "v0.4.0",
+    "archived": false,
+    "language": "C++",
+    "license_detected": "NOASSERTION",
+    "description": "Open-source physics engine for AI agents, starting in Blender. Cloth, soft bodies, rigid bodies, fracture and destruction, smoke, fire, liquid, particles and hair (preview). Keep your Blender scene and press Bake, or write it in Python."
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-12-28",
+    "history": [
+     {
+      "date": "2026-12-28",
+      "from": null,
+      "to": "listed",
+      "by": "@romanticamaj",
+      "reason": "Sub radar pick (2026-12-19 to 2026-12-28); Gary approved adding the recommended items (t45u)"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/voyager-so/physika",
+      "author": "@romanticamaj",
+      "date": "2026-12-28",
+      "evidence": "Recommended in Sub's radar candidate report for 2026-12-19 to 2026-12-28; Gary said 加 (t45u). Repo, stars and license checked via GitHub API on 2026-12-28."
+     }
+    ],
+    "verified_on": "2026-12-28"
+   },
+   "home_domain": "video",
+   "domains": [
+    "video"
+   ],
+   "health": "active",
+   "agent_score": 3,
+   "url": "https://github.com/voyager-so/physika"
+  },
+  {
+   "id": "opus-5-6-blender-motion-graphics-skill",
+   "name": "Opus 5.6 Blender Motion Graphics Skill",
+   "kind": "agent-skill",
+   "source": {
+    "repo": "https://github.com/Hash-7777/Opus-5.6_blender_motion_graphics_skill"
+   },
+   "summary": {
+    "en": "Agent skill that turns one sentence into a 3D motion graphics video in Blender (launch films, explainers, trailers, logo animations), with voice cloning and original music",
+    "zh-TW": "把一句話變成 Blender 3D 動態圖像影片的 agent skill（發表影片、解說、預告、logo 動畫），附聲音複製與原創配樂"
+   },
+   "tasks": [
+    "3d.blender",
+    "motion.code-video"
+   ],
+   "interfaces": [
+    "agent-skill"
+   ],
+   "runs_in": [
+    "claude-code"
+   ],
+   "license": {
+    "spdx": "MIT",
+    "name": "MIT",
+    "class": "permissive",
+    "commercial_use": "yes"
+   },
+   "agent": {
+    "skills": true,
+    "mcp": false,
+    "agent_docs": [
+     "AGENTS.md"
+    ]
+   },
+   "github": {
+    "stars": 87,
+    "last_push": "2026-12-28",
+    "created_at": "2026-12-25",
+    "latest_release": "v2.0.0",
+    "archived": false,
+    "language": "Python",
+    "license_detected": "MIT",
+    "description": "Text in, film out: an open source AI agent skill that turns one sentence into a 3D motion graphics video in Blender, with voice cloning, original music and hooks built on psychology."
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-12-28",
+    "history": [
+     {
+      "date": "2026-12-28",
+      "from": null,
+      "to": "listed",
+      "by": "@romanticamaj",
+      "reason": "Sub radar pick (2026-12-19 to 2026-12-28); Gary approved adding the recommended items (t45u)"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/Hash-7777/Opus-5.6_blender_motion_graphics_skill",
+      "author": "@romanticamaj",
+      "date": "2026-12-28",
+      "evidence": "Recommended in Sub's radar candidate report for 2026-12-19 to 2026-12-28; Gary said 加 (t45u). Repo, stars and license checked via GitHub API on 2026-12-28."
+     }
+    ],
+    "verified_on": "2026-12-28"
+   },
+   "home_domain": "video",
+   "domains": [
+    "video"
+   ],
+   "health": "active",
+   "agent_score": 3,
+   "url": "https://github.com/Hash-7777/Opus-5.6_blender_motion_graphics_skill"
   },
   {
    "id": "blender-claymation-skill",
@@ -175,7 +393,7 @@
     }
    ],
    "github": {
-    "stars": 40,
+    "stars": 50,
     "last_push": "2026-09-24",
     "latest_release": null,
     "archived": false,
@@ -217,6 +435,93 @@
    "url": "https://github.com/angrypenguinpng/blender-claymation-skill"
   },
   {
+   "id": "video-editing-as-coding",
+   "name": "Video Editing as Coding (vecode)",
+   "kind": "agent-skill",
+   "source": {
+    "repo": "https://github.com/nagara214/video-editing-as-coding",
+    "homepage": "https://nagara214.github.io/video-editing-as-coding/"
+   },
+   "summary": {
+    "en": "Turns a video into an executable 3D Blender scene program so coding agents edit camera, physics, layout and appearance by writing Blender code; ships as skill, MCP and CLI",
+    "zh-TW": "把影片轉成可執行的 3D Blender 場景程式，讓 coding agent 透過程式修改鏡頭、物理、構圖與外觀；提供 skill、MCP 與 CLI"
+   },
+   "tasks": [
+    "3d.blender",
+    "edit.trim-concat"
+   ],
+   "interfaces": [
+    "agent-skill",
+    "mcp",
+    "cli"
+   ],
+   "runs_in": [
+    "claude-code",
+    "codex",
+    "cursor"
+   ],
+   "license": {
+    "spdx": "Apache-2.0",
+    "name": "Apache-2.0",
+    "class": "permissive",
+    "commercial_use": "yes"
+   },
+   "agent": {
+    "skills": true,
+    "mcp": true,
+    "plugin_manifests": [
+     "claude",
+     "codex",
+     "cursor"
+    ],
+    "agent_docs": [
+     "AGENTS.md",
+     "CLAUDE.md"
+    ]
+   },
+   "github": {
+    "stars": 28,
+    "last_push": "2026-12-26",
+    "created_at": "2026-12-23",
+    "latest_release": null,
+    "archived": false,
+    "language": "Python",
+    "license_detected": "NOASSERTION",
+    "description": "Edit real videos by writing Blender 3D scene code with any Coding Agent (Claude Code, Codex, Antigravity, DSH, Gemini, Cursor) — Skill, MCP & CLI (arXiv:2612.39604)"
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-12-28",
+    "history": [
+     {
+      "date": "2026-12-28",
+      "from": null,
+      "to": "listed",
+      "by": "@romanticamaj",
+      "reason": "Sub radar pick (2026-12-19 to 2026-12-28); Gary approved adding the recommended items (t45u)"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/nagara214/video-editing-as-coding",
+      "author": "@romanticamaj",
+      "date": "2026-12-28",
+      "evidence": "Recommended in Sub's radar candidate report for 2026-12-19 to 2026-12-28; Gary said 加 (t45u). Repo, stars and license checked via GitHub API on 2026-12-28."
+     }
+    ],
+    "verified_on": "2026-12-28"
+   },
+   "home_domain": "video",
+   "domains": [
+    "video"
+   ],
+   "health": "active",
+   "agent_score": 3,
+   "url": "https://github.com/nagara214/video-editing-as-coding"
+  },
+  {
    "id": "vork",
    "name": "vork",
    "kind": "framework",
@@ -245,14 +550,14 @@
     "mcp": false
    },
    "github": {
-    "stars": 1788,
-    "last_push": "2026-11-27",
+    "stars": 2877,
+    "last_push": "2026-12-28",
     "created_at": "2026-11-05",
-    "latest_release": "v0.6.3",
+    "latest_release": "v0.9.7",
     "archived": false,
     "language": "Rust",
     "license_detected": "NOASSERTION",
-    "description": "Headless 3D, VFX, and motion graphics engine for agents"
+    "description": "3D, VFX and motion graphics engine for AI agents. Written in Rust on Vulkan and Metal to render fast on your GPU."
    },
    "lifecycle": {
     "status": "listed",
@@ -345,9 +650,9 @@
     ]
    },
    "github": {
-    "stars": 119741,
-    "last_push": "2026-11-29",
-    "latest_release": "r187",
+    "stars": 123119,
+    "last_push": "2026-12-28",
+    "latest_release": "r188",
     "archived": false,
     "language": "JavaScript",
     "license_detected": "MIT",
@@ -445,8 +750,8 @@
     }
    ],
    "github": {
-    "stars": 34024,
-    "last_push": "2026-10-21",
+    "stars": 34728,
+    "last_push": "2026-12-08",
     "latest_release": "v9.8.2",
     "archived": false,
     "language": "TypeScript",
@@ -542,9 +847,9 @@
     }
    ],
    "github": {
-    "stars": 26531,
-    "last_push": "2026-11-27",
-    "latest_release": "9.38.0",
+    "stars": 26842,
+    "last_push": "2026-12-28",
+    "latest_release": "9.40.0",
     "archived": false,
     "language": "TypeScript",
     "license_detected": "Apache-2.0",
@@ -583,6 +888,77 @@
    "health": "active",
    "agent_score": 1,
    "url": "https://github.com/BabylonJS/Babylon.js"
+  },
+  {
+   "id": "clipy",
+   "name": "Clipy",
+   "kind": "app",
+   "source": {
+    "repo": "https://github.com/clipy-recorder/clipy",
+    "homepage": "https://clipy.online"
+   },
+   "summary": {
+    "en": "Open-source, AI-native screen recorder designed so coding agents can understand your screen recordings and voice narration; ships a Claude Code watch plugin.",
+    "zh-TW": "開源 AI-native 螢幕錄影工具，讓 coding agent 看得懂錄下的畫面與口白，附 Claude Code watch 外掛"
+   },
+   "tasks": [
+    "analysis.scene-detect"
+   ],
+   "interfaces": [
+    "desktop-app",
+    "plugin"
+   ],
+   "license": {
+    "spdx": "Apache-2.0",
+    "name": "Apache-2.0",
+    "class": "permissive",
+    "commercial_use": "yes"
+   },
+   "agent": {
+    "skills": false,
+    "mcp": false
+   },
+   "github": {
+    "stars": 6110,
+    "last_push": "2026-12-28",
+    "created_at": "2026-11-22",
+    "latest_release": "v1.1.121",
+    "archived": false,
+    "language": "Rust",
+    "license_detected": "Apache-2.0",
+    "description": "Open-source AI screen recorder and Loom alternative for Mac, Windows and Linux. Record your screen and talk: AI agents like Claude Code, Codex and Cursor get the transcript, key moments and screenshots."
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-12-18",
+    "history": [
+     {
+      "date": "2026-12-18",
+      "from": null,
+      "to": "listed",
+      "by": "@romanticamaj",
+      "reason": "Sub 2-month radar Top Pick; Gary approved (t24u)"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/clipy-recorder/clipy",
+      "author": "@romanticamaj",
+      "date": "2026-12-18",
+      "evidence": "Sub radar (2026-11-29 tool-scout); Gary approved batch add (t24u)."
+     }
+    ],
+    "verified_on": "2026-12-18"
+   },
+   "home_domain": "video",
+   "domains": [
+    "video"
+   ],
+   "health": "active",
+   "agent_score": 0,
+   "url": "https://github.com/clipy-recorder/clipy"
   },
   {
    "id": "pyscenedetect",
@@ -631,10 +1007,10 @@
     }
    ],
    "github": {
-    "stars": 5690,
-    "last_push": "2026-11-29",
+    "stars": 5918,
+    "last_push": "2026-12-28",
     "created_at": "2014-06-04",
-    "latest_release": "v0.7.3",
+    "latest_release": "v0.7.4",
     "archived": false,
     "language": "Python",
     "license_detected": "BSD-3-Clause",
@@ -716,10 +1092,10 @@
     }
    ],
    "github": {
-    "stars": 211600,
-    "last_push": "2026-11-24",
+    "stars": 218979,
+    "last_push": "2026-12-26",
     "created_at": "2020-10-26",
-    "latest_release": "2026.11.23",
+    "latest_release": "2026.12.12",
     "archived": false,
     "language": "Python",
     "license_detected": "Unlicense",
@@ -754,6 +1130,162 @@
    "health": "active",
    "agent_score": 2,
    "url": "https://github.com/yt-dlp/yt-dlp"
+  },
+  {
+   "id": "vidbee",
+   "name": "VidBee",
+   "kind": "app",
+   "source": {
+    "repo": "https://github.com/nexmoe/VidBee",
+    "homepage": "https://vidbee.org"
+   },
+   "summary": {
+    "en": "Download video and audio from 1000+ sites, transcribe locally with speaker labels, and summarize, translate, or chat with your media using your preferred AI provider.",
+    "zh-TW": "從上千個網站下載影音，本機轉錄（含說話者標記）並摘要、翻譯"
+   },
+   "tasks": [
+    "asset.download"
+   ],
+   "interfaces": [
+    "agent-skill"
+   ],
+   "license": {
+    "spdx": "MIT",
+    "name": "MIT",
+    "class": "permissive",
+    "commercial_use": "yes"
+   },
+   "agent": {
+    "skills": true,
+    "mcp": false
+   },
+   "github": {
+    "stars": 11373,
+    "last_push": "2026-12-24",
+    "created_at": "2025-10-22",
+    "latest_release": "v2.6.1",
+    "archived": false,
+    "language": "TypeScript",
+    "license_detected": "MIT",
+    "description": "Download video and audio from 1000+ sites, transcribe locally with speaker labels, and summarize, translate, or chat with your media using your preferred AI provider."
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-12-29",
+    "history": [
+     {
+      "date": "2026-12-29",
+      "from": null,
+      "to": "candidate",
+      "by": "bot:discover",
+      "reason": "GitHub search: topic:subtitles stars:>=300 pushed:>=2026-07-02"
+     },
+     {
+      "date": "2026-12-29",
+      "from": "candidate",
+      "to": "listed",
+      "by": "@romanticamaj",
+      "reason": "approved in review",
+      "ref": "chat 2026-12-29"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/search?q=topic:subtitles+stars:>=300+pushed:>=2026-07-02&type=repositories",
+      "author": "bot:discover",
+      "date": "2026-12-29",
+      "evidence": "GitHub search: topic:subtitles stars:>=300 pushed:>=2026-07-02 · matched: video"
+     }
+    ],
+    "verified_on": "2026-12-29"
+   },
+   "home_domain": "video",
+   "domains": [
+    "video"
+   ],
+   "health": "active",
+   "agent_score": 3,
+   "url": "https://github.com/nexmoe/VidBee"
+  },
+  {
+   "id": "youtube-transcript-skills",
+   "name": "youtube-transcript-skills",
+   "kind": "agent-skill",
+   "source": {
+    "repo": "https://github.com/tubeagentkit/youtube-transcript-skills",
+    "homepage": "https://getyoutubetranscript.com"
+   },
+   "summary": {
+    "en": "YouTube transcript Agent Skill for Claude Code, Cursor, Codex and OpenClaw: fetch YouTube video transcripts, search videos, browse channels and playlists.",
+    "zh-TW": "抓 YouTube 逐字稿、搜尋影片、瀏覽頻道的 agent skill"
+   },
+   "tasks": [
+    "asset.download"
+   ],
+   "interfaces": [
+    "agent-skill"
+   ],
+   "license": {
+    "spdx": "MIT",
+    "name": "MIT",
+    "class": "permissive",
+    "commercial_use": "yes"
+   },
+   "agent": {
+    "skills": true,
+    "mcp": false
+   },
+   "github": {
+    "stars": 43,
+    "last_push": "2026-12-29",
+    "created_at": "2026-09-12",
+    "latest_release": null,
+    "archived": false,
+    "language": "Shell",
+    "license_detected": "MIT",
+    "description": "YouTube transcript Agent Skill for Claude Code, Cursor, Codex and OpenClaw: fetch YouTube video transcripts, search videos, browse channels and playlists."
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-12-29",
+    "history": [
+     {
+      "date": "2026-12-29",
+      "from": null,
+      "to": "candidate",
+      "by": "issue:@pushkarsingh32",
+      "reason": "hub issue #7; facts verified via GitHub API 2026-12-29"
+     },
+     {
+      "date": "2026-12-29",
+      "from": "candidate",
+      "to": "listed",
+      "by": "@romanticamaj",
+      "reason": "approved in review",
+      "ref": "chat 2026-12-29"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/romanticamaj/awesome-hub-gh/issues/7",
+      "author": "issue:@pushkarsingh32",
+      "date": "2026-12-29",
+      "evidence": "hub issue #7; facts verified via GitHub API 2026-12-29"
+     }
+    ],
+    "verified_on": "2026-12-29"
+   },
+   "home_domain": "video",
+   "domains": [
+    "video"
+   ],
+   "health": "active",
+   "agent_score": 3,
+   "url": "https://github.com/tubeagentkit/youtube-transcript-skills"
   },
   {
    "id": "deepfilternet",
@@ -797,7 +1329,7 @@
     "mcp": false
    },
    "github": {
-    "stars": 5132,
+    "stars": 5305,
     "last_push": "2026-11-06",
     "created_at": "2021-10-10",
     "latest_release": "v0.5.6",
@@ -898,14 +1430,14 @@
     }
    ],
    "github": {
-    "stars": 1546,
-    "last_push": "2026-11-28",
+    "stars": 1555,
+    "last_push": "2026-12-27",
     "created_at": "2014-07-31",
-    "latest_release": "v1.45.4",
+    "latest_release": "v1.47.8",
     "archived": false,
     "language": "HTML",
     "license_detected": "NOASSERTION",
-    "description": "Audio Normalization for Python/ffmpeg"
+    "description": "Audio Normalization Toolkit for ffmpeg"
    },
    "lifecycle": {
     "status": "listed",
@@ -986,7 +1518,7 @@
     }
    ],
    "github": {
-    "stars": 3615,
+    "stars": 3772,
     "last_push": "2026-10-26",
     "created_at": "2023-11-16",
     "latest_release": null,
@@ -1081,8 +1613,8 @@
     ]
    },
    "github": {
-    "stars": 6056,
-    "last_push": "2026-11-22",
+    "stars": 8015,
+    "last_push": "2026-12-19",
     "latest_release": "v1.0.0",
     "archived": false,
     "language": "Python",
@@ -1263,7 +1795,7 @@
     }
    ],
    "github": {
-    "stars": 113734,
+    "stars": 116535,
     "last_push": "2026-08-31",
     "latest_release": "v20250625",
     "archived": false,
@@ -1353,8 +1885,8 @@
    ],
    "install": "pip install faster-whisper",
    "github": {
-    "stars": 27113,
-    "last_push": "2026-11-25",
+    "stars": 27889,
+    "last_push": "2026-12-21",
     "created_at": "2023-02-11",
     "latest_release": "v1.2.1",
     "archived": false,
@@ -1446,8 +1978,8 @@
     }
    ],
    "github": {
-    "stars": 23182,
-    "last_push": "2026-11-29",
+    "stars": 23700,
+    "last_push": "2026-12-28",
     "created_at": "2022-09-24",
     "latest_release": "v1.4.5",
     "archived": false,
@@ -1515,8 +2047,8 @@
     "mcp": false
    },
    "github": {
-    "stars": 1785,
-    "last_push": "2026-11-20",
+    "stars": 1790,
+    "last_push": "2026-12-08",
     "created_at": "2025-09-22",
     "latest_release": "v2.0.2",
     "archived": false,
@@ -1691,7 +2223,7 @@
     "zh-CN"
    ],
    "github": {
-    "stars": 16657,
+    "stars": 16893,
     "last_push": "2026-09-12",
     "created_at": "2024-10-31",
     "latest_release": "v1.4.2",
@@ -1779,10 +2311,10 @@
     "zh-CN"
    ],
    "github": {
-    "stars": 19432,
-    "last_push": "2026-11-13",
+    "stars": 19856,
+    "last_push": "2026-12-28",
     "created_at": "2024-08-09",
-    "latest_release": "v3.2.0",
+    "latest_release": "v3.3.0",
     "archived": false,
     "language": "Python",
     "license_detected": "Apache-2.0",
@@ -1818,6 +2350,84 @@
    "health": "active",
    "agent_score": 0,
    "url": "https://github.com/Huanshere/VideoLingo"
+  },
+  {
+   "id": "opencreator",
+   "name": "OpenCreator",
+   "kind": "app",
+   "source": {
+    "repo": "https://github.com/krillinai/OpenCreator",
+    "homepage": "https://www.open-creator.ai"
+   },
+   "summary": {
+    "en": "Formerly KrillinAI, VideoTranslation and Dubbing Tool for 120+ Languages. Open-source AI workspace for creators, powered by Codex. Video downloader, video translation, create videos, images, audios, a",
+    "zh-TW": "原 KrillinAI：支援 120 多種語言的影片翻譯與配音工具，現為創作者 AI 工作台"
+   },
+   "tasks": [
+    "captions.translate"
+   ],
+   "interfaces": [
+    "agent-skill"
+   ],
+   "license": {
+    "spdx": "Apache-2.0",
+    "name": "Apache-2.0",
+    "class": "permissive",
+    "commercial_use": "yes"
+   },
+   "agent": {
+    "skills": true,
+    "mcp": false
+   },
+   "github": {
+    "stars": 15218,
+    "last_push": "2026-12-29",
+    "created_at": "2024-12-17",
+    "latest_release": "v3.3.10",
+    "archived": false,
+    "language": "TypeScript",
+    "license_detected": "Apache-2.0",
+    "description": "Formerly KrillinAI, VideoTranslation and Dubbing Tool for 120+ Languages. Open-source AI workspace for creators, powered by Codex. Video downloader, video translation, create videos, images, audios, and edits with Agents in one place. For your Social Media like YouTube, TikTok, Instagram, etc."
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-12-29",
+    "history": [
+     {
+      "date": "2026-12-29",
+      "from": null,
+      "to": "candidate",
+      "by": "bot:discover",
+      "reason": "GitHub search: topic:video-editing stars:>=300 pushed:>=2026-07-02"
+     },
+     {
+      "date": "2026-12-29",
+      "from": "candidate",
+      "to": "listed",
+      "by": "@romanticamaj",
+      "reason": "approved in review",
+      "ref": "chat 2026-12-29"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/search?q=topic:video-editing+stars:>=300+pushed:>=2026-07-02&type=repositories",
+      "author": "bot:discover",
+      "date": "2026-12-29",
+      "evidence": "GitHub search: topic:video-editing stars:>=300 pushed:>=2026-07-02 · matched: video, editing"
+     }
+    ],
+    "verified_on": "2026-12-29"
+   },
+   "home_domain": "video",
+   "domains": [
+    "video"
+   ],
+   "health": "active",
+   "agent_score": 3,
+   "url": "https://github.com/krillinai/OpenCreator"
   },
   {
    "id": "whisperx",
@@ -1872,8 +2482,8 @@
     }
    ],
    "github": {
-    "stars": 26220,
-    "last_push": "2026-11-21",
+    "stars": 27230,
+    "last_push": "2026-12-24",
     "created_at": "2022-12-09",
     "latest_release": "v3.8.6",
     "archived": false,
@@ -1975,7 +2585,7 @@
     }
    ],
    "github": {
-    "stars": 62830,
+    "stars": 73273,
     "last_push": "2026-11-11",
     "latest_release": null,
     "archived": false,
@@ -2066,8 +2676,8 @@
     ]
    },
    "github": {
-    "stars": 23462,
-    "last_push": "2026-11-15",
+    "stars": 34587,
+    "last_push": "2026-12-26",
     "latest_release": null,
     "archived": false,
     "language": "JavaScript",
@@ -2153,7 +2763,7 @@
     "mcp": false
    },
    "github": {
-    "stars": 3883,
+    "stars": 5199,
     "last_push": "2026-11-23",
     "latest_release": null,
     "archived": false,
@@ -2263,9 +2873,9 @@
     ]
    },
    "github": {
-    "stars": 110170,
-    "last_push": "2026-11-29",
-    "latest_release": "open-design-v0.27.2",
+    "stars": 113769,
+    "last_push": "2026-12-28",
+    "latest_release": "open-design-v0.27.4",
     "archived": false,
     "language": "TypeScript",
     "license_detected": "Apache-2.0",
@@ -2303,6 +2913,155 @@
    "health": "active",
    "agent_score": 3,
    "url": "https://github.com/nexu-io/open-design"
+  },
+  {
+   "id": "autoclip",
+   "name": "AutoClip",
+   "kind": "app",
+   "source": {
+    "repo": "https://github.com/zhouxiaoka/autoclip",
+    "homepage": "https://autoclip.tv/"
+   },
+   "summary": {
+    "en": "Local-first open-source OpusClip alternative with MCP server: turns long videos and podcasts into captioned short clips with titles and hooks.",
+    "zh-TW": "開源本機優先的 OpusClip 替代品（附 MCP server）：把長片與 podcast 自動剪成帶字幕短影音，附封面與發佈文案"
+   },
+   "tasks": [
+    "edit.highlight"
+   ],
+   "interfaces": [
+    "desktop-app",
+    "mcp"
+   ],
+   "license": {
+    "spdx": "MIT",
+    "name": "MIT",
+    "class": "permissive",
+    "commercial_use": "yes"
+   },
+   "agent": {
+    "skills": false,
+    "mcp": true
+   },
+   "github": {
+    "stars": 25439,
+    "last_push": "2026-12-27",
+    "created_at": "2025-07-08",
+    "latest_release": "v1.8.3",
+    "archived": false,
+    "language": "Python",
+    "license_detected": "MIT",
+    "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。"
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-12-18",
+    "history": [
+     {
+      "date": "2026-12-18",
+      "from": null,
+      "to": "listed",
+      "by": "@romanticamaj",
+      "reason": "Sub 2-month radar Top Pick; Gary approved (t24u)"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/zhouxiaoka/autoclip",
+      "author": "@romanticamaj",
+      "date": "2026-12-18",
+      "evidence": "Sub radar (2026-11-20 tool-scout); Gary approved batch add (t24u)."
+     }
+    ],
+    "verified_on": "2026-12-18"
+   },
+   "home_domain": "video",
+   "domains": [
+    "video"
+   ],
+   "health": "active",
+   "agent_score": 3,
+   "url": "https://github.com/zhouxiaoka/autoclip"
+  },
+  {
+   "id": "openshorts",
+   "name": "openshorts",
+   "kind": "app",
+   "source": {
+    "repo": "https://github.com/mutonby/openshorts",
+    "homepage": "https://www.openshorts.app/"
+   },
+   "summary": {
+    "en": "Open source AI clip generator: turns long videos into viral 9:16 shorts with AI moment detection, face tracking, subtitles and dubbing. Self-host free with Docker (MIT), or use the cloud with GPU spee",
+    "zh-TW": "開源 AI 短片產生器：自動找亮點、追蹤人臉，把長片剪成 9:16 短影音"
+   },
+   "tasks": [
+    "edit.highlight"
+   ],
+   "interfaces": [
+    "agent-skill"
+   ],
+   "license": {
+    "spdx": "MIT",
+    "name": "MIT",
+    "class": "permissive",
+    "commercial_use": "yes"
+   },
+   "agent": {
+    "skills": true,
+    "mcp": false
+   },
+   "github": {
+    "stars": 10961,
+    "last_push": "2026-12-29",
+    "created_at": "2025-12-19",
+    "latest_release": null,
+    "archived": false,
+    "language": "Python",
+    "license_detected": "MIT",
+    "description": "Open source AI clip generator: turns long videos into viral 9:16 shorts with AI moment detection, face tracking, subtitles and dubbing. Self-host free with Docker (MIT), or use the cloud with GPU speed from $12/mo. MCP server and API for AI agents."
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-12-29",
+    "history": [
+     {
+      "date": "2026-12-29",
+      "from": null,
+      "to": "candidate",
+      "by": "bot:discover",
+      "reason": "GitHub search: topic:video-editing stars:>=300 pushed:>=2026-07-02"
+     },
+     {
+      "date": "2026-12-29",
+      "from": "candidate",
+      "to": "listed",
+      "by": "@romanticamaj",
+      "reason": "approved in review",
+      "ref": "chat 2026-12-29"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/search?q=topic:video-editing+stars:>=300+pushed:>=2026-07-02&type=repositories",
+      "author": "bot:discover",
+      "date": "2026-12-29",
+      "evidence": "GitHub search: topic:video-editing stars:>=300 pushed:>=2026-07-02 · matched: video, editing, clip, shorts, reels"
+     }
+    ],
+    "verified_on": "2026-12-29"
+   },
+   "home_domain": "video",
+   "domains": [
+    "video"
+   ],
+   "health": "active",
+   "agent_score": 3,
+   "url": "https://github.com/mutonby/openshorts"
   },
   {
    "id": "ai-youtube-shorts-generator",
@@ -2344,8 +3103,8 @@
     "mcp": false
    },
    "github": {
-    "stars": 6628,
-    "last_push": "2026-11-24",
+    "stars": 6900,
+    "last_push": "2026-12-18",
     "created_at": "2024-06-28",
     "latest_release": null,
     "archived": false,
@@ -2437,8 +3196,8 @@
     "zh-CN"
    ],
    "github": {
-    "stars": 7863,
-    "last_push": "2026-11-23",
+    "stars": 7902,
+    "last_push": "2026-12-21",
     "created_at": "2022-10-28",
     "latest_release": null,
     "archived": false,
@@ -2526,10 +3285,10 @@
     }
    ],
    "github": {
-    "stars": 6219,
-    "last_push": "2026-11-28",
+    "stars": 6650,
+    "last_push": "2026-12-27",
     "created_at": "2020-04-30",
-    "latest_release": "31.11.0",
+    "latest_release": "31.13.0",
     "archived": false,
     "language": "Nim",
     "license_detected": "Unlicense",
@@ -2600,7 +3359,7 @@
     "mcp": false
    },
    "github": {
-    "stars": 99592,
+    "stars": 101218,
     "last_push": "2026-09-24",
     "created_at": "2025-06-22",
     "latest_release": "v0.3.0",
@@ -2678,7 +3437,7 @@
     "mcp": false
    },
    "github": {
-    "stars": 31732,
+    "stars": 32826,
     "last_push": "2026-10-08",
     "created_at": "2026-04-12",
     "latest_release": null,
@@ -2728,6 +3487,162 @@
    "url": "https://github.com/browser-use/video-use"
   },
   {
+   "id": "concat",
+   "name": "Concat",
+   "kind": "app",
+   "source": {
+    "repo": "https://github.com/jub0t/Concat",
+    "homepage": "https://concatapp.com"
+   },
+   "summary": {
+    "en": "The open-source CapCut alternative (with MCP).",
+    "zh-TW": "開源的 CapCut 替代品，內建 MCP 讓 agent 一起剪"
+   },
+   "tasks": [
+    "edit.trim-concat"
+   ],
+   "interfaces": [
+    "library"
+   ],
+   "license": {
+    "spdx": "AGPL-3.0",
+    "name": "AGPL-3.0",
+    "class": "copyleft",
+    "commercial_use": "yes"
+   },
+   "agent": {
+    "skills": false,
+    "mcp": false
+   },
+   "github": {
+    "stars": 30312,
+    "last_push": "2026-12-28",
+    "created_at": "2026-08-25",
+    "latest_release": "v0.2.15",
+    "archived": false,
+    "language": "Rust",
+    "license_detected": "AGPL-3.0",
+    "description": "The open-source CapCut alternative (with MCP)."
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-12-29",
+    "history": [
+     {
+      "date": "2026-12-29",
+      "from": null,
+      "to": "candidate",
+      "by": "bot:discover",
+      "reason": "GitHub search: topic:video-editing stars:>=300 pushed:>=2026-07-02"
+     },
+     {
+      "date": "2026-12-29",
+      "from": "candidate",
+      "to": "listed",
+      "by": "@romanticamaj",
+      "reason": "approved in review",
+      "ref": "chat 2026-12-29"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/search?q=topic:video-editing+stars:>=300+pushed:>=2026-07-02&type=repositories",
+      "author": "bot:discover",
+      "date": "2026-12-29",
+      "evidence": "GitHub search: topic:video-editing stars:>=300 pushed:>=2026-07-02 · matched: video, editing, ffmpeg, shorts"
+     }
+    ],
+    "verified_on": "2026-12-29"
+   },
+   "home_domain": "video",
+   "domains": [
+    "video"
+   ],
+   "health": "active",
+   "agent_score": 1,
+   "url": "https://github.com/jub0t/Concat"
+  },
+  {
+   "id": "filmcraft",
+   "name": "filmcraft",
+   "kind": "app",
+   "source": {
+    "repo": "https://github.com/storytold/filmcraft",
+    "homepage": "https://getartcraft.com/apps/filmcraft"
+   },
+   "summary": {
+    "en": "FilmCraft: An open-source, nonlinear video editor written from scratch in pure Rust",
+    "zh-TW": "用純 Rust 從零寫的開源非線性剪輯軟體"
+   },
+   "tasks": [
+    "edit.trim-concat"
+   ],
+   "interfaces": [
+    "library"
+   ],
+   "license": {
+    "spdx": "Apache-2.0",
+    "name": "Apache-2.0",
+    "class": "permissive",
+    "commercial_use": "yes"
+   },
+   "agent": {
+    "skills": false,
+    "mcp": false
+   },
+   "github": {
+    "stars": 20482,
+    "last_push": "2026-12-29",
+    "created_at": "2026-09-30",
+    "latest_release": "v0.21.1",
+    "archived": false,
+    "language": "Rust",
+    "license_detected": "Apache-2.0",
+    "description": "FilmCraft: An open-source, nonlinear video editor written from scratch in pure Rust"
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-12-29",
+    "history": [
+     {
+      "date": "2026-12-29",
+      "from": null,
+      "to": "candidate",
+      "by": "bot:discover",
+      "reason": "GitHub search: topic:video-editing stars:>=300 pushed:>=2026-07-02"
+     },
+     {
+      "date": "2026-12-29",
+      "from": "candidate",
+      "to": "listed",
+      "by": "@romanticamaj",
+      "reason": "approved in review",
+      "ref": "chat 2026-12-29"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/search?q=topic:video-editing+stars:>=300+pushed:>=2026-07-02&type=repositories",
+      "author": "bot:discover",
+      "date": "2026-12-29",
+      "evidence": "GitHub search: topic:video-editing stars:>=300 pushed:>=2026-07-02 · matched: video, editing"
+     }
+    ],
+    "verified_on": "2026-12-29"
+   },
+   "home_domain": "video",
+   "domains": [
+    "video"
+   ],
+   "health": "active",
+   "agent_score": 1,
+   "url": "https://github.com/storytold/filmcraft"
+  },
+  {
    "id": "moviepy",
    "name": "MoviePy",
    "kind": "library",
@@ -2767,7 +3682,7 @@
    },
    "install": "pip install moviepy",
    "github": {
-    "stars": 15234,
+    "stars": 15449,
     "last_push": "2026-08-26",
     "created_at": "2013-08-12",
     "latest_release": "v2.2.1",
@@ -2807,6 +3722,75 @@
    "url": "https://github.com/Zulko/moviepy"
   },
   {
+   "id": "davinci-resolve-mcp",
+   "name": "davinci-resolve-mcp",
+   "kind": "mcp-server",
+   "source": {
+    "repo": "https://github.com/samuelgursky/davinci-resolve-mcp"
+   },
+   "summary": {
+    "en": "MCP server for DaVinci Resolve Studio enabling Claude, Cursor, and other agents to control timelines, clips, and color workflows directly.",
+    "zh-TW": "DaVinci Resolve Studio 的 MCP server，讓 Claude／Cursor 等 agent 直接操控剪輯時間軸與調色流程"
+   },
+   "tasks": [
+    "edit.trim-concat"
+   ],
+   "interfaces": [
+    "mcp"
+   ],
+   "license": {
+    "spdx": "MIT",
+    "name": "MIT",
+    "class": "permissive",
+    "commercial_use": "yes"
+   },
+   "agent": {
+    "skills": false,
+    "mcp": true
+   },
+   "github": {
+    "stars": 5003,
+    "last_push": "2026-12-28",
+    "created_at": "2025-03-18",
+    "latest_release": "v11.18.13",
+    "archived": false,
+    "language": "Python",
+    "license_detected": "MIT",
+    "description": "MCP server integration for DaVinci Resolve Studio"
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-12-18",
+    "history": [
+     {
+      "date": "2026-12-18",
+      "from": null,
+      "to": "listed",
+      "by": "@romanticamaj",
+      "reason": "Sub 2-month radar Top Pick; Gary approved (t24u)"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/samuelgursky/davinci-resolve-mcp",
+      "author": "@romanticamaj",
+      "date": "2026-12-18",
+      "evidence": "Sub radar (2026-12-07 tool-scout); Gary approved batch add (t24u)."
+     }
+    ],
+    "verified_on": "2026-12-18"
+   },
+   "home_domain": "video",
+   "domains": [
+    "video"
+   ],
+   "health": "active",
+   "agent_score": 3,
+   "url": "https://github.com/samuelgursky/davinci-resolve-mcp"
+  },
+  {
    "id": "openchatcut",
    "name": "OpenChatCut",
    "kind": "app",
@@ -2835,10 +3819,10 @@
     "mcp": true
    },
    "github": {
-    "stars": 3406,
-    "last_push": "2026-11-12",
+    "stars": 3852,
+    "last_push": "2026-12-25",
     "created_at": "2026-07-15",
-    "latest_release": "v0.2.17",
+    "latest_release": "v0.2.18",
     "archived": false,
     "language": "TypeScript",
     "license_detected": "AGPL-3.0",
@@ -2913,10 +3897,10 @@
     "mcp": true
    },
    "github": {
-    "stars": 1101,
-    "last_push": "2026-11-18",
+    "stars": 1233,
+    "last_push": "2026-12-28",
     "created_at": "2026-06-25",
-    "latest_release": "v1.11.1",
+    "latest_release": "v1.12.0",
     "archived": false,
     "language": "JavaScript",
     "license_detected": "Apache-2.0",
@@ -2991,10 +3975,10 @@
     "mcp": false
    },
    "github": {
-    "stars": 30875,
-    "last_push": "2026-11-29",
+    "stars": 31329,
+    "last_push": "2026-12-27",
     "created_at": "2023-08-17",
-    "latest_release": "3.9.2",
+    "latest_release": "3.10.1",
     "archived": false,
     "language": "Python",
     "license_detected": "NOASSERTION",
@@ -3039,6 +4023,83 @@
    "health": "active",
    "agent_score": 0,
    "url": "https://github.com/facefusion/facefusion"
+  },
+  {
+   "id": "practical-rife",
+   "name": "Practical-RIFE",
+   "kind": "model",
+   "source": {
+    "repo": "https://github.com/hzwer/Practical-RIFE"
+   },
+   "summary": {
+    "en": "More practical frame interpolation approach.",
+    "zh-TW": "RIFE 補幀模型的實用版，持續更新，是開源補幀的事實標準"
+   },
+   "tasks": [
+    "fx.interpolate"
+   ],
+   "interfaces": [
+    "library"
+   ],
+   "license": {
+    "spdx": "MIT",
+    "name": "MIT",
+    "class": "permissive",
+    "commercial_use": "yes"
+   },
+   "agent": {
+    "skills": false,
+    "mcp": false
+   },
+   "github": {
+    "stars": 1114,
+    "last_push": "2026-12-27",
+    "created_at": "2021-06-16",
+    "latest_release": null,
+    "archived": false,
+    "language": "Python",
+    "license_detected": "MIT",
+    "description": "More practical frame interpolation approach."
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-12-29",
+    "history": [
+     {
+      "date": "2026-12-29",
+      "from": null,
+      "to": "candidate",
+      "by": "bot:patrol",
+      "reason": "patrol 2026-12-29: fx.interpolate had 0 tools; RIFE is the standard open frame-interpolation model, this is the maintained repo (pushed 2026-12-27)"
+     },
+     {
+      "date": "2026-12-29",
+      "from": "candidate",
+      "to": "listed",
+      "by": "@romanticamaj",
+      "reason": "approved in review",
+      "ref": "chat 2026-12-29"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/hzwer/Practical-RIFE",
+      "author": "bot:patrol",
+      "date": "2026-12-29",
+      "evidence": "patrol 2026-12-29: fx.interpolate had 0 tools; RIFE is the standard open frame-interpolation model, this is the maintained repo (pushed 2026-12-27)"
+     }
+    ],
+    "verified_on": "2026-12-29"
+   },
+   "home_domain": "video",
+   "domains": [
+    "video"
+   ],
+   "health": "active",
+   "agent_score": 1,
+   "url": "https://github.com/hzwer/Practical-RIFE"
   },
   {
    "id": "rembg",
@@ -3096,9 +4157,9 @@
     }
    ],
    "github": {
-    "stars": 25773,
-    "last_push": "2026-11-24",
-    "latest_release": "v2.0.88",
+    "stars": 26441,
+    "last_push": "2026-12-26",
+    "latest_release": "v2.0.98",
     "archived": false,
     "language": "Python",
     "license_detected": "MIT",
@@ -3197,7 +4258,7 @@
     }
    ],
    "github": {
-    "stars": 37749,
+    "stars": 38443,
     "last_push": "2024-08-06",
     "latest_release": "v0.3.0",
     "archived": false,
@@ -3237,7 +4298,7 @@
      }
     ],
     "flags": [
-     "no push for 846 days"
+     "no push for 874 days"
     ]
    },
    "home_domain": "video",
@@ -3278,7 +4339,7 @@
     "mcp": false
    },
    "github": {
-    "stars": 22939,
+    "stars": 23318,
     "last_push": "2026-03-07",
     "created_at": "2018-02-24",
     "latest_release": "6.4.0",
@@ -3329,6 +4390,84 @@
    "url": "https://github.com/k4yt3x/video2x"
   },
   {
+   "id": "langcore-live2d-studio",
+   "name": "LangCore Live2D Studio",
+   "kind": "app",
+   "source": {
+    "repo": "https://github.com/Misakago/langcore-live2d-studio",
+    "homepage": "https://langcore-live2d-studio.togetherconsider.workers.dev"
+   },
+   "summary": {
+    "en": "Open-source WebGL2 Live2D animation and local face-tracking studio: rig a character from layered art and drive it with your webcam",
+    "zh-TW": "開源 WebGL2 Live2D 動畫與本地面捕工作台：用分層素材綁定角色，透過網路攝影機即時驅動"
+   },
+   "tasks": [
+    "gen.avatar"
+   ],
+   "interfaces": [
+    "web-app",
+    "desktop-app"
+   ],
+   "license": {
+    "spdx": "AGPL-3.0",
+    "name": "AGPL-3.0",
+    "class": "copyleft",
+    "commercial_use": "yes"
+   },
+   "agent": {
+    "skills": false,
+    "mcp": false,
+    "agent_docs": [
+     "AGENTS.md"
+    ]
+   },
+   "github": {
+    "stars": 4171,
+    "last_push": "2026-12-28",
+    "created_at": "2026-12-09",
+    "latest_release": "v2.1.0",
+    "archived": false,
+    "language": "TypeScript",
+    "license_detected": "AGPL-3.0",
+    "description": "LangCore Live2D Studio · 语核酱公益站 · 开源 WebGL2 动画与本地面捕工作台"
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-12-28",
+    "history": [
+     {
+      "date": "2026-12-28",
+      "from": null,
+      "to": "listed",
+      "by": "@romanticamaj",
+      "reason": "Sub radar pick (2026-12-19 to 2026-12-28); Gary approved adding the recommended items (t45u)"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/Misakago/langcore-live2d-studio",
+      "author": "@romanticamaj",
+      "date": "2026-12-28",
+      "evidence": "Recommended in Sub's radar candidate report for 2026-12-19 to 2026-12-28; Gary said 加 (t45u). Repo, stars and license checked via GitHub API on 2026-12-28."
+     }
+    ],
+    "verified_on": "2026-12-28"
+   },
+   "notes": {
+    "en": "The README warns that third-party Windows installers (LangCore-Live2D-Studio-x64) are not official and may contain malware; download only from the official repo or releases.",
+    "zh-TW": "README 警告第三方散布的 Windows 安裝包（LangCore-Live2D-Studio-x64）非官方且疑似含惡意程式，請只從官方 repo 或 Releases 下載。"
+   },
+   "home_domain": "video",
+   "domains": [
+    "video"
+   ],
+   "health": "active",
+   "agent_score": 0,
+   "url": "https://github.com/Misakago/langcore-live2d-studio"
+  },
+  {
    "id": "ultralight-digital-human",
    "name": "Ultralight-Digital-Human",
    "kind": "model",
@@ -3356,7 +4495,7 @@
     "mcp": false
    },
    "github": {
-    "stars": 2685,
+    "stars": 2699,
     "last_push": "2026-07-22",
     "created_at": "2024-10-10",
     "latest_release": null,
@@ -3483,6 +4622,76 @@
    "url": "https://github.com/GAIR-NLP/LiveTalk"
   },
   {
+   "id": "openheygen",
+   "name": "OpenHeyGen",
+   "kind": "app",
+   "source": {
+    "repo": "https://github.com/imagine-art/OpenHeyGen",
+    "homepage": "https://imagine-art.github.io/OpenHeyGen/"
+   },
+   "summary": {
+    "en": "Open-source HeyGen alternative and presenter video studio: script, presenter photo and voice become a captioned talking video in the browser or with local model plugins",
+    "zh-TW": "開源 HeyGen 替代品與主持人影片工作室：用腳本、主持人照片與聲音，在瀏覽器或透過本地模型外掛做出有字幕的說話影片"
+   },
+   "tasks": [
+    "gen.avatar"
+   ],
+   "interfaces": [
+    "web-app"
+   ],
+   "license": {
+    "spdx": "Apache-2.0",
+    "name": "Apache-2.0",
+    "class": "permissive",
+    "commercial_use": "yes"
+   },
+   "agent": {
+    "skills": false,
+    "mcp": false
+   },
+   "github": {
+    "stars": 33,
+    "last_push": "2026-12-28",
+    "created_at": "2026-12-26",
+    "latest_release": null,
+    "archived": false,
+    "language": "TypeScript",
+    "license_detected": "Apache-2.0",
+    "description": "Open-source HeyGen alternative and presenter video studio: turn a script, presenter photo and voice into a captioned talking video in the browser or with local model plugins. Bring your own keys (local runner, ImagineArt, fal, ElevenLabs, OpenAI-compatible)."
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-12-28",
+    "history": [
+     {
+      "date": "2026-12-28",
+      "from": null,
+      "to": "listed",
+      "by": "@romanticamaj",
+      "reason": "Sub radar pick (2026-12-19 to 2026-12-28); Gary approved adding the recommended items (t45u)"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/imagine-art/OpenHeyGen",
+      "author": "@romanticamaj",
+      "date": "2026-12-28",
+      "evidence": "Recommended in Sub's radar candidate report for 2026-12-19 to 2026-12-28; Gary said 加 (t45u). Repo, stars and license checked via GitHub API on 2026-12-28."
+     }
+    ],
+    "verified_on": "2026-12-28"
+   },
+   "home_domain": "video",
+   "domains": [
+    "video"
+   ],
+   "health": "active",
+   "agent_score": 0,
+   "url": "https://github.com/imagine-art/OpenHeyGen"
+  },
+  {
    "id": "comfyui",
    "name": "ComfyUI",
    "kind": "app",
@@ -3540,9 +4749,9 @@
    },
    "relations": [],
    "github": {
-    "stars": 149195,
-    "last_push": "2026-11-29",
-    "latest_release": "v0.46.0",
+    "stars": 153493,
+    "last_push": "2026-12-28",
+    "latest_release": "v0.50.0",
     "archived": false,
     "language": "Python",
     "license_detected": "GPL-3.0",
@@ -3635,7 +4844,7 @@
     }
    ],
    "github": {
-    "stars": 19015,
+    "stars": 21148,
     "last_push": "2026-09-21",
     "created_at": "2025-07-28",
     "latest_release": null,
@@ -3730,7 +4939,7 @@
     }
    ],
    "github": {
-    "stars": 17522,
+    "stars": 17840,
     "last_push": "2026-03-05",
     "latest_release": null,
     "archived": false,
@@ -3845,7 +5054,7 @@
     "zh-CN"
    ],
    "github": {
-    "stars": 12843,
+    "stars": 12996,
     "last_push": "2026-10-08",
     "latest_release": null,
     "archived": false,
@@ -3942,8 +5151,8 @@
     }
    ],
    "github": {
-    "stars": 11534,
-    "last_push": "2026-11-02",
+    "stars": 11870,
+    "last_push": "2026-12-27",
     "latest_release": null,
     "archived": false,
     "language": "Python",
@@ -4045,7 +5254,7 @@
     "mcp": false
    },
    "github": {
-    "stars": 10449,
+    "stars": 10838,
     "last_push": "2026-11-24",
     "created_at": "2026-01-03",
     "latest_release": "v1.6.3",
@@ -4085,6 +5294,75 @@
    "url": "https://github.com/Lightricks/LTX-2"
   },
   {
+   "id": "freevideo",
+   "name": "FreeVideo",
+   "kind": "app",
+   "source": {
+    "repo": "https://github.com/FlashML-org/FreeVideo"
+   },
+   "summary": {
+    "en": "Local desktop app for AI video generation running MiniMax H3 in as little as 8 GB VRAM + 16 GB RAM.",
+    "zh-TW": "本機影片生成桌面 app，可跑 MiniMax H3 模型，最低 8GB VRAM＋16GB RAM 即可執行"
+   },
+   "tasks": [
+    "gen.text-to-video"
+   ],
+   "interfaces": [
+    "desktop-app"
+   ],
+   "license": {
+    "spdx": "Apache-2.0",
+    "name": "Apache-2.0",
+    "class": "permissive",
+    "commercial_use": "yes"
+   },
+   "agent": {
+    "skills": false,
+    "mcp": false
+   },
+   "github": {
+    "stars": 6730,
+    "last_push": "2026-12-28",
+    "created_at": "2026-09-13",
+    "latest_release": "v0.7.13",
+    "archived": false,
+    "language": "Python",
+    "license_detected": "Apache-2.0",
+    "description": "Make videos on the computer you already own. FreeVideo runs MiniMax H3 in as little as 8 GB of VRAM and 16 GB of RAM, and adapts its acceleration path to your hardware."
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-12-18",
+    "history": [
+     {
+      "date": "2026-12-18",
+      "from": null,
+      "to": "listed",
+      "by": "@romanticamaj",
+      "reason": "Sub 2-month radar Top Pick; Gary approved (t24u)"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/FlashML-org/FreeVideo",
+      "author": "@romanticamaj",
+      "date": "2026-12-18",
+      "evidence": "Sub radar (2026-11-26 ai-infra); Gary approved batch add (t24u)."
+     }
+    ],
+    "verified_on": "2026-12-18"
+   },
+   "home_domain": "video",
+   "domains": [
+    "video"
+   ],
+   "health": "active",
+   "agent_score": 0,
+   "url": "https://github.com/FlashML-org/FreeVideo"
+  },
+  {
    "id": "fastvideo",
    "name": "FastVideo",
    "kind": "framework",
@@ -4113,10 +5391,10 @@
     "mcp": false
    },
    "github": {
-    "stars": 4865,
-    "last_push": "2026-11-26",
+    "stars": 4926,
+    "last_push": "2026-12-25",
     "created_at": "2024-10-24",
-    "latest_release": "v0.2.0",
+    "latest_release": "v0.2.5",
     "archived": false,
     "language": "Python",
     "license_detected": "Apache-2.0",
@@ -4163,6 +5441,222 @@
    "url": "https://github.com/hao-ai-lab/FastVideo"
   },
   {
+   "id": "sparkdiffusion",
+   "name": "SparkDiffusion",
+   "kind": "framework",
+   "source": {
+    "repo": "https://github.com/AlibabaResearch/SparkDiffusion",
+    "homepage": "https://sparkdiffusion.github.io/"
+   },
+   "summary": {
+    "en": "Video-generation acceleration framework (up to 265x on Wan) plus SparkStreamer for streaming audio-visual generation; community ComfyUI nodes available",
+    "zh-TW": "影片生成加速框架（Wan 最高加速 265 倍），另含串流影音生成的 SparkStreamer；社群提供 ComfyUI 節點"
+   },
+   "tasks": [
+    "gen.text-to-video"
+   ],
+   "interfaces": [
+    "library"
+   ],
+   "license": {
+    "spdx": "Apache-2.0",
+    "name": "Apache-2.0",
+    "class": "permissive",
+    "commercial_use": "yes"
+   },
+   "agent": {
+    "skills": false,
+    "mcp": false,
+    "agent_docs": [
+     "AGENTS.md",
+     "CLAUDE.md"
+    ]
+   },
+   "github": {
+    "stars": 551,
+    "last_push": "2026-12-25",
+    "created_at": "2026-12-17",
+    "latest_release": null,
+    "archived": false,
+    "language": "Python",
+    "license_detected": "Apache-2.0",
+    "description": "Unified acceleration for video and streaming audio-visual generation. SparkDiffusion: RoLA × CrossDistill × FP8, up to 265× on Wan. SparkStreamer: 33B MiniMax-H3 streaming video + stereo audio on RTX 5090."
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-12-28",
+    "history": [
+     {
+      "date": "2026-12-28",
+      "from": null,
+      "to": "listed",
+      "by": "@romanticamaj",
+      "reason": "Sub radar pick (2026-12-19 to 2026-12-28); Gary approved adding the recommended items (t45u)"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/AlibabaResearch/SparkDiffusion",
+      "author": "@romanticamaj",
+      "date": "2026-12-28",
+      "evidence": "Recommended in Sub's radar candidate report for 2026-12-19 to 2026-12-28; Gary said 加 (t45u). Repo, stars and license checked via GitHub API on 2026-12-28."
+     }
+    ],
+    "verified_on": "2026-12-28"
+   },
+   "home_domain": "video",
+   "domains": [
+    "video"
+   ],
+   "health": "active",
+   "agent_score": 1,
+   "url": "https://github.com/AlibabaResearch/SparkDiffusion"
+  },
+  {
+   "id": "comfyui-h3-motion-context",
+   "name": "H3 Motion Context",
+   "kind": "plugin",
+   "source": {
+    "repo": "https://github.com/NikoDemon80/ComfyUI-H3-Motion-Context"
+   },
+   "summary": {
+    "en": "ComfyUI nodes that chain MiniMax H3 clips so motion and audio genuinely continue across joins",
+    "zh-TW": "ComfyUI 節點：串接 MiniMax H3 片段，讓動作與聲音在接縫處真正延續"
+   },
+   "tasks": [
+    "gen.workflow"
+   ],
+   "interfaces": [
+    "node-graph"
+   ],
+   "license": {
+    "spdx": "GPL-3.0",
+    "name": "GPL-3.0",
+    "class": "copyleft",
+    "commercial_use": "yes"
+   },
+   "agent": {
+    "skills": false,
+    "mcp": false
+   },
+   "github": {
+    "stars": 1627,
+    "last_push": "2026-12-28",
+    "created_at": "2026-08-07",
+    "latest_release": "v1.1.2",
+    "archived": false,
+    "language": "Python",
+    "license_detected": "GPL-3.0",
+    "description": "Clip chaining for MiniMax H3 in ComfyUI - motion and audio genuinely continue across joins"
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-12-28",
+    "history": [
+     {
+      "date": "2026-12-28",
+      "from": null,
+      "to": "listed",
+      "by": "@romanticamaj",
+      "reason": "Sub radar pick (2026-12-19 to 2026-12-28); Gary approved adding the recommended items (t45u)"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/NikoDemon80/ComfyUI-H3-Motion-Context",
+      "author": "@romanticamaj",
+      "date": "2026-12-28",
+      "evidence": "Recommended in Sub's radar candidate report for 2026-12-19 to 2026-12-28; Gary said 加 (t45u). Repo, stars and license checked via GitHub API on 2026-12-28."
+     }
+    ],
+    "verified_on": "2026-12-28"
+   },
+   "home_domain": "video",
+   "domains": [
+    "video",
+    "image"
+   ],
+   "health": "active",
+   "agent_score": 0,
+   "url": "https://github.com/NikoDemon80/ComfyUI-H3-Motion-Context"
+  },
+  {
+   "id": "craft-flow",
+   "name": "Craft Flow",
+   "kind": "app",
+   "source": {
+    "repo": "https://github.com/ZSeven-W/craft-flow"
+   },
+   "summary": {
+    "en": "AI-native creative studio for Google Antigravity: generate images and videos with your Google Flow credits, then edit layers, SVG text and timelines locally",
+    "zh-TW": "給 Google Antigravity 的 AI 原生創作工作室：用自己的 Google Flow 額度產圖和影片，再在本機編輯圖層、SVG 文字與時間軸"
+   },
+   "tasks": [
+    "gen.workflow"
+   ],
+   "interfaces": [
+    "desktop-app",
+    "mcp",
+    "agent-skill"
+   ],
+   "license": {
+    "spdx": "MIT",
+    "name": "MIT",
+    "class": "permissive",
+    "commercial_use": "yes"
+   },
+   "agent": {
+    "skills": true,
+    "mcp": true
+   },
+   "github": {
+    "stars": 483,
+    "last_push": "2026-12-27",
+    "created_at": "2026-12-14",
+    "latest_release": "v0.5.9",
+    "archived": false,
+    "language": "JavaScript",
+    "license_detected": "NOASSERTION",
+    "description": "AI-native creative studio for Google Antigravity. Use your Google Flow credits to generate images and videos without an API key or Chrome extension. Edit layers, SVG text and timelines locally. Lyria 4 music is in preview."
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-12-28",
+    "history": [
+     {
+      "date": "2026-12-28",
+      "from": null,
+      "to": "listed",
+      "by": "@romanticamaj",
+      "reason": "Sub radar pick (2026-12-19 to 2026-12-28); Gary approved adding the recommended items (t45u)"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/ZSeven-W/craft-flow",
+      "author": "@romanticamaj",
+      "date": "2026-12-28",
+      "evidence": "Recommended in Sub's radar candidate report for 2026-12-19 to 2026-12-28; Gary said 加 (t45u). Repo, stars and license checked via GitHub API on 2026-12-28."
+     }
+    ],
+    "verified_on": "2026-12-28"
+   },
+   "home_domain": "video",
+   "domains": [
+    "video",
+    "image"
+   ],
+   "health": "active",
+   "agent_score": 3,
+   "url": "https://github.com/ZSeven-W/craft-flow"
+  },
+  {
    "id": "awesome-claude-video-skills",
    "name": "awesome-claude-video-skills",
    "kind": "collection",
@@ -4204,8 +5698,8 @@
     "zh-CN"
    ],
    "github": {
-    "stars": 3025,
-    "last_push": "2026-11-29",
+    "stars": 4405,
+    "last_push": "2026-12-27",
     "latest_release": null,
     "archived": false,
     "language": null,
@@ -4279,7 +5773,7 @@
     "mcp": true
    },
    "github": {
-    "stars": 360,
+    "stars": 371,
     "last_push": "2026-07-20",
     "created_at": "2026-06-29",
     "latest_release": null,
@@ -4362,8 +5856,8 @@
     "mcp": false
    },
    "github": {
-    "stars": 2029,
-    "last_push": "2026-11-17",
+    "stars": 2040,
+    "last_push": "2026-12-05",
     "created_at": "2018-07-13",
     "latest_release": "v2.0.0",
     "archived": false,
@@ -4561,9 +6055,9 @@
     }
    ],
    "github": {
-    "stars": 76527,
-    "last_push": "2026-11-28",
-    "latest_release": "v4.0.547",
+    "stars": 81984,
+    "last_push": "2026-12-27",
+    "latest_release": "v4.0.551",
     "archived": false,
     "language": "TypeScript",
     "license_detected": "NOASSERTION",
@@ -4640,8 +6134,8 @@
     "mcp": false
    },
    "github": {
-    "stars": 23480,
-    "last_push": "2026-11-29",
+    "stars": 29493,
+    "last_push": "2026-12-24",
     "created_at": "2026-07-19",
     "latest_release": "showcase-media",
     "archived": false,
@@ -4718,8 +6212,8 @@
     "mcp": false
    },
    "github": {
-    "stars": 17516,
-    "last_push": "2026-11-29",
+    "stars": 21210,
+    "last_push": "2026-12-28",
     "created_at": "2026-05-11",
     "latest_release": "v0.2.1",
     "archived": false,
@@ -4766,6 +6260,100 @@
    "health": "active",
    "agent_score": 0,
    "url": "https://github.com/nexu-io/openmotion"
+  },
+  {
+   "id": "cinetic",
+   "name": "Cinetic",
+   "kind": "agent-skill",
+   "source": {
+    "repo": "https://github.com/Leonxlnx/cinetic"
+   },
+   "summary": {
+    "en": "Motion design skill for coding agents (v3): give it a brief for a launch film, feature demo, product update or explainer, and Cinetic Studio helps the agent write the script, animate original artwork, cut to music and sound effects, and check the export. Delivers the film plus editable source. Default 1920×1080 at 60 fps. Also ships the older Cinetic 2 Remotion kit for existing projects. Studio tools need Python 3.10+ and FFmpeg; the Remotion kit needs Node 22+ and ffmpeg 6+.",
+    "zh-TW": "給寫程式 agent 的動態設計 skill（v3）：給一份發表片、功能展示、產品更新或解說片的 brief，Cinetic Studio 會協助 agent 寫腳本、做原創動態、配合音樂與音效剪接，並檢查輸出。交付影片和可修改的原始碼，預設 1920×1080、60 fps。另附舊版 Cinetic 2 Remotion kit，給既有專案使用。Studio 工具需要 Python 3.10+ 與 FFmpeg；Remotion kit 需要 Node 22+ 與 ffmpeg 6+。"
+   },
+   "tasks": [
+    "motion.code-video"
+   ],
+   "interfaces": [
+    "agent-skill",
+    "plugin"
+   ],
+   "runs_in": [
+    "claude-code",
+    "codex"
+   ],
+   "license": {
+    "spdx": "MIT",
+    "name": "MIT",
+    "class": "permissive",
+    "commercial_use": "yes",
+    "note": "The Studio sound catalog links to recordings under their own terms; check each recording's license and credits."
+   },
+   "agent": {
+    "skills": true,
+    "mcp": false,
+    "plugin_manifests": [
+     "claude",
+     "codex"
+    ]
+   },
+   "relations": [
+    {
+     "type": "alternative",
+     "target": "video-shotcraft"
+    },
+    {
+     "type": "built-on",
+     "target": "remotion"
+    }
+   ],
+   "install": "npx skills add Leonxlnx/cinetic --skill cinetic-studio",
+   "github": {
+    "stars": 14732,
+    "last_push": "2026-12-26",
+    "created_at": "2026-09-28",
+    "latest_release": "v3.1.0",
+    "archived": false,
+    "language": "TypeScript",
+    "license_detected": "MIT",
+    "description": "Cinematic launch films and motion design from code, directed by your coding agent."
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-12-18",
+    "history": [
+     {
+      "date": "2026-12-18",
+      "from": null,
+      "to": "listed",
+      "by": "@romanticamaj",
+      "reason": "Gary sent the repo and asked to add it (t20u); same flow as ibelick/skills"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/Leonxlnx/cinetic",
+      "author": "@romanticamaj",
+      "date": "2026-12-18",
+      "evidence": "Gary sent https://github.com/Leonxlnx/cinetic (t20u) — \"這個可以更新進去\"."
+     }
+    ],
+    "verified_on": "2026-12-18",
+    "editorial": {
+     "verdict": "differentiated",
+     "note": "Editorial pick: motion-design skill that returns both the film and editable source; v3.0.0 released 2026-12-16."
+    }
+   },
+   "home_domain": "video",
+   "domains": [
+    "video"
+   ],
+   "health": "active",
+   "agent_score": 3,
+   "url": "https://github.com/Leonxlnx/cinetic"
   },
   {
    "id": "remotion-skills",
@@ -4824,8 +6412,8 @@
    ],
    "install": "npx skills add remotion-dev/skills",
    "github": {
-    "stars": 8373,
-    "last_push": "2026-11-24",
+    "stars": 10453,
+    "last_push": "2026-12-21",
     "latest_release": null,
     "archived": false,
     "language": "TypeScript",
@@ -4866,6 +6454,84 @@
    "url": "https://github.com/remotion-dev/skills"
   },
   {
+   "id": "huashu-art-motion",
+   "name": "huashu-art-motion",
+   "kind": "agent-skill",
+   "source": {
+    "repo": "https://github.com/alchaincyf/huashu-art-motion",
+    "homepage": "https://www.huasheng.ai/skills/huashu-art-motion/"
+   },
+   "summary": {
+    "en": "艺术动画skill：35种艺术风格、9种解说语法，用代码让画动起来。",
+    "zh-TW": "藝術動畫 skill：35 種藝術風格、9 種解說語法，用程式碼讓畫面動起來"
+   },
+   "tasks": [
+    "motion.code-video"
+   ],
+   "interfaces": [
+    "agent-skill"
+   ],
+   "license": {
+    "spdx": "MIT",
+    "name": "MIT",
+    "class": "permissive",
+    "commercial_use": "yes"
+   },
+   "agent": {
+    "skills": true,
+    "mcp": false
+   },
+   "github": {
+    "stars": 9265,
+    "last_push": "2026-12-27",
+    "created_at": "2026-10-06",
+    "latest_release": "v1.3.2",
+    "archived": false,
+    "language": "JavaScript",
+    "license_detected": "MIT",
+    "description": "艺术动画skill：35种艺术风格、9种解说语法，用代码让画动起来。"
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-12-29",
+    "history": [
+     {
+      "date": "2026-12-29",
+      "from": null,
+      "to": "candidate",
+      "by": "bot:discover",
+      "reason": "GitHub search: topic:motion-graphics stars:>=300 pushed:>=2026-07-02"
+     },
+     {
+      "date": "2026-12-29",
+      "from": "candidate",
+      "to": "listed",
+      "by": "@romanticamaj",
+      "reason": "approved in review",
+      "ref": "chat 2026-12-29"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/search?q=topic:motion-graphics+stars:>=300+pushed:>=2026-07-02&type=repositories",
+      "author": "bot:discover",
+      "date": "2026-12-29",
+      "evidence": "GitHub search: topic:motion-graphics stars:>=300 pushed:>=2026-07-02 · matched: video, animation, motion"
+     }
+    ],
+    "verified_on": "2026-12-29"
+   },
+   "home_domain": "video",
+   "domains": [
+    "video"
+   ],
+   "health": "active",
+   "agent_score": 3,
+   "url": "https://github.com/alchaincyf/huashu-art-motion"
+  },
+  {
    "id": "fframes",
    "name": "fframes",
    "kind": "framework",
@@ -4894,10 +6560,10 @@
     "mcp": false
    },
    "github": {
-    "stars": 3175,
-    "last_push": "2026-11-15",
+    "stars": 7928,
+    "last_push": "2026-12-28",
     "created_at": "2021-11-22",
-    "latest_release": "v1.3.0",
+    "latest_release": "v1.5.0",
     "archived": false,
     "language": "Rust",
     "license_detected": "MIT",
@@ -4944,6 +6610,215 @@
    "url": "https://github.com/dmtrKovalenko/fframes"
   },
   {
+   "id": "claude-animated-shorts",
+   "name": "claude-animated-shorts",
+   "kind": "agent-skill",
+   "source": {
+    "repo": "https://github.com/mromidev/claude-animated-shorts"
+   },
+   "summary": {
+    "en": "Claude skill for local 55–70s vertical animated story shorts (2D characters in a 3D world) built with Three.js and Remotion.",
+    "zh-TW": "用 Three.js + Remotion 在本機做 55–70 秒直式動畫故事短片的 Claude skill（2D 角色＋3D 世界、鏡頭與配樂）"
+   },
+   "tasks": [
+    "motion.code-video"
+   ],
+   "interfaces": [
+    "agent-skill"
+   ],
+   "license": {
+    "spdx": "MIT",
+    "name": "MIT",
+    "class": "permissive",
+    "commercial_use": "yes"
+   },
+   "agent": {
+    "skills": true,
+    "mcp": false
+   },
+   "github": {
+    "stars": 7923,
+    "last_push": "2026-11-01",
+    "created_at": "2026-11-01",
+    "latest_release": null,
+    "archived": false,
+    "language": "TypeScript",
+    "license_detected": "MIT",
+    "description": "Free Claude skill: viral animated story shorts (2D characters in a 3D world) with three.js + Remotion"
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-12-18",
+    "history": [
+     {
+      "date": "2026-12-18",
+      "from": null,
+      "to": "listed",
+      "by": "@romanticamaj",
+      "reason": "Sub 2-month radar Top Pick; Gary approved (t24u)"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/mromidev/claude-animated-shorts",
+      "author": "@romanticamaj",
+      "date": "2026-12-18",
+      "evidence": "Sub radar (2026-11-07 tool-scout); Gary approved batch add (t24u)."
+     }
+    ],
+    "verified_on": "2026-12-18"
+   },
+   "home_domain": "video",
+   "domains": [
+    "video"
+   ],
+   "health": "active",
+   "agent_score": 3,
+   "url": "https://github.com/mromidev/claude-animated-shorts"
+  },
+  {
+   "id": "claude-animation-skills",
+   "name": "claude-animation-skills",
+   "kind": "agent-skill",
+   "source": {
+    "repo": "https://github.com/artemnovitckii/claude-animation-skills",
+    "homepage": "https://novitckii.com/resources/animation-skills/"
+   },
+   "summary": {
+    "en": "16 Claude Code skills for making animated Reels with no footage needed: 3D cartoon explainers, stick figures, 3D map routes, exploded views, charts, and more.",
+    "zh-TW": "16 個免素材做 Reels 動畫的 Claude Code skills（3D 卡通解說、火柴人、3D 地圖路線、爆炸圖、圖表等）"
+   },
+   "tasks": [
+    "motion.code-video"
+   ],
+   "interfaces": [
+    "agent-skill"
+   ],
+   "license": {
+    "spdx": "MIT",
+    "name": "MIT",
+    "class": "permissive",
+    "commercial_use": "yes"
+   },
+   "agent": {
+    "skills": true,
+    "mcp": false
+   },
+   "github": {
+    "stars": 4214,
+    "last_push": "2026-12-14",
+    "created_at": "2026-11-01",
+    "latest_release": null,
+    "archived": false,
+    "language": "HTML",
+    "license_detected": "MIT",
+    "description": "Sixteen Claude Code skills that make animations for reels, no footage needed: PS2, Sims, Roblox, Anthropic, Vox, low-poly, Minecraft, Kurzgesagt and more. Type a skill name and your idea."
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-12-18",
+    "history": [
+     {
+      "date": "2026-12-18",
+      "from": null,
+      "to": "listed",
+      "by": "@romanticamaj",
+      "reason": "Sub 2-month radar Top Pick; Gary approved (t24u)"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/artemnovitckii/claude-animation-skills",
+      "author": "@romanticamaj",
+      "date": "2026-12-18",
+      "evidence": "Sub radar (2026-11-14 tool-scout); Gary approved batch add (t24u)."
+     }
+    ],
+    "verified_on": "2026-12-18"
+   },
+   "home_domain": "video",
+   "domains": [
+    "video"
+   ],
+   "health": "active",
+   "agent_score": 3,
+   "url": "https://github.com/artemnovitckii/claude-animation-skills"
+  },
+  {
+   "id": "huashu-motion",
+   "name": "huashu-motion",
+   "kind": "agent-skill",
+   "source": {
+    "repo": "https://github.com/alchaincyf/huashu-motion",
+    "homepage": "https://www.huasheng.ai/skills/huashu-motion/"
+   },
+   "summary": {
+    "en": "Agent skill for commercial-grade product launch films: composes music and supports point-at-the-frame editing with your coding agent.",
+    "zh-TW": "花叔出的產品宣傳片 skill：讓 coding agent 一鍵做商業級發表片，會作曲、支援「指著畫面」修改"
+   },
+   "tasks": [
+    "motion.code-video"
+   ],
+   "interfaces": [
+    "agent-skill"
+   ],
+   "license": {
+    "spdx": "MIT",
+    "name": "MIT",
+    "class": "permissive",
+    "commercial_use": "yes"
+   },
+   "agent": {
+    "skills": true,
+    "mcp": false
+   },
+   "github": {
+    "stars": 3914,
+    "last_push": "2026-12-10",
+    "created_at": "2026-10-18",
+    "latest_release": "v0.6.1",
+    "archived": false,
+    "language": "JavaScript",
+    "license_detected": "MIT",
+    "description": "让你的agent一键直出商业级产品宣传片：会作曲，能指着画面改。Commercial-grade launch films by your coding agent — point at the frame to change it."
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-12-18",
+    "history": [
+     {
+      "date": "2026-12-18",
+      "from": null,
+      "to": "listed",
+      "by": "@romanticamaj",
+      "reason": "Sub 2-month radar Top Pick; Gary approved (t24u)"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/alchaincyf/huashu-motion",
+      "author": "@romanticamaj",
+      "date": "2026-12-18",
+      "evidence": "Sub radar (2026-10-20 tool-scout); Gary approved batch add (t24u)."
+     }
+    ],
+    "verified_on": "2026-12-18"
+   },
+   "home_domain": "video",
+   "domains": [
+    "video"
+   ],
+   "health": "active",
+   "agent_score": 3,
+   "url": "https://github.com/alchaincyf/huashu-motion"
+  },
+  {
    "id": "motion-skills",
    "name": "motion-skills",
    "kind": "agent-skill",
@@ -4972,12 +6847,12 @@
     "mcp": true
    },
    "github": {
-    "stars": 2387,
-    "last_push": "2026-11-18",
+    "stars": 3824,
+    "last_push": "2026-12-09",
     "created_at": "2026-06-22",
     "latest_release": null,
     "archived": false,
-    "language": "HTML",
+    "language": "JavaScript",
     "license_detected": "MIT",
     "description": "56 open-source skills that teach your AI coding agent to make motion graphics, animation & video — kinetic typography, data-viz, explainers, TikTok/Reels, WebGL, Manim. 19 installable packs. By iart.ai, the AI motion agent."
    },
@@ -5022,62 +6897,42 @@
    "url": "https://github.com/iart-ai/motion-skills"
   },
   {
-   "id": "cinetic",
-   "name": "Cinetic",
+   "id": "cinecode",
+   "name": "CineCode",
    "kind": "agent-skill",
    "source": {
-    "repo": "https://github.com/Leonxlnx/cinetic"
+    "repo": "https://github.com/sarpstar/cinecode",
+    "homepage": "https://x.com/sarpstar"
    },
    "summary": {
-    "en": "Motion design skill for coding agents (v3): give it a brief for a launch film, feature demo, product update or explainer, and Cinetic Studio helps the agent write the script, animate original artwork, cut to music and sound effects, and check the export. Delivers the film plus editable source. Default 1920×1080 at 60 fps. Also ships the older Cinetic 2 Remotion kit for existing projects. Studio tools need Python 3.10+ and FFmpeg; the Remotion kit needs Node 22+ and ffmpeg 6+.",
-    "zh-TW": "給寫程式 agent 的動態設計 skill（v3）：給一份發表片、功能展示、產品更新或解說片的 brief，Cinetic Studio 會協助 agent 寫腳本、做原創動態、配合音樂與音效剪接，並檢查輸出。交付影片和可修改的原始碼，預設 1920×1080、60 fps。另附舊版 Cinetic 2 Remotion kit，給既有專案使用。Studio 工具需要 Python 3.10+ 與 FFmpeg；Remotion kit 需要 Node 22+ 與 ffmpeg 6+。"
+    "en": "Code-driven filmmaking skill for Claude Code and Cursor: writes the script, generates every frame in code, designs sound, and exports MP4.",
+    "zh-TW": "「用程式碼拍片」skill：讓 coding agent 寫腳本、用程式生成每一格畫面並設計聲音，直接輸出 MP4"
    },
    "tasks": [
     "motion.code-video"
    ],
    "interfaces": [
-    "agent-skill",
-    "plugin"
-   ],
-   "runs_in": [
-    "claude-code",
-    "codex"
+    "agent-skill"
    ],
    "license": {
     "spdx": "MIT",
     "name": "MIT",
     "class": "permissive",
-    "commercial_use": "yes",
-    "note": "The Studio sound catalog links to recordings under their own terms; check each recording's license and credits."
+    "commercial_use": "yes"
    },
    "agent": {
     "skills": true,
-    "mcp": false,
-    "plugin_manifests": [
-     "claude",
-     "codex"
-    ]
+    "mcp": false
    },
-   "relations": [
-    {
-     "type": "alternative",
-     "target": "video-shotcraft"
-    },
-    {
-     "type": "built-on",
-     "target": "remotion"
-    }
-   ],
-   "install": "npx skills add Leonxlnx/cinetic --skill cinetic-studio",
    "github": {
-    "stars": 2857,
-    "last_push": "2026-12-16",
-    "created_at": "2026-09-28",
-    "latest_release": "v3.0.0",
+    "stars": 3667,
+    "last_push": "2026-12-08",
+    "created_at": "2026-11-03",
+    "latest_release": null,
     "archived": false,
-    "language": "TypeScript",
+    "language": "Python",
     "license_detected": "MIT",
-    "description": "Cinematic launch films and motion design from code, directed by your coding agent."
+    "description": "Films made with code. Short films, long YouTube videos, ads, explainers and music videos: an AI coding agent writes the script, builds every frame in code, designs the sound and hands you an MP4."
    },
    "lifecycle": {
     "status": "listed",
@@ -5088,24 +6943,20 @@
       "from": null,
       "to": "listed",
       "by": "@romanticamaj",
-      "reason": "Gary sent the repo and asked to add it (t20u); same flow as ibelick/skills"
+      "reason": "Sub 2-month radar Top Pick; Gary approved (t24u)"
      }
     ]
    },
    "curation": {
     "sources": [
      {
-      "url": "https://github.com/Leonxlnx/cinetic",
+      "url": "https://github.com/sarpstar/cinecode",
       "author": "@romanticamaj",
       "date": "2026-12-18",
-      "evidence": "Gary sent https://github.com/Leonxlnx/cinetic (t20u) — \"這個可以更新進去\"."
+      "evidence": "Sub radar (2026-11-12 tool-scout); Gary approved batch add (t24u)."
      }
     ],
-    "verified_on": "2026-12-18",
-    "editorial": {
-     "verdict": "differentiated",
-     "note": "Editorial pick: motion-design skill that returns both the film and editable source; v3.0.0 released 2026-12-16."
-    }
+    "verified_on": "2026-12-18"
    },
    "home_domain": "video",
    "domains": [
@@ -5113,7 +6964,149 @@
    ],
    "health": "active",
    "agent_score": 3,
-   "url": "https://github.com/Leonxlnx/cinetic"
+   "url": "https://github.com/sarpstar/cinecode"
+  },
+  {
+   "id": "lumreels",
+   "name": "LumReels",
+   "kind": "agent-skill",
+   "source": {
+    "repo": "https://github.com/lumtekvn/lumreels",
+    "homepage": "https://reels.lumtek.net"
+   },
+   "summary": {
+    "en": "Text-to-vertical-video tool in 160+ styles: AI codes each HTML/SVG/WebGL scene and renders 9:16 1080×1920 MP4s.",
+    "zh-TW": "文字轉 1080×1920 直式短片，支援 160+ 風格：讓 AI 現寫 HTML／SVG／WebGL 場景並直接算圖"
+   },
+   "tasks": [
+    "motion.code-video"
+   ],
+   "interfaces": [
+    "agent-skill",
+    "cli"
+   ],
+   "license": {
+    "spdx": "MIT",
+    "name": "MIT",
+    "class": "permissive",
+    "commercial_use": "yes"
+   },
+   "agent": {
+    "skills": true,
+    "mcp": false
+   },
+   "github": {
+    "stars": 1038,
+    "last_push": "2026-12-23",
+    "created_at": "2026-11-27",
+    "latest_release": "v0.7.0",
+    "archived": false,
+    "language": "JavaScript",
+    "license_detected": "MIT",
+    "description": "Text to vertical video in 160+ styles: AI codes each scene (HTML/SVG/WebGL), renders a 9:16 MP4 with music and English/Vietnamese voice. Edit your own footage, auto b-roll, long video to reels. MCP, CLI and REST for AI agents."
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-12-18",
+    "history": [
+     {
+      "date": "2026-12-18",
+      "from": null,
+      "to": "listed",
+      "by": "@romanticamaj",
+      "reason": "Sub 2-month radar Top Pick; Gary approved (t24u)"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/lumtekvn/lumreels",
+      "author": "@romanticamaj",
+      "date": "2026-12-18",
+      "evidence": "Sub radar (2026-12-02 tool-scout); Gary approved batch add (t24u)."
+     }
+    ],
+    "verified_on": "2026-12-18"
+   },
+   "home_domain": "video",
+   "domains": [
+    "video"
+   ],
+   "health": "active",
+   "agent_score": 3,
+   "url": "https://github.com/lumtekvn/lumreels"
+  },
+  {
+   "id": "zerochrome",
+   "name": "ZeroChrome",
+   "kind": "framework",
+   "source": {
+    "repo": "https://github.com/codejunkie99/zerochrome"
+   },
+   "summary": {
+    "en": "Experimental programmatic video engine rewritten from Remotion in Rattle, with no Chromium or Node.js runtime (native Linux x86-64; macOS via a Skia engine)",
+    "zh-TW": "實驗性程式化影片引擎，用 Rattle 從頭改寫 Remotion，不需 Chromium 或 Node.js（原生支援 Linux x86-64；macOS 改用 Skia 引擎）"
+   },
+   "tasks": [
+    "motion.code-video"
+   ],
+   "interfaces": [
+    "cli",
+    "library"
+   ],
+   "license": {
+    "spdx": null,
+    "name": "MIT with No-Anthropic / No-Claude Restriction",
+    "class": "source-available",
+    "commercial_use": "conditional",
+    "note": "MIT terms, but no rights are granted to Anthropic, PBC or for use in, by, or for the benefit of Claude models or products."
+   },
+   "agent": {
+    "skills": false,
+    "mcp": false
+   },
+   "github": {
+    "stars": 399,
+    "last_push": "2026-12-21",
+    "created_at": "2026-12-20",
+    "latest_release": null,
+    "archived": false,
+    "language": "Python",
+    "license_detected": "NOASSERTION",
+    "description": "Experimental zero-browser programmatic video engine in Rattle: 337 KB ELF, 150.65 fps pure engine (30.6x vs Remotion), 47.83 ms 1080p still, 9.25 MiB RAM, 502/502 AnTT proofs."
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-12-28",
+    "history": [
+     {
+      "date": "2026-12-28",
+      "from": null,
+      "to": "listed",
+      "by": "@romanticamaj",
+      "reason": "Sub radar pick (2026-12-19 to 2026-12-28); Gary approved adding the recommended items (t45u)"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/codejunkie99/zerochrome",
+      "author": "@romanticamaj",
+      "date": "2026-12-28",
+      "evidence": "Recommended in Sub's radar candidate report for 2026-12-19 to 2026-12-28; Gary said 加 (t45u). Repo, stars and license checked via GitHub API on 2026-12-28."
+     }
+    ],
+    "verified_on": "2026-12-28"
+   },
+   "home_domain": "video",
+   "domains": [
+    "video"
+   ],
+   "health": "active",
+   "agent_score": 2,
+   "url": "https://github.com/codejunkie99/zerochrome"
   },
   {
    "id": "motion-canvas",
@@ -5167,7 +7160,7 @@
     "mcp": false
    },
    "github": {
-    "stars": 20565,
+    "stars": 21748,
     "last_push": "2026-07-02",
     "latest_release": "v3.17.2",
     "archived": false,
@@ -5207,6 +7200,154 @@
    "health": "active",
    "agent_score": 1,
    "url": "https://github.com/motion-canvas/motion-canvas"
+  },
+  {
+   "id": "stickman-video-director",
+   "name": "stickman-video-director",
+   "kind": "agent-skill",
+   "source": {
+    "repo": "https://github.com/doorlessai/stickman-video-director",
+    "homepage": "https://doorlessai.github.io/stickman-video-director/"
+   },
+   "summary": {
+    "en": "AI Agent Skill (Claude Code, Codex & more): Turn any script into animated stickman videos for faceless YouTube, Shorts & TikTok. 20+ styles with voiceover, captions & SFX. Free & open-source (MIT).",
+    "zh-TW": "把腳本變成火柴人動畫影片的 agent skill，適合無露臉 YouTube 頻道"
+   },
+   "tasks": [
+    "motion.explainer"
+   ],
+   "interfaces": [
+    "agent-skill"
+   ],
+   "license": {
+    "spdx": "MIT",
+    "name": "MIT",
+    "class": "permissive",
+    "commercial_use": "yes"
+   },
+   "agent": {
+    "skills": true,
+    "mcp": false
+   },
+   "github": {
+    "stars": 15366,
+    "last_push": "2026-12-28",
+    "created_at": "2026-08-03",
+    "latest_release": "v2026.12.28",
+    "archived": false,
+    "language": "Python",
+    "license_detected": "MIT",
+    "description": "AI Agent Skill (Claude Code, Codex & more): Turn any script into animated stickman videos for faceless YouTube, Shorts & TikTok. 20+ styles with voiceover, captions & SFX. Free & open-source (MIT)."
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-12-29",
+    "history": [
+     {
+      "date": "2026-12-29",
+      "from": null,
+      "to": "candidate",
+      "by": "bot:discover",
+      "reason": "GitHub search: topic:video-generation stars:>=300 pushed:>=2026-07-02"
+     },
+     {
+      "date": "2026-12-29",
+      "from": "candidate",
+      "to": "listed",
+      "by": "@romanticamaj",
+      "reason": "approved in review",
+      "ref": "chat 2026-12-29"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/search?q=topic:video-generation+stars:>=300+pushed:>=2026-07-02&type=repositories",
+      "author": "bot:discover",
+      "date": "2026-12-29",
+      "evidence": "GitHub search: topic:video-generation stars:>=300 pushed:>=2026-07-02 · matched: video, animation, shorts"
+     }
+    ],
+    "verified_on": "2026-12-29"
+   },
+   "home_domain": "video",
+   "domains": [
+    "video"
+   ],
+   "health": "active",
+   "agent_score": 3,
+   "url": "https://github.com/doorlessai/stickman-video-director"
+  },
+  {
+   "id": "explainer-video",
+   "name": "explainer-video",
+   "kind": "agent-skill",
+   "source": {
+    "repo": "https://github.com/doorlessai/explainer-video",
+    "homepage": "https://doorlessai.github.io/explainer-video/"
+   },
+   "summary": {
+    "en": "Agent skill that generates 1080p explainer videos from a prompt using 132 Three.js, WebGL, and Canvas templates across 100+ YouTube animation styles (Vox, Kurzgesagt, etc.).",
+    "zh-TW": "一句 prompt 產出 1080p 解說影片的 skill，內含 132 個 Three.js／WebGL／Canvas 模板，仿 Vox、Kurzgesagt 等 100+ 頻道風格"
+   },
+   "tasks": [
+    "motion.explainer"
+   ],
+   "interfaces": [
+    "agent-skill"
+   ],
+   "license": {
+    "spdx": "MIT",
+    "name": "MIT",
+    "class": "permissive",
+    "commercial_use": "yes"
+   },
+   "agent": {
+    "skills": true,
+    "mcp": false
+   },
+   "github": {
+    "stars": 7230,
+    "last_push": "2026-12-28",
+    "created_at": "2026-12-06",
+    "latest_release": null,
+    "archived": false,
+    "language": "HTML",
+    "license_detected": "MIT",
+    "description": "Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown & more) in pure Three.js & Canvas code — $0 AI video cost. Skill for Claude Code, Codex, Antigravity & Cursor."
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-12-18",
+    "history": [
+     {
+      "date": "2026-12-18",
+      "from": null,
+      "to": "listed",
+      "by": "@romanticamaj",
+      "reason": "Sub 2-month radar Top Pick; Gary approved (t24u)"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/doorlessai/explainer-video",
+      "author": "@romanticamaj",
+      "date": "2026-12-18",
+      "evidence": "Sub radar (2026-12-15 tool-scout); Gary approved batch add (t24u)."
+     }
+    ],
+    "verified_on": "2026-12-18"
+   },
+   "home_domain": "video",
+   "domains": [
+    "video"
+   ],
+   "health": "active",
+   "agent_score": 3,
+   "url": "https://github.com/doorlessai/explainer-video"
   },
   {
    "id": "claude-animation-base",
@@ -5256,7 +7397,7 @@
     "mcp": false
    },
    "github": {
-    "stars": 3342,
+    "stars": 3843,
     "last_push": "2026-09-24",
     "latest_release": null,
     "archived": false,
@@ -5364,9 +7505,9 @@
     "fr"
    ],
    "github": {
-    "stars": 2265,
-    "last_push": "2026-11-05",
-    "latest_release": "v0.10.1",
+    "stars": 3437,
+    "last_push": "2026-12-07",
+    "latest_release": "v0.10.2",
     "archived": false,
     "language": "TypeScript",
     "license_detected": "Apache-2.0",
@@ -5455,7 +7596,7 @@
     "mcp": false
    },
    "github": {
-    "stars": 13161,
+    "stars": 13459,
     "last_push": "2024-08-14",
     "latest_release": null,
     "archived": false,
@@ -5495,7 +7636,7 @@
      }
     ],
     "flags": [
-     "no push for 838 days"
+     "no push for 866 days"
     ]
    },
    "home_domain": "video",
@@ -5567,7 +7708,7 @@
     "zh-CN"
    ],
    "github": {
-    "stars": 591,
+    "stars": 660,
     "last_push": "2026-11-16",
     "latest_release": null,
     "archived": false,
@@ -5657,7 +7798,7 @@
     "mcp": false
    },
    "github": {
-    "stars": 32693,
+    "stars": 33503,
     "last_push": "2025-09-01",
     "latest_release": null,
     "archived": false,
@@ -5697,7 +7838,7 @@
      }
     ],
     "flags": [
-     "no push for 455 days"
+     "no push for 483 days"
     ]
    },
    "home_domain": "video",
@@ -5738,8 +7879,8 @@
     "mcp": false
    },
    "github": {
-    "stars": 2734,
-    "last_push": "2026-08-21",
+    "stars": 2839,
+    "last_push": "2026-12-24",
     "created_at": "2026-06-12",
     "latest_release": null,
     "archived": false,
@@ -5842,9 +7983,9 @@
     }
    ],
    "github": {
-    "stars": 75257,
-    "last_push": "2026-11-02",
-    "latest_release": "v4.5.0",
+    "stars": 76623,
+    "last_push": "2026-12-16",
+    "latest_release": "v5.1.0",
     "archived": false,
     "language": "JavaScript",
     "license_detected": "MIT",
@@ -5936,8 +8077,8 @@
     ]
    },
    "github": {
-    "stars": 35815,
-    "last_push": "2026-11-29",
+    "stars": 37563,
+    "last_push": "2026-12-27",
     "latest_release": null,
     "archived": false,
     "language": "TypeScript",
@@ -6035,13 +8176,13 @@
     }
    ],
    "github": {
-    "stars": 31481,
+    "stars": 33218,
     "last_push": "2026-11-04",
     "latest_release": null,
     "archived": false,
     "language": "JavaScript",
     "license_detected": "none",
-    "description": "GSAP (GreenSock Animation Platform), a JavaScript animation library for the modern web",
+    "description": "GSAP (GreenSock Animation Platform): high-performance JavaScript animation for anything JavaScript can touch. 100% free, including every plugin.",
     "created_at": "2012-09-21"
    },
    "curation": {
@@ -6141,7 +8282,7 @@
     }
    ],
    "github": {
-    "stars": 19272,
+    "stars": 20571,
     "last_push": "2026-07-29",
     "latest_release": null,
     "archived": false,
@@ -6193,6 +8334,84 @@
    "url": "https://github.com/greensock/gsap-skills"
   },
   {
+   "id": "toonflow-app",
+   "name": "Toonflow-app",
+   "kind": "app",
+   "source": {
+    "repo": "https://github.com/HBAI-Ltd/Toonflow-app",
+    "homepage": "https://toonflow.net"
+   },
+   "summary": {
+    "en": "短剧、漫剧制作工具 Toonflow：开源 AI 视频创作平台，集成剧本创作、智能分镜、角色与场景资产管理、图像生成和视频生成。融合无限画布、AI Agent 与可视化工作流，支持本地部署、自选模型、跨平台客户端、MCP 与插件扩展。Open-source AI short drama and motion comic creation tool with an infinite canvas, ",
+    "zh-TW": "短劇／漫劇製作平台：劇本、分鏡、角色場景資產、生圖生影片一條龍，可本地部署"
+   },
+   "tasks": [
+    "pipeline.film"
+   ],
+   "interfaces": [
+    "library"
+   ],
+   "license": {
+    "spdx": "MIT",
+    "name": "MIT",
+    "class": "permissive",
+    "commercial_use": "yes"
+   },
+   "agent": {
+    "skills": false,
+    "mcp": false
+   },
+   "github": {
+    "stars": 25751,
+    "last_push": "2026-12-29",
+    "created_at": "2026-01-29",
+    "latest_release": "v2.1.0",
+    "archived": false,
+    "language": "TypeScript",
+    "license_detected": "MIT",
+    "description": "短剧、漫剧制作工具 Toonflow：开源 AI 视频创作平台，集成剧本创作、智能分镜、角色与场景资产管理、图像生成和视频生成。融合无限画布、AI Agent 与可视化工作流，支持本地部署、自选模型、跨平台客户端、MCP 与插件扩展。Open-source AI short drama and motion comic creation tool with an infinite canvas, AI agents, storyboarding, image and video generation. Self-hosted and extensible, with a canvas-based approach similar to LibTV and TapNow."
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-12-29",
+    "history": [
+     {
+      "date": "2026-12-29",
+      "from": null,
+      "to": "candidate",
+      "by": "bot:discover",
+      "reason": "GitHub search: topic:video-generation stars:>=300 pushed:>=2026-07-02"
+     },
+     {
+      "date": "2026-12-29",
+      "from": "candidate",
+      "to": "listed",
+      "by": "@romanticamaj",
+      "reason": "approved in review",
+      "ref": "chat 2026-12-29"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/search?q=topic:video-generation+stars:>=300+pushed:>=2026-07-02&type=repositories",
+      "author": "bot:discover",
+      "date": "2026-12-29",
+      "evidence": "GitHub search: topic:video-generation stars:>=300 pushed:>=2026-07-02 · matched: video, motion"
+     }
+    ],
+    "verified_on": "2026-12-29"
+   },
+   "home_domain": "video",
+   "domains": [
+    "video"
+   ],
+   "health": "active",
+   "agent_score": 1,
+   "url": "https://github.com/HBAI-Ltd/Toonflow-app"
+  },
+  {
    "id": "waoowaoo",
    "name": "waoowaoo",
    "kind": "app",
@@ -6220,7 +8439,7 @@
     "mcp": false
    },
    "github": {
-    "stars": 15016,
+    "stars": 15142,
     "last_push": "2026-09-21",
     "created_at": "2026-01-22",
     "latest_release": "v0.4.1",
@@ -6298,10 +8517,10 @@
     "mcp": false
    },
    "github": {
-    "stars": 13065,
-    "last_push": "2026-11-27",
+    "stars": 13764,
+    "last_push": "2026-12-28",
     "created_at": "2025-03-30",
-    "latest_release": "v1.2.0",
+    "latest_release": "v1.5.0",
     "archived": false,
     "language": "Python",
     "license_detected": "MIT",
@@ -6348,6 +8567,84 @@
    "url": "https://github.com/HKUDS/ViMax"
   },
   {
+   "id": "openfilm",
+   "name": "openfilm",
+   "kind": "agent-skill",
+   "source": {
+    "repo": "https://github.com/openfilm/openfilm",
+    "homepage": "https://openfilm.dev"
+   },
+   "summary": {
+    "en": "The open source AI video agent: turns any coding agent into a video agent, with editors to change anything it makes.",
+    "zh-TW": "把任何 coding agent 變成影片 agent 的開源框架，附可手動修改的編輯器"
+   },
+   "tasks": [
+    "pipeline.film"
+   ],
+   "interfaces": [
+    "agent-skill"
+   ],
+   "license": {
+    "spdx": "MIT",
+    "name": "MIT",
+    "class": "permissive",
+    "commercial_use": "yes"
+   },
+   "agent": {
+    "skills": true,
+    "mcp": false
+   },
+   "github": {
+    "stars": 11884,
+    "last_push": "2026-12-29",
+    "created_at": "2026-10-04",
+    "latest_release": "v0.6.0",
+    "archived": false,
+    "language": "JavaScript",
+    "license_detected": "MIT",
+    "description": "The open source AI video agent: turns any coding agent into a video agent, with editors to change anything it makes."
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-12-29",
+    "history": [
+     {
+      "date": "2026-12-29",
+      "from": null,
+      "to": "candidate",
+      "by": "bot:discover",
+      "reason": "GitHub search: topic:motion-graphics stars:>=300 pushed:>=2026-07-02"
+     },
+     {
+      "date": "2026-12-29",
+      "from": "candidate",
+      "to": "listed",
+      "by": "@romanticamaj",
+      "reason": "approved in review",
+      "ref": "chat 2026-12-29"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/search?q=topic:motion-graphics+stars:>=300+pushed:>=2026-07-02&type=repositories",
+      "author": "bot:discover",
+      "date": "2026-12-29",
+      "evidence": "GitHub search: topic:motion-graphics stars:>=300 pushed:>=2026-07-02 · matched: video, motion"
+     }
+    ],
+    "verified_on": "2026-12-29"
+   },
+   "home_domain": "video",
+   "domains": [
+    "video"
+   ],
+   "health": "active",
+   "agent_score": 3,
+   "url": "https://github.com/openfilm/openfilm"
+  },
+  {
    "id": "maestro",
    "name": "Maestro",
    "kind": "app",
@@ -6376,8 +8673,8 @@
     "mcp": false
    },
    "github": {
-    "stars": 1038,
-    "last_push": "2026-11-24",
+    "stars": 1164,
+    "last_push": "2026-12-21",
     "created_at": "2026-07-08",
     "latest_release": null,
     "archived": false,
@@ -6454,8 +8751,8 @@
     "mcp": false
    },
    "github": {
-    "stars": 562,
-    "last_push": "2026-11-29",
+    "stars": 611,
+    "last_push": "2026-12-21",
     "created_at": "2026-11-11",
     "latest_release": null,
     "archived": false,
@@ -6531,10 +8828,10 @@
     "mcp": false
    },
    "github": {
-    "stars": 146512,
-    "last_push": "2026-11-29",
+    "stars": 151106,
+    "last_push": "2026-12-28",
     "created_at": "2024-03-11",
-    "latest_release": "v1.3.11",
+    "latest_release": "v1.3.14",
     "archived": false,
     "language": "Python",
     "license_detected": "MIT",
@@ -6636,14 +8933,14 @@
     "pt-BR"
    ],
    "github": {
-    "stars": 84251,
-    "last_push": "2026-11-16",
+    "stars": 91510,
+    "last_push": "2026-12-24",
     "created_at": "2026-03-29",
     "latest_release": null,
     "archived": false,
     "language": "Python",
     "license_detected": "AGPL-3.0",
-    "description": "World's first open-source, agentic video production system. 12 production pipelines, 100+ tools, 700+ agent skill and production-knowledge files. Turn your AI coding assistant into a full video production studio."
+    "description": "Create and edit videos with AI agents. OpenMontage is an open-source video production system that turns plain-language prompts into complete videos, from scripting and animation to voiceovers, editing and final rendering."
    },
    "lifecycle": {
     "status": "listed",
@@ -6710,8 +9007,8 @@
     "mcp": false
    },
    "github": {
-    "stars": 22907,
-    "last_push": "2026-11-15",
+    "stars": 25009,
+    "last_push": "2026-12-21",
     "created_at": "2026-06-16",
     "latest_release": "v0.6.0",
     "archived": false,
@@ -6804,12 +9101,12 @@
    ],
    "install": "npx skills add ibelick/skills -s filming-software",
    "github": {
-    "stars": 1659,
-    "last_push": "2026-12-04",
+    "stars": 3862,
+    "last_push": "2026-12-22",
     "created_at": "2026-11-30",
     "latest_release": null,
     "archived": false,
-    "language": "Markdown",
+    "language": "JavaScript",
     "license_detected": "MIT",
     "description": "Making things with agents."
    },
@@ -6894,12 +9191,12 @@
    ],
    "install": "npx skills add ibelick/skills -s session-reels",
    "github": {
-    "stars": 1659,
-    "last_push": "2026-12-04",
+    "stars": 3862,
+    "last_push": "2026-12-22",
     "created_at": "2026-11-30",
     "latest_release": null,
     "archived": false,
-    "language": "Markdown",
+    "language": "JavaScript",
     "license_detected": "MIT",
     "description": "Making things with agents."
    },
@@ -6991,8 +9288,8 @@
     ]
    },
    "github": {
-    "stars": 136501,
-    "last_push": "2026-11-28",
+    "stars": 138222,
+    "last_push": "2026-12-27",
     "latest_release": "v0.18.1",
     "archived": false,
     "language": "TypeScript",
@@ -7061,8 +9358,8 @@
     "mcp": false
    },
    "github": {
-    "stars": 14484,
-    "last_push": "2026-11-29",
+    "stars": 22383,
+    "last_push": "2026-12-28",
     "created_at": "2026-10-29",
     "latest_release": "v0.1.0",
     "archived": false,
@@ -7172,8 +9469,8 @@
     }
    ],
    "github": {
-    "stars": 68400,
-    "last_push": "2026-11-29",
+    "stars": 70854,
+    "last_push": "2026-12-28",
     "latest_release": null,
     "archived": false,
     "language": "C",
@@ -7245,14 +9542,14 @@
     "mcp": true
    },
    "github": {
-    "stars": 12565,
-    "last_push": "2026-11-29",
+    "stars": 18967,
+    "last_push": "2026-12-28",
     "created_at": "2026-09-03",
-    "latest_release": "v4.35.0",
+    "latest_release": "v5.5.2",
     "archived": false,
-    "language": "Python",
+    "language": "Rust",
     "license_detected": "MIT",
-    "description": "Local video editor for coding agents: 42 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys."
+    "description": "Video editing for AI agents: say what should change, one call makes it with FFmpeg on your machine and checks the file. Captions, vertical, pauses out, loudness. For Claude Code, Cursor and Codex. No cloud, no API keys."
    },
    "lifecycle": {
     "status": "listed",
@@ -7361,13 +9658,13 @@
     }
    ],
    "github": {
-    "stars": 92525,
-    "last_push": "2026-11-29",
-    "latest_release": "v0.9.106",
+    "stars": 115197,
+    "last_push": "2026-12-28",
+    "latest_release": "v0.10.79",
     "archived": false,
     "language": "TypeScript",
     "license_detected": "Apache-2.0",
-    "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+    "description": "Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen.",
     "created_at": "2026-03-10"
    },
    "curation": {
@@ -7446,8 +9743,8 @@
     "mcp": false
    },
    "github": {
-    "stars": 4947,
-    "last_push": "2026-11-17",
+    "stars": 5079,
+    "last_push": "2026-12-23",
     "created_at": "2026-05-27",
     "latest_release": null,
     "archived": false,
@@ -7558,7 +9855,7 @@
     "zh-CN"
    ],
    "github": {
-    "stars": 22742,
+    "stars": 33961,
     "last_push": "2026-11-26",
     "latest_release": "v2.0.0",
     "archived": false,
@@ -7598,6 +9895,95 @@
    "health": "active",
    "agent_score": 3,
    "url": "https://github.com/lemomo-ai/lemo-opuscar"
+  },
+  {
+   "id": "papercraft",
+   "name": "papercraft",
+   "kind": "agent-skill",
+   "source": {
+    "repo": "https://github.com/xikhar/papercraft"
+   },
+   "summary": {
+    "en": "Agent skill for games, interactive scenes and animations in a pop-up papercraft style",
+    "zh-TW": "做立體紙藝（pop-up）風格動畫、互動場景的 agent skill"
+   },
+   "tasks": [
+    "style.library",
+    "motion.web-animation"
+   ],
+   "stages": [
+    "animate"
+   ],
+   "io": {
+    "input": [
+     "prompt"
+    ],
+    "output": [
+     "html"
+    ]
+   },
+   "interfaces": [
+    "agent-skill"
+   ],
+   "runs_in": [
+    "claude-code"
+   ],
+   "hardware": {
+    "gpu": "none",
+    "min_vram_gb": null
+   },
+   "license": {
+    "spdx": "MIT",
+    "name": "MIT",
+    "class": "permissive",
+    "commercial_use": "yes"
+   },
+   "agent": {
+    "skills": true,
+    "mcp": false
+   },
+   "github": {
+    "stars": 5360,
+    "last_push": "2026-12-20",
+    "latest_release": null,
+    "archived": false,
+    "language": "JavaScript",
+    "license_detected": "MIT",
+    "description": "Agent skill to build games, interactive scenes, web pages and animations in a handcrafted pop-up papercraft style",
+    "created_at": "2026-11-21"
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://x.com/woodxbt/status/2126674130615312458",
+      "author": "@woodxbt",
+      "date": "2026-11-28",
+      "claim": "papercraft → pop-up paper scenes that fold open"
+     }
+    ],
+    "verified_on": "2026-11-29"
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-11-30",
+    "history": [
+     {
+      "date": "2026-11-30",
+      "from": null,
+      "to": "listed",
+      "by": "maintainer",
+      "reason": "seed set from X posts (@woodxbt, @Y0urDumble) research"
+     }
+    ]
+   },
+   "home_domain": "video",
+   "domains": [
+    "video",
+    "motion"
+   ],
+   "health": "active",
+   "agent_score": 3,
+   "url": "https://github.com/xikhar/papercraft"
   },
   {
    "id": "mg-styles-15",
@@ -7653,8 +10039,8 @@
     "zh-CN"
    ],
    "github": {
-    "stars": 4137,
-    "last_push": "2026-11-29",
+    "stars": 5131,
+    "last_push": "2026-12-23",
     "latest_release": null,
     "archived": false,
     "language": "Python",
@@ -7695,532 +10081,22 @@
    "url": "https://github.com/Vincentwei1021/mg-styles-15"
   },
   {
-   "id": "papercraft",
-   "name": "papercraft",
-   "kind": "agent-skill",
+   "id": "cpp-3d-styles",
+   "name": "cpp-3d-styles",
+   "kind": "collection",
    "source": {
-    "repo": "https://github.com/xikhar/papercraft"
+    "repo": "https://github.com/petergpt/cpp-3d-styles",
+    "homepage": "https://cpp-3d-styles.petergostev.chatgpt.site/"
    },
    "summary": {
-    "en": "Agent skill for games, interactive scenes and animations in a pop-up papercraft style",
-    "zh-TW": "做立體紙藝（pop-up）風格動畫、互動場景的 agent skill"
+    "en": "Explore 630 animation styles and 15 longer films. Find a look, study a shot and adapt the C++ to a new scene.",
+    "zh-TW": "630 種動畫風格與 15 部長片的範例庫，可找風格、研究鏡頭再改用"
    },
    "tasks": [
-    "style.library",
-    "motion.web-animation"
-   ],
-   "stages": [
-    "animate"
-   ],
-   "io": {
-    "input": [
-     "prompt"
-    ],
-    "output": [
-     "html"
-    ]
-   },
-   "interfaces": [
-    "agent-skill"
-   ],
-   "runs_in": [
-    "claude-code"
-   ],
-   "hardware": {
-    "gpu": "none",
-    "min_vram_gb": null
-   },
-   "license": {
-    "spdx": "MIT",
-    "name": "MIT",
-    "class": "permissive",
-    "commercial_use": "yes"
-   },
-   "agent": {
-    "skills": true,
-    "mcp": false
-   },
-   "github": {
-    "stars": 1668,
-    "last_push": "2026-11-28",
-    "latest_release": null,
-    "archived": false,
-    "language": "JavaScript",
-    "license_detected": "MIT",
-    "description": "Agent skill to build games, interactive scenes, web pages and animations in a handcrafted pop-up papercraft style",
-    "created_at": "2026-11-21"
-   },
-   "curation": {
-    "sources": [
-     {
-      "url": "https://x.com/woodxbt/status/2126674130615312458",
-      "author": "@woodxbt",
-      "date": "2026-11-28",
-      "claim": "papercraft → pop-up paper scenes that fold open"
-     }
-    ],
-    "verified_on": "2026-11-29"
-   },
-   "lifecycle": {
-    "status": "listed",
-    "since": "2026-11-30",
-    "history": [
-     {
-      "date": "2026-11-30",
-      "from": null,
-      "to": "listed",
-      "by": "maintainer",
-      "reason": "seed set from X posts (@woodxbt, @Y0urDumble) research"
-     }
-    ]
-   },
-   "home_domain": "video",
-   "domains": [
-    "video",
-    "motion"
-   ],
-   "health": "active",
-   "agent_score": 3,
-   "url": "https://github.com/xikhar/papercraft"
-  },
-  {
-   "id": "huashu-motion",
-   "name": "huashu-motion",
-   "kind": "agent-skill",
-   "source": {
-    "repo": "https://github.com/alchaincyf/huashu-motion",
-    "homepage": "https://www.huasheng.ai/skills/huashu-motion/"
-   },
-   "summary": {
-    "en": "Agent skill for commercial-grade product launch films: composes music and supports point-at-the-frame editing with your coding agent.",
-    "zh-TW": "花叔出的產品宣傳片 skill：讓 coding agent 一鍵做商業級發表片，會作曲、支援「指著畫面」修改"
-   },
-   "tasks": [
-    "motion.code-video"
+    "style.library"
    ],
    "interfaces": [
     "agent-skill"
-   ],
-   "license": {
-    "spdx": "MIT",
-    "name": "MIT",
-    "class": "permissive",
-    "commercial_use": "yes"
-   },
-   "agent": {
-    "skills": true,
-    "mcp": false
-   },
-   "github": {
-    "stars": 3763,
-    "last_push": "2026-12-10",
-    "created_at": "2026-10-18",
-    "latest_release": "v0.6.1",
-    "archived": false,
-    "language": "JavaScript",
-    "license_detected": "MIT",
-    "description": "让你的agent一键直出商业级产品宣传片：会作曲，能指着画面改。Commercial-grade launch films by your coding agent — point at the frame to change it."
-   },
-   "lifecycle": {
-    "status": "listed",
-    "since": "2026-12-18",
-    "history": [
-     {
-      "date": "2026-12-18",
-      "from": null,
-      "to": "listed",
-      "by": "@romanticamaj",
-      "reason": "Sub 2-month radar Top Pick; Gary approved (t24u)"
-     }
-    ]
-   },
-   "curation": {
-    "sources": [
-     {
-      "url": "https://github.com/alchaincyf/huashu-motion",
-      "author": "@romanticamaj",
-      "date": "2026-12-18",
-      "evidence": "Sub radar (2026-10-20 tool-scout); Gary approved batch add (t24u)."
-     }
-    ],
-    "verified_on": "2026-12-18"
-   },
-   "home_domain": "video",
-   "domains": [
-    "video"
-   ],
-   "health": "active",
-   "agent_score": 3,
-   "url": "https://github.com/alchaincyf/huashu-motion"
-  },
-  {
-   "id": "explainer-video",
-   "name": "explainer-video",
-   "kind": "agent-skill",
-   "source": {
-    "repo": "https://github.com/doorlessai/explainer-video",
-    "homepage": "https://doorlessai.github.io/explainer-video/"
-   },
-   "summary": {
-    "en": "Agent skill that generates 1080p explainer videos from a prompt using 132 Three.js, WebGL, and Canvas templates across 100+ YouTube animation styles (Vox, Kurzgesagt, etc.).",
-    "zh-TW": "一句 prompt 產出 1080p 解說影片的 skill，內含 132 個 Three.js／WebGL／Canvas 模板，仿 Vox、Kurzgesagt 等 100+ 頻道風格"
-   },
-   "tasks": [
-    "motion.explainer"
-   ],
-   "interfaces": [
-    "agent-skill"
-   ],
-   "license": {
-    "spdx": "MIT",
-    "name": "MIT",
-    "class": "permissive",
-    "commercial_use": "yes"
-   },
-   "agent": {
-    "skills": true,
-    "mcp": false
-   },
-   "github": {
-    "stars": 3174,
-    "last_push": "2026-12-17",
-    "created_at": "2026-12-06",
-    "latest_release": null,
-    "archived": false,
-    "language": "HTML",
-    "license_detected": "MIT",
-    "description": "Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown & more) in pure Three.js & Canvas code — $0 AI video cost. Skill for Claude Code, Codex, Antigravity & Cursor."
-   },
-   "lifecycle": {
-    "status": "listed",
-    "since": "2026-12-18",
-    "history": [
-     {
-      "date": "2026-12-18",
-      "from": null,
-      "to": "listed",
-      "by": "@romanticamaj",
-      "reason": "Sub 2-month radar Top Pick; Gary approved (t24u)"
-     }
-    ]
-   },
-   "curation": {
-    "sources": [
-     {
-      "url": "https://github.com/doorlessai/explainer-video",
-      "author": "@romanticamaj",
-      "date": "2026-12-18",
-      "evidence": "Sub radar (2026-12-15 tool-scout); Gary approved batch add (t24u)."
-     }
-    ],
-    "verified_on": "2026-12-18"
-   },
-   "home_domain": "video",
-   "domains": [
-    "video"
-   ],
-   "health": "active",
-   "agent_score": 3,
-   "url": "https://github.com/doorlessai/explainer-video"
-  },
-  {
-   "id": "cinecode",
-   "name": "CineCode",
-   "kind": "agent-skill",
-   "source": {
-    "repo": "https://github.com/sarpstar/cinecode",
-    "homepage": "https://x.com/sarpstar"
-   },
-   "summary": {
-    "en": "Code-driven filmmaking skill for Claude Code and Cursor: writes the script, generates every frame in code, designs sound, and exports MP4.",
-    "zh-TW": "「用程式碼拍片」skill：讓 coding agent 寫腳本、用程式生成每一格畫面並設計聲音，直接輸出 MP4"
-   },
-   "tasks": [
-    "motion.code-video"
-   ],
-   "interfaces": [
-    "agent-skill"
-   ],
-   "license": {
-    "spdx": "MIT",
-    "name": "MIT",
-    "class": "permissive",
-    "commercial_use": "yes"
-   },
-   "agent": {
-    "skills": true,
-    "mcp": false
-   },
-   "github": {
-    "stars": 3515,
-    "last_push": "2026-12-08",
-    "created_at": "2026-11-03",
-    "latest_release": null,
-    "archived": false,
-    "language": "Python",
-    "license_detected": "MIT",
-    "description": "Films made with code. Short films, long YouTube videos, ads, explainers and music videos: an AI coding agent writes the script, builds every frame in code, designs the sound and hands you an MP4."
-   },
-   "lifecycle": {
-    "status": "listed",
-    "since": "2026-12-18",
-    "history": [
-     {
-      "date": "2026-12-18",
-      "from": null,
-      "to": "listed",
-      "by": "@romanticamaj",
-      "reason": "Sub 2-month radar Top Pick; Gary approved (t24u)"
-     }
-    ]
-   },
-   "curation": {
-    "sources": [
-     {
-      "url": "https://github.com/sarpstar/cinecode",
-      "author": "@romanticamaj",
-      "date": "2026-12-18",
-      "evidence": "Sub radar (2026-11-12 tool-scout); Gary approved batch add (t24u)."
-     }
-    ],
-    "verified_on": "2026-12-18"
-   },
-   "home_domain": "video",
-   "domains": [
-    "video"
-   ],
-   "health": "active",
-   "agent_score": 3,
-   "url": "https://github.com/sarpstar/cinecode"
-  },
-  {
-   "id": "claude-animated-shorts",
-   "name": "claude-animated-shorts",
-   "kind": "agent-skill",
-   "source": {
-    "repo": "https://github.com/mromidev/claude-animated-shorts"
-   },
-   "summary": {
-    "en": "Claude skill for local 55–70s vertical animated story shorts (2D characters in a 3D world) built with Three.js and Remotion.",
-    "zh-TW": "用 Three.js + Remotion 在本機做 55–70 秒直式動畫故事短片的 Claude skill（2D 角色＋3D 世界、鏡頭與配樂）"
-   },
-   "tasks": [
-    "motion.code-video"
-   ],
-   "interfaces": [
-    "agent-skill"
-   ],
-   "license": {
-    "spdx": "MIT",
-    "name": "MIT",
-    "class": "permissive",
-    "commercial_use": "yes"
-   },
-   "agent": {
-    "skills": true,
-    "mcp": false
-   },
-   "github": {
-    "stars": 7169,
-    "last_push": "2026-11-01",
-    "created_at": "2026-11-01",
-    "latest_release": null,
-    "archived": false,
-    "language": "TypeScript",
-    "license_detected": "MIT",
-    "description": "Free Claude skill: viral animated story shorts (2D characters in a 3D world) with three.js + Remotion"
-   },
-   "lifecycle": {
-    "status": "listed",
-    "since": "2026-12-18",
-    "history": [
-     {
-      "date": "2026-12-18",
-      "from": null,
-      "to": "listed",
-      "by": "@romanticamaj",
-      "reason": "Sub 2-month radar Top Pick; Gary approved (t24u)"
-     }
-    ]
-   },
-   "curation": {
-    "sources": [
-     {
-      "url": "https://github.com/mromidev/claude-animated-shorts",
-      "author": "@romanticamaj",
-      "date": "2026-12-18",
-      "evidence": "Sub radar (2026-11-07 tool-scout); Gary approved batch add (t24u)."
-     }
-    ],
-    "verified_on": "2026-12-18"
-   },
-   "home_domain": "video",
-   "domains": [
-    "video"
-   ],
-   "health": "active",
-   "agent_score": 3,
-   "url": "https://github.com/mromidev/claude-animated-shorts"
-  },
-  {
-   "id": "claude-animation-skills",
-   "name": "claude-animation-skills",
-   "kind": "agent-skill",
-   "source": {
-    "repo": "https://github.com/artemnovitckii/claude-animation-skills",
-    "homepage": "https://novitckii.com/resources/animation-skills/"
-   },
-   "summary": {
-    "en": "16 Claude Code skills for making animated Reels with no footage needed: 3D cartoon explainers, stick figures, 3D map routes, exploded views, charts, and more.",
-    "zh-TW": "16 個免素材做 Reels 動畫的 Claude Code skills（3D 卡通解說、火柴人、3D 地圖路線、爆炸圖、圖表等）"
-   },
-   "tasks": [
-    "motion.code-video"
-   ],
-   "interfaces": [
-    "agent-skill"
-   ],
-   "license": {
-    "spdx": "MIT",
-    "name": "MIT",
-    "class": "permissive",
-    "commercial_use": "yes"
-   },
-   "agent": {
-    "skills": true,
-    "mcp": false
-   },
-   "github": {
-    "stars": 3088,
-    "last_push": "2026-12-14",
-    "created_at": "2026-11-01",
-    "latest_release": null,
-    "archived": false,
-    "language": "HTML",
-    "license_detected": "MIT",
-    "description": "Sixteen Claude Code skills that make animations for reels, no footage needed: PS2, Sims, Roblox, Anthropic, Vox, low-poly, Minecraft, Kurzgesagt and more. Type a skill name and your idea."
-   },
-   "lifecycle": {
-    "status": "listed",
-    "since": "2026-12-18",
-    "history": [
-     {
-      "date": "2026-12-18",
-      "from": null,
-      "to": "listed",
-      "by": "@romanticamaj",
-      "reason": "Sub 2-month radar Top Pick; Gary approved (t24u)"
-     }
-    ]
-   },
-   "curation": {
-    "sources": [
-     {
-      "url": "https://github.com/artemnovitckii/claude-animation-skills",
-      "author": "@romanticamaj",
-      "date": "2026-12-18",
-      "evidence": "Sub radar (2026-11-14 tool-scout); Gary approved batch add (t24u)."
-     }
-    ],
-    "verified_on": "2026-12-18"
-   },
-   "home_domain": "video",
-   "domains": [
-    "video"
-   ],
-   "health": "active",
-   "agent_score": 3,
-   "url": "https://github.com/artemnovitckii/claude-animation-skills"
-  },
-  {
-   "id": "lumreels",
-   "name": "LumReels",
-   "kind": "agent-skill",
-   "source": {
-    "repo": "https://github.com/lumtekvn/lumreels",
-    "homepage": "https://reels.lumtek.net"
-   },
-   "summary": {
-    "en": "Text-to-vertical-video tool in 160+ styles: AI codes each HTML/SVG/WebGL scene and renders 9:16 1080×1920 MP4s.",
-    "zh-TW": "文字轉 1080×1920 直式短片，支援 160+ 風格：讓 AI 現寫 HTML／SVG／WebGL 場景並直接算圖"
-   },
-   "tasks": [
-    "motion.code-video"
-   ],
-   "interfaces": [
-    "agent-skill",
-    "cli"
-   ],
-   "license": {
-    "spdx": "MIT",
-    "name": "MIT",
-    "class": "permissive",
-    "commercial_use": "yes"
-   },
-   "agent": {
-    "skills": true,
-    "mcp": false
-   },
-   "github": {
-    "stars": 902,
-    "last_push": "2026-12-17",
-    "created_at": "2026-11-27",
-    "latest_release": "v0.6.1",
-    "archived": false,
-    "language": "JavaScript",
-    "license_detected": "MIT",
-    "description": "Text to vertical video in 160+ styles: AI codes each scene (HTML/SVG/WebGL), renders a 9:16 MP4 with music and English/Vietnamese voice. Edit your own footage, auto b-roll, long video to reels. MCP, CLI and REST for AI agents."
-   },
-   "lifecycle": {
-    "status": "listed",
-    "since": "2026-12-18",
-    "history": [
-     {
-      "date": "2026-12-18",
-      "from": null,
-      "to": "listed",
-      "by": "@romanticamaj",
-      "reason": "Sub 2-month radar Top Pick; Gary approved (t24u)"
-     }
-    ]
-   },
-   "curation": {
-    "sources": [
-     {
-      "url": "https://github.com/lumtekvn/lumreels",
-      "author": "@romanticamaj",
-      "date": "2026-12-18",
-      "evidence": "Sub radar (2026-12-02 tool-scout); Gary approved batch add (t24u)."
-     }
-    ],
-    "verified_on": "2026-12-18"
-   },
-   "home_domain": "video",
-   "domains": [
-    "video"
-   ],
-   "health": "active",
-   "agent_score": 3,
-   "url": "https://github.com/lumtekvn/lumreels"
-  },
-  {
-   "id": "autoclip",
-   "name": "AutoClip",
-   "kind": "app",
-   "source": {
-    "repo": "https://github.com/zhouxiaoka/autoclip",
-    "homepage": "https://autoclip.tv/"
-   },
-   "summary": {
-    "en": "Local-first open-source OpusClip alternative with MCP server: turns long videos and podcasts into captioned short clips with titles and hooks.",
-    "zh-TW": "開源本機優先的 OpusClip 替代品（附 MCP server）：把長片與 podcast 自動剪成帶字幕短影音，附封面與發佈文案"
-   },
-   "tasks": [
-    "edit.highlight"
-   ],
-   "interfaces": [
-    "desktop-app",
-    "mcp"
    ],
    "license": {
     "spdx": "MIT",
@@ -8230,833 +10106,49 @@
    },
    "agent": {
     "skills": false,
-    "mcp": true
-   },
-   "github": {
-    "stars": 24435,
-    "last_push": "2026-12-17",
-    "created_at": "2025-07-08",
-    "latest_release": "v1.7.8",
-    "archived": false,
-    "language": "Python",
-    "license_detected": "MIT",
-    "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。"
-   },
-   "lifecycle": {
-    "status": "listed",
-    "since": "2026-12-18",
-    "history": [
-     {
-      "date": "2026-12-18",
-      "from": null,
-      "to": "listed",
-      "by": "@romanticamaj",
-      "reason": "Sub 2-month radar Top Pick; Gary approved (t24u)"
-     }
-    ]
-   },
-   "curation": {
-    "sources": [
-     {
-      "url": "https://github.com/zhouxiaoka/autoclip",
-      "author": "@romanticamaj",
-      "date": "2026-12-18",
-      "evidence": "Sub radar (2026-11-20 tool-scout); Gary approved batch add (t24u)."
-     }
-    ],
-    "verified_on": "2026-12-18"
-   },
-   "home_domain": "video",
-   "domains": [
-    "video"
-   ],
-   "health": "active",
-   "agent_score": 3,
-   "url": "https://github.com/zhouxiaoka/autoclip"
-  },
-  {
-   "id": "davinci-resolve-mcp",
-   "name": "davinci-resolve-mcp",
-   "kind": "mcp-server",
-   "source": {
-    "repo": "https://github.com/samuelgursky/davinci-resolve-mcp"
-   },
-   "summary": {
-    "en": "MCP server for DaVinci Resolve Studio enabling Claude, Cursor, and other agents to control timelines, clips, and color workflows directly.",
-    "zh-TW": "DaVinci Resolve Studio 的 MCP server，讓 Claude／Cursor 等 agent 直接操控剪輯時間軸與調色流程"
-   },
-   "tasks": [
-    "edit.trim-concat"
-   ],
-   "interfaces": [
-    "mcp"
-   ],
-   "license": {
-    "spdx": "MIT",
-    "name": "MIT",
-    "class": "permissive",
-    "commercial_use": "yes"
-   },
-   "agent": {
-    "skills": false,
-    "mcp": true
-   },
-   "github": {
-    "stars": 4849,
-    "last_push": "2026-12-17",
-    "created_at": "2025-03-18",
-    "latest_release": "v11.3.3",
-    "archived": false,
-    "language": "Python",
-    "license_detected": "MIT",
-    "description": "MCP server integration for DaVinci Resolve Studio"
-   },
-   "lifecycle": {
-    "status": "listed",
-    "since": "2026-12-18",
-    "history": [
-     {
-      "date": "2026-12-18",
-      "from": null,
-      "to": "listed",
-      "by": "@romanticamaj",
-      "reason": "Sub 2-month radar Top Pick; Gary approved (t24u)"
-     }
-    ]
-   },
-   "curation": {
-    "sources": [
-     {
-      "url": "https://github.com/samuelgursky/davinci-resolve-mcp",
-      "author": "@romanticamaj",
-      "date": "2026-12-18",
-      "evidence": "Sub radar (2026-12-07 tool-scout); Gary approved batch add (t24u)."
-     }
-    ],
-    "verified_on": "2026-12-18"
-   },
-   "home_domain": "video",
-   "domains": [
-    "video"
-   ],
-   "health": "active",
-   "agent_score": 3,
-   "url": "https://github.com/samuelgursky/davinci-resolve-mcp"
-  },
-  {
-   "id": "blender-skills",
-   "name": "blender-skills",
-   "kind": "agent-skill",
-   "source": {
-    "repo": "https://github.com/EL4CTEO/blender-skills"
-   },
-   "summary": {
-    "en": "Professional Blender 5.x workflows (modeling, UV, PBR, baking, rigging, animation, export, QA) packaged as Agent Skills for Claude Code, Codex, Gemini CLI, and Cursor.",
-    "zh-TW": "把 Blender 5.x 專業流程（建模、UV、PBR、烘焙、綁定、動畫、匯出、QA）打包成跨平台 Agent Skills"
-   },
-   "tasks": [
-    "3d.blender"
-   ],
-   "interfaces": [
-    "agent-skill"
-   ],
-   "license": {
-    "spdx": "MIT",
-    "name": "MIT",
-    "class": "permissive",
-    "commercial_use": "yes"
-   },
-   "agent": {
-    "skills": true,
     "mcp": false
    },
    "github": {
-    "stars": 6637,
-    "last_push": "2026-12-16",
-    "created_at": "2026-10-14",
-    "latest_release": "v2.1.1",
-    "archived": false,
-    "language": "Python",
-    "license_detected": "MIT",
-    "description": "Professional Blender 5.3 workflows as Agent Skills for Claude Code, Codex, Gemini CLI, Copilot and Cursor: modeling, UVs, PBR, baking, rigging, animation, export and QA."
-   },
-   "lifecycle": {
-    "status": "listed",
-    "since": "2026-12-18",
-    "history": [
-     {
-      "date": "2026-12-18",
-      "from": null,
-      "to": "listed",
-      "by": "@romanticamaj",
-      "reason": "Sub 2-month radar Top Pick; Gary approved (t24u)"
-     }
-    ]
-   },
-   "curation": {
-    "sources": [
-     {
-      "url": "https://github.com/EL4CTEO/blender-skills",
-      "author": "@romanticamaj",
-      "date": "2026-12-18",
-      "evidence": "Sub radar (2026-10-22 tool-scout); Gary approved batch add (t24u)."
-     }
-    ],
-    "verified_on": "2026-12-18"
-   },
-   "home_domain": "video",
-   "domains": [
-    "video"
-   ],
-   "health": "active",
-   "agent_score": 3,
-   "url": "https://github.com/EL4CTEO/blender-skills"
-  },
-  {
-   "id": "freevideo",
-   "name": "FreeVideo",
-   "kind": "app",
-   "source": {
-    "repo": "https://github.com/FlashML-org/FreeVideo"
-   },
-   "summary": {
-    "en": "Local desktop app for AI video generation running MiniMax H3 in as little as 8 GB VRAM + 16 GB RAM.",
-    "zh-TW": "本機影片生成桌面 app，可跑 MiniMax H3 模型，最低 8GB VRAM＋16GB RAM 即可執行"
-   },
-   "tasks": [
-    "gen.text-to-video"
-   ],
-   "interfaces": [
-    "desktop-app"
-   ],
-   "license": {
-    "spdx": "Apache-2.0",
-    "name": "Apache-2.0",
-    "class": "permissive",
-    "commercial_use": "yes"
-   },
-   "agent": {
-    "skills": false,
-    "mcp": false
-   },
-   "github": {
-    "stars": 6380,
-    "last_push": "2026-12-17",
-    "created_at": "2026-09-13",
-    "latest_release": "v0.6.29",
-    "archived": false,
-    "language": "Python",
-    "license_detected": "Apache-2.0",
-    "description": "Make videos on the computer you already own. FreeVideo runs MiniMax H3 in as little as 8 GB of VRAM and 16 GB of RAM, and adapts its acceleration path to your hardware."
-   },
-   "lifecycle": {
-    "status": "listed",
-    "since": "2026-12-18",
-    "history": [
-     {
-      "date": "2026-12-18",
-      "from": null,
-      "to": "listed",
-      "by": "@romanticamaj",
-      "reason": "Sub 2-month radar Top Pick; Gary approved (t24u)"
-     }
-    ]
-   },
-   "curation": {
-    "sources": [
-     {
-      "url": "https://github.com/FlashML-org/FreeVideo",
-      "author": "@romanticamaj",
-      "date": "2026-12-18",
-      "evidence": "Sub radar (2026-11-26 ai-infra); Gary approved batch add (t24u)."
-     }
-    ],
-    "verified_on": "2026-12-18"
-   },
-   "home_domain": "video",
-   "domains": [
-    "video"
-   ],
-   "health": "active",
-   "agent_score": 0,
-   "url": "https://github.com/FlashML-org/FreeVideo"
-  },
-  {
-   "id": "clipy",
-   "name": "Clipy",
-   "kind": "app",
-   "source": {
-    "repo": "https://github.com/clipy-recorder/clipy",
-    "homepage": "https://clipy.online"
-   },
-   "summary": {
-    "en": "Open-source, AI-native screen recorder designed so coding agents can understand your screen recordings and voice narration; ships a Claude Code watch plugin.",
-    "zh-TW": "開源 AI-native 螢幕錄影工具，讓 coding agent 看得懂錄下的畫面與口白，附 Claude Code watch 外掛"
-   },
-   "tasks": [
-    "analysis.scene-detect"
-   ],
-   "interfaces": [
-    "desktop-app",
-    "plugin"
-   ],
-   "license": {
-    "spdx": "Apache-2.0",
-    "name": "Apache-2.0",
-    "class": "permissive",
-    "commercial_use": "yes"
-   },
-   "agent": {
-    "skills": false,
-    "mcp": false
-   },
-   "github": {
-    "stars": 4014,
-    "last_push": "2026-12-10",
-    "created_at": "2026-11-22",
-    "latest_release": "v1.1.103",
-    "archived": false,
-    "language": "Rust",
-    "license_detected": "Apache-2.0",
-    "description": "Open-source, AI-native screen recorder. Record your screen and talk; AI agents like Claude Code, Codex and Cursor get the transcript, key moments and screenshots."
-   },
-   "lifecycle": {
-    "status": "listed",
-    "since": "2026-12-18",
-    "history": [
-     {
-      "date": "2026-12-18",
-      "from": null,
-      "to": "listed",
-      "by": "@romanticamaj",
-      "reason": "Sub 2-month radar Top Pick; Gary approved (t24u)"
-     }
-    ]
-   },
-   "curation": {
-    "sources": [
-     {
-      "url": "https://github.com/clipy-recorder/clipy",
-      "author": "@romanticamaj",
-      "date": "2026-12-18",
-      "evidence": "Sub radar (2026-11-29 tool-scout); Gary approved batch add (t24u)."
-     }
-    ],
-    "verified_on": "2026-12-18"
-   },
-   "home_domain": "video",
-   "domains": [
-    "video"
-   ],
-   "health": "active",
-   "agent_score": 0,
-   "url": "https://github.com/clipy-recorder/clipy"
-  },
-  {
-   "id": "langcore-live2d-studio",
-   "name": "LangCore Live2D Studio",
-   "kind": "app",
-   "source": {
-    "repo": "https://github.com/Misakago/langcore-live2d-studio",
-    "homepage": "https://langcore-live2d-studio.togetherconsider.workers.dev"
-   },
-   "summary": {
-    "en": "Open-source WebGL2 Live2D animation and local face-tracking studio: rig a character from layered art and drive it with your webcam",
-    "zh-TW": "開源 WebGL2 Live2D 動畫與本地面捕工作台：用分層素材綁定角色，透過網路攝影機即時驅動"
-   },
-   "tasks": [
-    "gen.avatar"
-   ],
-   "interfaces": [
-    "web-app",
-    "desktop-app"
-   ],
-   "license": {
-    "spdx": "AGPL-3.0",
-    "name": "AGPL-3.0",
-    "class": "copyleft",
-    "commercial_use": "yes"
-   },
-   "agent": {
-    "skills": false,
-    "mcp": false,
-    "agent_docs": [
-     "AGENTS.md"
-    ]
-   },
-   "github": {
-    "stars": 4153,
-    "last_push": "2026-12-27",
-    "created_at": "2026-12-09",
-    "latest_release": "v2.1.0",
-    "archived": false,
-    "language": "TypeScript",
-    "license_detected": "AGPL-3.0",
-    "description": "LangCore Live2D Studio · 语核酱公益站 · 开源 WebGL2 动画与本地面捕工作台"
-   },
-   "lifecycle": {
-    "status": "listed",
-    "since": "2026-12-28",
-    "history": [
-     {
-      "date": "2026-12-28",
-      "from": null,
-      "to": "listed",
-      "by": "@romanticamaj",
-      "reason": "Sub radar pick (2026-12-19 to 2026-12-28); Gary approved adding the recommended items (t45u)"
-     }
-    ]
-   },
-   "curation": {
-    "sources": [
-     {
-      "url": "https://github.com/Misakago/langcore-live2d-studio",
-      "author": "@romanticamaj",
-      "date": "2026-12-28",
-      "evidence": "Recommended in Sub's radar candidate report for 2026-12-19 to 2026-12-28; Gary said 加 (t45u). Repo, stars and license checked via GitHub API on 2026-12-28."
-     }
-    ],
-    "verified_on": "2026-12-28"
-   },
-   "notes": {
-    "en": "The README warns that third-party Windows installers (LangCore-Live2D-Studio-x64) are not official and may contain malware; download only from the official repo or releases.",
-    "zh-TW": "README 警告第三方散布的 Windows 安裝包（LangCore-Live2D-Studio-x64）非官方且疑似含惡意程式，請只從官方 repo 或 Releases 下載。"
-   },
-   "home_domain": "video",
-   "domains": [
-    "video"
-   ],
-   "health": "active",
-   "agent_score": 0,
-   "url": "https://github.com/Misakago/langcore-live2d-studio"
-  },
-  {
-   "id": "comfyui-h3-motion-context",
-   "name": "H3 Motion Context",
-   "kind": "plugin",
-   "source": {
-    "repo": "https://github.com/NikoDemon80/ComfyUI-H3-Motion-Context"
-   },
-   "summary": {
-    "en": "ComfyUI nodes that chain MiniMax H3 clips so motion and audio genuinely continue across joins",
-    "zh-TW": "ComfyUI 節點：串接 MiniMax H3 片段，讓動作與聲音在接縫處真正延續"
-   },
-   "tasks": [
-    "gen.workflow"
-   ],
-   "interfaces": [
-    "node-graph"
-   ],
-   "license": {
-    "spdx": "GPL-3.0",
-    "name": "GPL-3.0",
-    "class": "copyleft",
-    "commercial_use": "yes"
-   },
-   "agent": {
-    "skills": false,
-    "mcp": false
-   },
-   "github": {
-    "stars": 1624,
-    "last_push": "2026-12-27",
-    "created_at": "2026-08-07",
-    "latest_release": "v1.1.0",
-    "archived": false,
-    "language": "Python",
-    "license_detected": "GPL-3.0",
-    "description": "Clip chaining for MiniMax H3 in ComfyUI - motion and audio genuinely continue across joins"
-   },
-   "lifecycle": {
-    "status": "listed",
-    "since": "2026-12-28",
-    "history": [
-     {
-      "date": "2026-12-28",
-      "from": null,
-      "to": "listed",
-      "by": "@romanticamaj",
-      "reason": "Sub radar pick (2026-12-19 to 2026-12-28); Gary approved adding the recommended items (t45u)"
-     }
-    ]
-   },
-   "curation": {
-    "sources": [
-     {
-      "url": "https://github.com/NikoDemon80/ComfyUI-H3-Motion-Context",
-      "author": "@romanticamaj",
-      "date": "2026-12-28",
-      "evidence": "Recommended in Sub's radar candidate report for 2026-12-19 to 2026-12-28; Gary said 加 (t45u). Repo, stars and license checked via GitHub API on 2026-12-28."
-     }
-    ],
-    "verified_on": "2026-12-28"
-   },
-   "home_domain": "video",
-   "domains": [
-    "video",
-    "image"
-   ],
-   "health": "active",
-   "agent_score": 0,
-   "url": "https://github.com/NikoDemon80/ComfyUI-H3-Motion-Context"
-  },
-  {
-   "id": "physika",
-   "name": "Physika",
-   "kind": "library",
-   "source": {
-    "repo": "https://github.com/voyager-so/physika"
-   },
-   "summary": {
-    "en": "Open-source physics engine for AI agents, starting in Blender: cloth, soft bodies, rigid bodies, fracture, smoke, fire, liquid, particles and hair; bake in Blender or script it in Python",
-    "zh-TW": "給 AI agent 用的開源物理引擎，先從 Blender 開始：布料、軟體、剛體、破碎、煙、火、液體、粒子與毛髮；可在 Blender 烘焙或用 Python 撰寫"
-   },
-   "tasks": [
-    "3d.blender"
-   ],
-   "interfaces": [
-    "blender-addon",
-    "cli",
-    "library",
-    "agent-skill"
-   ],
-   "license": {
-    "spdx": null,
-    "name": "MIT OR Apache-2.0 (engine, CLI) + GPL-3.0-or-later (Blender add-on)",
-    "class": "mixed",
-    "commercial_use": "yes",
-    "note": "Engine and CLI are dual MIT/Apache-2.0; the Blender add-on is GPL-3.0-or-later; examples are MIT."
-   },
-   "agent": {
-    "skills": true,
-    "mcp": false
-   },
-   "github": {
-    "stars": 712,
-    "last_push": "2026-12-27",
-    "created_at": "2026-12-16",
-    "latest_release": "v0.4.0",
+    "stars": 3252,
+    "last_push": "2026-12-20",
+    "created_at": "2026-12-11",
+    "latest_release": "v1.0.0",
     "archived": false,
     "language": "C++",
-    "license_detected": "NOASSERTION",
-    "description": "Open-source physics engine for AI agents, starting in Blender. Cloth, soft bodies, rigid bodies, fracture and destruction, smoke, fire, liquid, particles and hair (preview). Keep your Blender scene and press Bake, or write it in Python."
-   },
-   "lifecycle": {
-    "status": "listed",
-    "since": "2026-12-28",
-    "history": [
-     {
-      "date": "2026-12-28",
-      "from": null,
-      "to": "listed",
-      "by": "@romanticamaj",
-      "reason": "Sub radar pick (2026-12-19 to 2026-12-28); Gary approved adding the recommended items (t45u)"
-     }
-    ]
-   },
-   "curation": {
-    "sources": [
-     {
-      "url": "https://github.com/voyager-so/physika",
-      "author": "@romanticamaj",
-      "date": "2026-12-28",
-      "evidence": "Recommended in Sub's radar candidate report for 2026-12-19 to 2026-12-28; Gary said 加 (t45u). Repo, stars and license checked via GitHub API on 2026-12-28."
-     }
-    ],
-    "verified_on": "2026-12-28"
-   },
-   "home_domain": "video",
-   "domains": [
-    "video"
-   ],
-   "health": "active",
-   "agent_score": 3,
-   "url": "https://github.com/voyager-so/physika"
-  },
-  {
-   "id": "sparkdiffusion",
-   "name": "SparkDiffusion",
-   "kind": "framework",
-   "source": {
-    "repo": "https://github.com/AlibabaResearch/SparkDiffusion",
-    "homepage": "https://sparkdiffusion.github.io/"
-   },
-   "summary": {
-    "en": "Video-generation acceleration framework (up to 265x on Wan) plus SparkStreamer for streaming audio-visual generation; community ComfyUI nodes available",
-    "zh-TW": "影片生成加速框架（Wan 最高加速 265 倍），另含串流影音生成的 SparkStreamer；社群提供 ComfyUI 節點"
-   },
-   "tasks": [
-    "gen.text-to-video"
-   ],
-   "interfaces": [
-    "library"
-   ],
-   "license": {
-    "spdx": "Apache-2.0",
-    "name": "Apache-2.0",
-    "class": "permissive",
-    "commercial_use": "yes"
-   },
-   "agent": {
-    "skills": false,
-    "mcp": false,
-    "agent_docs": [
-     "AGENTS.md",
-     "CLAUDE.md"
-    ]
-   },
-   "github": {
-    "stars": 544,
-    "last_push": "2026-12-25",
-    "created_at": "2026-12-17",
-    "latest_release": null,
-    "archived": false,
-    "language": "Python",
-    "license_detected": "Apache-2.0",
-    "description": "Unified acceleration for video and streaming audio-visual generation. SparkDiffusion: RoLA × CrossDistill × FP8, up to 265× on Wan. SparkStreamer: 33B MiniMax-H3 streaming video + s"
-   },
-   "lifecycle": {
-    "status": "listed",
-    "since": "2026-12-28",
-    "history": [
-     {
-      "date": "2026-12-28",
-      "from": null,
-      "to": "listed",
-      "by": "@romanticamaj",
-      "reason": "Sub radar pick (2026-12-19 to 2026-12-28); Gary approved adding the recommended items (t45u)"
-     }
-    ]
-   },
-   "curation": {
-    "sources": [
-     {
-      "url": "https://github.com/AlibabaResearch/SparkDiffusion",
-      "author": "@romanticamaj",
-      "date": "2026-12-28",
-      "evidence": "Recommended in Sub's radar candidate report for 2026-12-19 to 2026-12-28; Gary said 加 (t45u). Repo, stars and license checked via GitHub API on 2026-12-28."
-     }
-    ],
-    "verified_on": "2026-12-28"
-   },
-   "home_domain": "video",
-   "domains": [
-    "video"
-   ],
-   "health": "active",
-   "agent_score": 1,
-   "url": "https://github.com/AlibabaResearch/SparkDiffusion"
-  },
-  {
-   "id": "craft-flow",
-   "name": "Craft Flow",
-   "kind": "app",
-   "source": {
-    "repo": "https://github.com/ZSeven-W/craft-flow"
-   },
-   "summary": {
-    "en": "AI-native creative studio for Google Antigravity: generate images and videos with your Google Flow credits, then edit layers, SVG text and timelines locally",
-    "zh-TW": "給 Google Antigravity 的 AI 原生創作工作室：用自己的 Google Flow 額度產圖和影片，再在本機編輯圖層、SVG 文字與時間軸"
-   },
-   "tasks": [
-    "gen.workflow"
-   ],
-   "interfaces": [
-    "desktop-app",
-    "mcp",
-    "agent-skill"
-   ],
-   "license": {
-    "spdx": "MIT",
-    "name": "MIT",
-    "class": "permissive",
-    "commercial_use": "yes"
-   },
-   "agent": {
-    "skills": true,
-    "mcp": true
-   },
-   "github": {
-    "stars": 482,
-    "last_push": "2026-12-27",
-    "created_at": "2026-12-14",
-    "latest_release": "v0.5.9",
-    "archived": false,
-    "language": "JavaScript",
-    "license_detected": "NOASSERTION",
-    "description": "AI-native creative studio for Google Antigravity. Use your Google Flow credits to generate images and videos without an API key or Chrome extension. Edit layers, SVG text and timelines locally. Lyria 4 music is in"
-   },
-   "lifecycle": {
-    "status": "listed",
-    "since": "2026-12-28",
-    "history": [
-     {
-      "date": "2026-12-28",
-      "from": null,
-      "to": "listed",
-      "by": "@romanticamaj",
-      "reason": "Sub radar pick (2026-12-19 to 2026-12-28); Gary approved adding the recommended items (t45u)"
-     }
-    ]
-   },
-   "curation": {
-    "sources": [
-     {
-      "url": "https://github.com/ZSeven-W/craft-flow",
-      "author": "@romanticamaj",
-      "date": "2026-12-28",
-      "evidence": "Recommended in Sub's radar candidate report for 2026-12-19 to 2026-12-28; Gary said 加 (t45u). Repo, stars and license checked via GitHub API on 2026-12-28."
-     }
-    ],
-    "verified_on": "2026-12-28"
-   },
-   "home_domain": "video",
-   "domains": [
-    "video",
-    "image"
-   ],
-   "health": "active",
-   "agent_score": 3,
-   "url": "https://github.com/ZSeven-W/craft-flow"
-  },
-  {
-   "id": "zerochrome",
-   "name": "ZeroChrome",
-   "kind": "framework",
-   "source": {
-    "repo": "https://github.com/codejunkie99/zerochrome"
-   },
-   "summary": {
-    "en": "Experimental programmatic video engine rewritten from Remotion in Rattle, with no Chromium or Node.js runtime (native Linux x86-64; macOS via a Skia engine)",
-    "zh-TW": "實驗性程式化影片引擎，用 Rattle 從頭改寫 Remotion，不需 Chromium 或 Node.js（原生支援 Linux x86-64；macOS 改用 Skia 引擎）"
-   },
-   "tasks": [
-    "motion.code-video"
-   ],
-   "interfaces": [
-    "cli",
-    "library"
-   ],
-   "license": {
-    "spdx": null,
-    "name": "MIT with No-Anthropic / No-Claude Restriction",
-    "class": "source-available",
-    "commercial_use": "conditional",
-    "note": "MIT terms, but no rights are granted to Anthropic, PBC or for use in, by, or for the benefit of Claude models or products."
-   },
-   "agent": {
-    "skills": false,
-    "mcp": false
-   },
-   "github": {
-    "stars": 398,
-    "last_push": "2026-12-21",
-    "created_at": "2026-12-20",
-    "latest_release": null,
-    "archived": false,
-    "language": "Python",
-    "license_detected": "NOASSERTION",
-    "description": "Experimental zero-browser programmatic video engine in Rattle: 337 KB ELF, 150.65 fps pure engine (30.6x vs Remotion), 47.83 ms 1080p still, 9.25 MiB RAM, 502/502 AnTT proofs."
-   },
-   "lifecycle": {
-    "status": "listed",
-    "since": "2026-12-28",
-    "history": [
-     {
-      "date": "2026-12-28",
-      "from": null,
-      "to": "listed",
-      "by": "@romanticamaj",
-      "reason": "Sub radar pick (2026-12-19 to 2026-12-28); Gary approved adding the recommended items (t45u)"
-     }
-    ]
-   },
-   "curation": {
-    "sources": [
-     {
-      "url": "https://github.com/codejunkie99/zerochrome",
-      "author": "@romanticamaj",
-      "date": "2026-12-28",
-      "evidence": "Recommended in Sub's radar candidate report for 2026-12-19 to 2026-12-28; Gary said 加 (t45u). Repo, stars and license checked via GitHub API on 2026-12-28."
-     }
-    ],
-    "verified_on": "2026-12-28"
-   },
-   "home_domain": "video",
-   "domains": [
-    "video"
-   ],
-   "health": "active",
-   "agent_score": 2,
-   "url": "https://github.com/codejunkie99/zerochrome"
-  },
-  {
-   "id": "opus-5-6-blender-motion-graphics-skill",
-   "name": "Opus 5.6 Blender Motion Graphics Skill",
-   "kind": "agent-skill",
-   "source": {
-    "repo": "https://github.com/Hash-7777/Opus-5.6_blender_motion_graphics_skill"
-   },
-   "summary": {
-    "en": "Agent skill that turns one sentence into a 3D motion graphics video in Blender (launch films, explainers, trailers, logo animations), with voice cloning and original music",
-    "zh-TW": "把一句話變成 Blender 3D 動態圖像影片的 agent skill（發表影片、解說、預告、logo 動畫），附聲音複製與原創配樂"
-   },
-   "tasks": [
-    "3d.blender",
-    "motion.code-video"
-   ],
-   "interfaces": [
-    "agent-skill"
-   ],
-   "runs_in": [
-    "claude-code"
-   ],
-   "license": {
-    "spdx": "MIT",
-    "name": "MIT",
-    "class": "permissive",
-    "commercial_use": "yes"
-   },
-   "agent": {
-    "skills": true,
-    "mcp": false,
-    "agent_docs": [
-     "AGENTS.md"
-    ]
-   },
-   "github": {
-    "stars": 81,
-    "last_push": "2026-12-25",
-    "created_at": "2026-12-25",
-    "latest_release": null,
-    "archived": false,
-    "language": "Python",
     "license_detected": "MIT",
-    "description": "Text in, film out: an open source AI agent skill that turns one sentence into a 3D motion graphics video in Blender, with voice cloning, original music and hooks"
+    "description": "Explore 630 animation styles and 15 longer films. Find a look, study a shot and adapt the C++ to a new scene."
    },
    "lifecycle": {
     "status": "listed",
-    "since": "2026-12-28",
+    "since": "2026-12-29",
     "history": [
      {
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "from": null,
+      "to": "candidate",
+      "by": "gary-starred",
+      "reason": "Gary starred on GitHub (2026-12-12)"
+     },
+     {
+      "date": "2026-12-29",
+      "from": "candidate",
       "to": "listed",
       "by": "@romanticamaj",
-      "reason": "Sub radar pick (2026-12-19 to 2026-12-28); Gary approved adding the recommended items (t45u)"
+      "reason": "approved in review",
+      "ref": "chat 2026-12-29"
      }
     ]
    },
    "curation": {
     "sources": [
      {
-      "url": "https://github.com/Hash-7777/Opus-5.6_blender_motion_graphics_skill",
-      "author": "@romanticamaj",
-      "date": "2026-12-28",
-      "evidence": "Recommended in Sub's radar candidate report for 2026-12-19 to 2026-12-28; Gary said 加 (t45u). Repo, stars and license checked via GitHub API on 2026-12-28."
+      "url": "https://github.com/petergpt/cpp-3d-styles",
+      "author": "gary-starred",
+      "date": "2026-12-29",
+      "evidence": "Gary starred on GitHub (2026-12-12)"
      }
     ],
-    "verified_on": "2026-12-28"
+    "verified_on": "2026-12-29"
    },
    "home_domain": "video",
    "domains": [
@@ -9064,164 +10156,7 @@
    ],
    "health": "active",
    "agent_score": 3,
-   "url": "https://github.com/Hash-7777/Opus-5.6_blender_motion_graphics_skill"
-  },
-  {
-   "id": "openheygen",
-   "name": "OpenHeyGen",
-   "kind": "app",
-   "source": {
-    "repo": "https://github.com/imagine-art/OpenHeyGen",
-    "homepage": "https://imagine-art.github.io/OpenHeyGen/"
-   },
-   "summary": {
-    "en": "Open-source HeyGen alternative and presenter video studio: script, presenter photo and voice become a captioned talking video in the browser or with local model plugins",
-    "zh-TW": "開源 HeyGen 替代品與主持人影片工作室：用腳本、主持人照片與聲音，在瀏覽器或透過本地模型外掛做出有字幕的說話影片"
-   },
-   "tasks": [
-    "gen.avatar"
-   ],
-   "interfaces": [
-    "web-app"
-   ],
-   "license": {
-    "spdx": "Apache-2.0",
-    "name": "Apache-2.0",
-    "class": "permissive",
-    "commercial_use": "yes"
-   },
-   "agent": {
-    "skills": false,
-    "mcp": false
-   },
-   "github": {
-    "stars": 32,
-    "last_push": "2026-12-27",
-    "created_at": "2026-12-26",
-    "latest_release": null,
-    "archived": false,
-    "language": "TypeScript",
-    "license_detected": "Apache-2.0",
-    "description": "Open-source HeyGen alternative and presenter video studio: turn a script, presenter photo and voice into a captioned talking video in the browser or with local model plugins. Bring your own"
-   },
-   "lifecycle": {
-    "status": "listed",
-    "since": "2026-12-28",
-    "history": [
-     {
-      "date": "2026-12-28",
-      "from": null,
-      "to": "listed",
-      "by": "@romanticamaj",
-      "reason": "Sub radar pick (2026-12-19 to 2026-12-28); Gary approved adding the recommended items (t45u)"
-     }
-    ]
-   },
-   "curation": {
-    "sources": [
-     {
-      "url": "https://github.com/imagine-art/OpenHeyGen",
-      "author": "@romanticamaj",
-      "date": "2026-12-28",
-      "evidence": "Recommended in Sub's radar candidate report for 2026-12-19 to 2026-12-28; Gary said 加 (t45u). Repo, stars and license checked via GitHub API on 2026-12-28."
-     }
-    ],
-    "verified_on": "2026-12-28"
-   },
-   "home_domain": "video",
-   "domains": [
-    "video"
-   ],
-   "health": "active",
-   "agent_score": 0,
-   "url": "https://github.com/imagine-art/OpenHeyGen"
-  },
-  {
-   "id": "video-editing-as-coding",
-   "name": "Video Editing as Coding (vecode)",
-   "kind": "agent-skill",
-   "source": {
-    "repo": "https://github.com/nagara214/video-editing-as-coding",
-    "homepage": "https://nagara214.github.io/video-editing-as-coding/"
-   },
-   "summary": {
-    "en": "Turns a video into an executable 3D Blender scene program so coding agents edit camera, physics, layout and appearance by writing Blender code; ships as skill, MCP and CLI",
-    "zh-TW": "把影片轉成可執行的 3D Blender 場景程式，讓 coding agent 透過程式修改鏡頭、物理、構圖與外觀；提供 skill、MCP 與 CLI"
-   },
-   "tasks": [
-    "3d.blender",
-    "edit.trim-concat"
-   ],
-   "interfaces": [
-    "agent-skill",
-    "mcp",
-    "cli"
-   ],
-   "runs_in": [
-    "claude-code",
-    "codex",
-    "cursor"
-   ],
-   "license": {
-    "spdx": "Apache-2.0",
-    "name": "Apache-2.0",
-    "class": "permissive",
-    "commercial_use": "yes"
-   },
-   "agent": {
-    "skills": true,
-    "mcp": true,
-    "plugin_manifests": [
-     "claude",
-     "codex",
-     "cursor"
-    ],
-    "agent_docs": [
-     "AGENTS.md",
-     "CLAUDE.md"
-    ]
-   },
-   "github": {
-    "stars": 28,
-    "last_push": "2026-12-26",
-    "created_at": "2026-12-23",
-    "latest_release": null,
-    "archived": false,
-    "language": "Python",
-    "license_detected": "NOASSERTION",
-    "description": "Edit real videos by writing Blender 3D scene code with any Coding Agent (Claude Code, Codex, Antigravity, DSH, Gemini, Cursor) — Skill, MCP & CLI (arXiv:2612"
-   },
-   "lifecycle": {
-    "status": "listed",
-    "since": "2026-12-28",
-    "history": [
-     {
-      "date": "2026-12-28",
-      "from": null,
-      "to": "listed",
-      "by": "@romanticamaj",
-      "reason": "Sub radar pick (2026-12-19 to 2026-12-28); Gary approved adding the recommended items (t45u)"
-     }
-    ]
-   },
-   "curation": {
-    "sources": [
-     {
-      "url": "https://github.com/nagara214/video-editing-as-coding",
-      "author": "@romanticamaj",
-      "date": "2026-12-28",
-      "evidence": "Recommended in Sub's radar candidate report for 2026-12-19 to 2026-12-28; Gary said 加 (t45u). Repo, stars and license checked via GitHub API on 2026-12-28."
-     }
-    ],
-    "verified_on": "2026-12-28"
-   },
-   "home_domain": "video",
-   "domains": [
-    "video"
-   ],
-   "health": "active",
-   "agent_score": 3,
-   "url": "https://github.com/nagara214/video-editing-as-coding"
+   "url": "https://github.com/petergpt/cpp-3d-styles"
   },
   {
    "id": "spleeter",
@@ -9269,7 +10204,7 @@
     }
    ],
    "github": {
-    "stars": 28544,
+    "stars": 28589,
     "last_push": "2026-10-28",
     "created_at": "2019-09-26",
     "latest_release": "v2.3.0",
@@ -9353,13 +10288,13 @@
     }
    ],
    "github": {
-    "stars": 27450,
-    "last_push": "2026-10-06",
+    "stars": 28359,
+    "last_push": "2026-12-18",
     "created_at": "2020-07-20",
-    "latest_release": "v5.6",
+    "latest_release": "v6.0.3",
     "archived": false,
     "language": "Python",
-    "license_detected": "MIT",
+    "license_detected": "NOASSERTION",
     "description": " GUI for a Vocal Remover that uses Deep Neural Networks."
    },
    "lifecycle": {
@@ -9392,6 +10327,158 @@
    "health": "active",
    "agent_score": 0,
    "url": "https://github.com/Anjok07/ultimatevocalremovergui"
+  },
+  {
+   "id": "asteroid",
+   "name": "asteroid",
+   "kind": "library",
+   "source": {
+    "repo": "https://github.com/asteroid-team/asteroid",
+    "homepage": "https://asteroid-team.github.io/"
+   },
+   "summary": {
+    "en": "The PyTorch-based audio source separation toolkit for researchers",
+    "zh-TW": "給研究者用的 PyTorch 音源分離工具包"
+   },
+   "tasks": [
+    "audio.separation"
+   ],
+   "interfaces": [
+    "library"
+   ],
+   "license": {
+    "spdx": "MIT",
+    "name": "MIT",
+    "class": "permissive",
+    "commercial_use": "yes"
+   },
+   "agent": {
+    "skills": false,
+    "mcp": false
+   },
+   "github": {
+    "stars": 2610,
+    "last_push": "2026-12-18",
+    "created_at": "2019-10-18",
+    "latest_release": "v0.7.0",
+    "archived": false,
+    "language": "Python",
+    "license_detected": "MIT",
+    "description": "The PyTorch-based audio source separation toolkit for researchers"
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-12-29",
+    "history": [
+     {
+      "date": "2026-12-29",
+      "from": null,
+      "to": "candidate",
+      "by": "bot:discover",
+      "reason": "GitHub search: topic:source-separation stars:>=300 pushed:>=2026-07-02"
+     },
+     {
+      "date": "2026-12-29",
+      "from": "candidate",
+      "to": "listed",
+      "by": "@romanticamaj",
+      "reason": "approved in review",
+      "ref": "chat 2026-12-29"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/search?q=topic:source-separation+stars:>=300+pushed:>=2026-07-02&type=repositories",
+      "author": "bot:discover",
+      "date": "2026-12-29",
+      "evidence": "GitHub search: topic:source-separation stars:>=300 pushed:>=2026-07-02 · matched: audio"
+     }
+    ],
+    "verified_on": "2026-12-29"
+   },
+   "home_domain": "music",
+   "domains": [
+    "music",
+    "video"
+   ],
+   "health": "active",
+   "agent_score": 1,
+   "url": "https://github.com/asteroid-team/asteroid"
+  },
+  {
+   "id": "deformer",
+   "name": "DeFormer",
+   "kind": "model",
+   "source": {
+    "repo": "https://github.com/facebookresearch/DeFormer",
+    "homepage": "https://facebookresearch.github.io/DeFormer/"
+   },
+   "summary": {
+    "en": "Meta's latent music source separation into 12 instrument stems (drums, bass, vocals, piano, guitars, wind, keys, strings and more); CC BY-NC 4.0, non-commercial",
+    "zh-TW": "Meta 的潛在空間音樂分軌模型，一次拆成 12 個樂器軌（鼓、貝斯、人聲、鋼琴、吉他、管樂、鍵盤、弦樂等）；CC BY-NC 4.0，禁止商用"
+   },
+   "tasks": [
+    "audio.separation"
+   ],
+   "interfaces": [
+    "library",
+    "cli"
+   ],
+   "license": {
+    "spdx": "CC-BY-NC-4.0",
+    "name": "CC BY-NC 4.0",
+    "class": "source-available",
+    "commercial_use": "no",
+    "note": "Creative Commons Attribution-NonCommercial 4.0: non-commercial use only."
+   },
+   "agent": {
+    "skills": false,
+    "mcp": false
+   },
+   "github": {
+    "stars": 1060,
+    "last_push": "2026-12-23",
+    "created_at": "2026-12-15",
+    "latest_release": null,
+    "archived": false,
+    "language": "Python",
+    "license_detected": "NOASSERTION",
+    "description": "Music Source Separation"
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-12-28",
+    "history": [
+     {
+      "date": "2026-12-28",
+      "from": null,
+      "to": "listed",
+      "by": "@romanticamaj",
+      "reason": "Sub radar pick (2026-12-19 to 2026-12-28); Gary approved adding the recommended items (t45u)"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/facebookresearch/DeFormer",
+      "author": "@romanticamaj",
+      "date": "2026-12-28",
+      "evidence": "Recommended in Sub's radar candidate report for 2026-12-19 to 2026-12-28; Gary said 加 (t45u). Repo, stars and license checked via GitHub API on 2026-12-28."
+     }
+    ],
+    "verified_on": "2026-12-28"
+   },
+   "home_domain": "music",
+   "domains": [
+    "music",
+    "video"
+   ],
+   "health": "active",
+   "agent_score": 2,
+   "url": "https://github.com/facebookresearch/DeFormer"
   },
   {
    "id": "audiocraft",
@@ -9435,7 +10522,7 @@
    },
    "install": "pip install -U audiocraft",
    "github": {
-    "stars": 23986,
+    "stars": 24122,
     "last_push": "2026-03-03",
     "created_at": "2023-06-08",
     "latest_release": null,
@@ -9519,8 +10606,8 @@
     "mcp": false
    },
    "github": {
-    "stars": 3924,
-    "last_push": "2026-11-01",
+    "stars": 3949,
+    "last_push": "2026-12-22",
     "created_at": "2023-05-23",
     "latest_release": null,
     "archived": false,
@@ -9558,79 +10645,6 @@
    "health": "active",
    "agent_score": 1,
    "url": "https://github.com/Stability-AI/stable-audio-tools"
-  },
-  {
-   "id": "deformer",
-   "name": "DeFormer",
-   "kind": "model",
-   "source": {
-    "repo": "https://github.com/facebookresearch/DeFormer",
-    "homepage": "https://facebookresearch.github.io/DeFormer/"
-   },
-   "summary": {
-    "en": "Meta's latent music source separation into 12 instrument stems (drums, bass, vocals, piano, guitars, wind, keys, strings and more); CC BY-NC 4.0, non-commercial",
-    "zh-TW": "Meta 的潛在空間音樂分軌模型，一次拆成 12 個樂器軌（鼓、貝斯、人聲、鋼琴、吉他、管樂、鍵盤、弦樂等）；CC BY-NC 4.0，禁止商用"
-   },
-   "tasks": [
-    "audio.separation"
-   ],
-   "interfaces": [
-    "library",
-    "cli"
-   ],
-   "license": {
-    "spdx": "CC-BY-NC-4.0",
-    "name": "CC BY-NC 4.0",
-    "class": "source-available",
-    "commercial_use": "no",
-    "note": "Creative Commons Attribution-NonCommercial 4.0: non-commercial use only."
-   },
-   "agent": {
-    "skills": false,
-    "mcp": false
-   },
-   "github": {
-    "stars": 1035,
-    "last_push": "2026-12-23",
-    "created_at": "2026-12-15",
-    "latest_release": null,
-    "archived": false,
-    "language": "Python",
-    "license_detected": "NOASSERTION",
-    "description": "Music Source Separation"
-   },
-   "lifecycle": {
-    "status": "listed",
-    "since": "2026-12-28",
-    "history": [
-     {
-      "date": "2026-12-28",
-      "from": null,
-      "to": "listed",
-      "by": "@romanticamaj",
-      "reason": "Sub radar pick (2026-12-19 to 2026-12-28); Gary approved adding the recommended items (t45u)"
-     }
-    ]
-   },
-   "curation": {
-    "sources": [
-     {
-      "url": "https://github.com/facebookresearch/DeFormer",
-      "author": "@romanticamaj",
-      "date": "2026-12-28",
-      "evidence": "Recommended in Sub's radar candidate report for 2026-12-19 to 2026-12-28; Gary said 加 (t45u). Repo, stars and license checked via GitHub API on 2026-12-28."
-     }
-    ],
-    "verified_on": "2026-12-28"
-   },
-   "home_domain": "music",
-   "domains": [
-    "music",
-    "video"
-   ],
-   "health": "active",
-   "agent_score": 2,
-   "url": "https://github.com/facebookresearch/DeFormer"
   },
   {
    "id": "birefnet",
@@ -9677,8 +10691,8 @@
     }
    ],
    "github": {
-    "stars": 4470,
-    "last_push": "2026-10-25",
+    "stars": 4574,
+    "last_push": "2026-12-23",
     "created_at": "2022-08-17",
     "latest_release": "v1",
     "archived": false,
@@ -9756,7 +10770,7 @@
     "mcp": false
    },
    "github": {
-    "stars": 27349,
+    "stars": 27387,
     "last_push": "2025-12-16",
     "created_at": "2023-06-22",
     "latest_release": "0.1.0",
@@ -9766,8 +10780,8 @@
     "description": "Generative Models by Stability AI"
    },
    "lifecycle": {
-    "status": "listed",
-    "since": "2026-11-30",
+    "status": "watch",
+    "since": "2026-12-28",
     "history": [
      {
       "date": "2026-11-30",
@@ -9775,7 +10789,17 @@
       "to": "listed",
       "by": "maintainer",
       "reason": "seed set"
+     },
+     {
+      "date": "2026-12-28",
+      "from": "listed",
+      "to": "watch",
+      "by": "bot:staleness",
+      "reason": "no push for 377 days"
      }
+    ],
+    "flags": [
+     "no push for 377 days"
     ]
    },
    "curation": {
@@ -9844,8 +10868,8 @@
     }
    ],
    "github": {
-    "stars": 4827,
-    "last_push": "2026-11-29",
+    "stars": 4931,
+    "last_push": "2026-12-24",
     "created_at": "2024-06-21",
     "latest_release": "0.9.8-Beta",
     "archived": false,
@@ -9885,6 +10909,76 @@
    "url": "https://github.com/mcmonkeyprojects/SwarmUI"
   },
   {
+   "id": "inworld-voice-isolator",
+   "name": "Inworld Voice Isolator",
+   "kind": "model",
+   "source": {
+    "repo": "https://github.com/inworld-ai/voice-isolator"
+   },
+   "summary": {
+    "en": "Apache-2.0 48 kHz voice isolation models (64M offline and 58M real-time) for separating clean speech from background noise and mixed audio.",
+    "zh-TW": "Apache-2.0 授權的 48kHz 人聲分離模型（64M 離線版／58M 即時版），可從噪音與混音中抽出乾淨人聲"
+   },
+   "tasks": [
+    "audio.denoise"
+   ],
+   "interfaces": [
+    "library"
+   ],
+   "license": {
+    "spdx": "Apache-2.0",
+    "name": "Apache-2.0",
+    "class": "permissive",
+    "commercial_use": "yes"
+   },
+   "agent": {
+    "skills": false,
+    "mcp": false
+   },
+   "github": {
+    "stars": 744,
+    "last_push": "2026-12-22",
+    "created_at": "2026-11-16",
+    "latest_release": "v1.5.0",
+    "archived": false,
+    "language": "Python",
+    "license_detected": "Apache-2.0",
+    "description": "Voice isolation — separating clean speech from background noise and mixed audio."
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-12-18",
+    "history": [
+     {
+      "date": "2026-12-18",
+      "from": null,
+      "to": "listed",
+      "by": "@romanticamaj",
+      "reason": "Sub 2-month radar Top Pick; Gary approved (t24u)"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/inworld-ai/voice-isolator",
+      "author": "@romanticamaj",
+      "date": "2026-12-18",
+      "evidence": "Sub radar (2026-11-20 ai-infra); Gary approved batch add (t24u)."
+     }
+    ],
+    "verified_on": "2026-12-18"
+   },
+   "home_domain": "voice",
+   "domains": [
+    "voice",
+    "video"
+   ],
+   "health": "active",
+   "agent_score": 1,
+   "url": "https://github.com/inworld-ai/voice-isolator"
+  },
+  {
    "id": "openaudiofix",
    "name": "openaudiofix",
    "kind": "app",
@@ -9914,7 +11008,7 @@
    },
    "github": {
     "stars": 0,
-    "last_push": "2026-11-28",
+    "last_push": "2026-12-25",
     "created_at": "2026-11-11",
     "latest_release": "v0.2.0",
     "archived": false,
@@ -9967,6 +11061,84 @@
    "url": "https://github.com/romanticamaj/openaudiofix"
   },
   {
+   "id": "whisper-cpp",
+   "name": "whisper.cpp",
+   "kind": "library",
+   "source": {
+    "repo": "https://github.com/ggml-org/whisper.cpp"
+   },
+   "summary": {
+    "en": "Port of OpenAI's Whisper model in C/C++",
+    "zh-TW": "OpenAI Whisper 的 C/C++ 移植版，不需 GPU 也能在本機跑"
+   },
+   "tasks": [
+    "captions.asr"
+   ],
+   "interfaces": [
+    "library"
+   ],
+   "license": {
+    "spdx": "MIT",
+    "name": "MIT",
+    "class": "permissive",
+    "commercial_use": "yes"
+   },
+   "agent": {
+    "skills": false,
+    "mcp": false
+   },
+   "github": {
+    "stars": 56564,
+    "last_push": "2026-12-11",
+    "created_at": "2022-09-25",
+    "latest_release": "v1.9.6",
+    "archived": false,
+    "language": "C++",
+    "license_detected": "MIT",
+    "description": "Port of OpenAI's Whisper model in C/C++"
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-12-29",
+    "history": [
+     {
+      "date": "2026-12-29",
+      "from": null,
+      "to": "candidate",
+      "by": "bot:discover",
+      "reason": "GitHub search: topic:speech-recognition stars:>=300 pushed:>=2026-07-02"
+     },
+     {
+      "date": "2026-12-29",
+      "from": "candidate",
+      "to": "listed",
+      "by": "@romanticamaj",
+      "reason": "approved in review",
+      "ref": "chat 2026-12-29"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/search?q=topic:speech-recognition+stars:>=300+pushed:>=2026-07-02&type=repositories",
+      "author": "bot:discover",
+      "date": "2026-12-29",
+      "evidence": "GitHub search: topic:speech-recognition stars:>=300 pushed:>=2026-07-02 · matched: speech, whisper"
+     }
+    ],
+    "verified_on": "2026-12-29"
+   },
+   "home_domain": "voice",
+   "domains": [
+    "voice",
+    "video"
+   ],
+   "health": "active",
+   "agent_score": 1,
+   "url": "https://github.com/ggml-org/whisper.cpp"
+  },
+  {
    "id": "handy",
    "name": "Handy",
    "kind": "app",
@@ -9995,10 +11167,10 @@
     "mcp": false
    },
    "github": {
-    "stars": 40732,
-    "last_push": "2026-11-27",
+    "stars": 44107,
+    "last_push": "2026-12-22",
     "created_at": "2025-02-13",
-    "latest_release": "v0.10.2",
+    "latest_release": "v0.10.3",
     "archived": false,
     "language": "Rust",
     "license_detected": "MIT",
@@ -10046,6 +11218,85 @@
    "url": "https://github.com/cjpais/Handy"
   },
   {
+   "id": "funasr",
+   "name": "FunASR",
+   "kind": "framework",
+   "source": {
+    "repo": "https://github.com/modelscope/FunASR",
+    "homepage": "https://www.funasr.com/"
+   },
+   "summary": {
+    "en": "Open-source speech recognition toolkit for training, inference, streaming ASR, VAD, punctuation, speaker diarization pipelines, and OpenAI-compatible/MCP serving.",
+    "zh-TW": "阿里達摩院的開源語音辨識工具包：串流 ASR、VAD、標點、說話者分離"
+   },
+   "tasks": [
+    "captions.asr"
+   ],
+   "interfaces": [
+    "mcp"
+   ],
+   "license": {
+    "spdx": "MIT",
+    "name": "MIT",
+    "class": "permissive",
+    "commercial_use": "yes"
+   },
+   "agent": {
+    "skills": false,
+    "mcp": true
+   },
+   "github": {
+    "stars": 21508,
+    "last_push": "2026-12-29",
+    "created_at": "2022-11-24",
+    "latest_release": "v1.5.0",
+    "archived": false,
+    "language": "Python",
+    "license_detected": "MIT",
+    "description": "Open-source speech recognition toolkit for training, inference, streaming ASR, VAD, punctuation, speaker diarization pipelines, and OpenAI-compatible/MCP serving."
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-12-29",
+    "history": [
+     {
+      "date": "2026-12-29",
+      "from": null,
+      "to": "candidate",
+      "by": "bot:discover",
+      "reason": "GitHub search: topic:speech-recognition stars:>=300 pushed:>=2026-07-02"
+     },
+     {
+      "date": "2026-12-29",
+      "from": "candidate",
+      "to": "listed",
+      "by": "@romanticamaj",
+      "reason": "approved in review",
+      "ref": "chat 2026-12-29"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/search?q=topic:speech-recognition+stars:>=300+pushed:>=2026-07-02&type=repositories",
+      "author": "bot:discover",
+      "date": "2026-12-29",
+      "evidence": "GitHub search: topic:speech-recognition stars:>=300 pushed:>=2026-07-02 · matched: speech, voice, asr, whisper, audio"
+     }
+    ],
+    "verified_on": "2026-12-29"
+   },
+   "home_domain": "voice",
+   "domains": [
+    "voice",
+    "video"
+   ],
+   "health": "active",
+   "agent_score": 3,
+   "url": "https://github.com/modelscope/FunASR"
+  },
+  {
    "id": "fluidvoice",
    "name": "FluidVoice",
    "kind": "app",
@@ -10074,14 +11325,14 @@
     "mcp": false
    },
    "github": {
-    "stars": 13364,
-    "last_push": "2026-11-29",
+    "stars": 13856,
+    "last_push": "2026-12-28",
     "created_at": "2025-09-21",
-    "latest_release": "v1.6.13",
+    "latest_release": "v1.6.16",
     "archived": false,
     "language": "Swift",
     "license_detected": "GPL-3.0",
-    "description": "Fastest and only macOS Dictation app with on-device STT and custom trained AI enhancement model. Windows, iOS testflight!  Android, Linux waitlist open! A local Wispr Flow alternative. Follow https://x.com/fluidvoiceapp for more"
+    "description": "Fastest and only macOS Dictation app with most accurate on-device STT and custom trained AI cleanup model. Windows, iOS, Android, Linux - Beta ready! A local Wispr Flow alternative. Follow https://x.com/fluidvoiceapp for more"
    },
    "lifecycle": {
     "status": "listed",
@@ -10125,6 +11376,148 @@
    "url": "https://github.com/altic-dev/FluidVoice"
   },
   {
+   "id": "hex-dictation",
+   "name": "Hex",
+   "kind": "app",
+   "source": {
+    "repo": "https://github.com/anomalyco/hex",
+    "homepage": "https://anoma.ly/hex"
+   },
+   "summary": {
+    "en": "Cross-platform local voice dictation app (macOS, Windows, Linux): hold a hotkey to speak and paste, with Traditional Chinese UI support.",
+    "zh-TW": "跨平台本機語音輸入工具（按住快捷鍵說話即貼上），介面支援繁體中文"
+   },
+   "tasks": [
+    "captions.asr"
+   ],
+   "interfaces": [
+    "desktop-app"
+   ],
+   "license": {
+    "spdx": "MIT",
+    "name": "MIT",
+    "class": "permissive",
+    "commercial_use": "yes"
+   },
+   "agent": {
+    "skills": false,
+    "mcp": false
+   },
+   "github": {
+    "stars": 12202,
+    "last_push": "2026-12-28",
+    "created_at": "2026-07-17",
+    "latest_release": "v3.9.1",
+    "archived": false,
+    "language": "Rust",
+    "license_detected": "MIT",
+    "description": "Local voice dictation for mac, windows and linux"
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-12-18",
+    "history": [
+     {
+      "date": "2026-12-18",
+      "from": null,
+      "to": "listed",
+      "by": "@romanticamaj",
+      "reason": "Sub 2-month radar Top Pick; Gary approved (t24u)"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/anomalyco/hex",
+      "author": "@romanticamaj",
+      "date": "2026-12-18",
+      "evidence": "Sub radar (2026-11-04 ai-infra); Gary approved batch add (t24u)."
+     }
+    ],
+    "verified_on": "2026-12-18"
+   },
+   "home_domain": "voice",
+   "domains": [
+    "voice",
+    "video"
+   ],
+   "health": "active",
+   "agent_score": 0,
+   "url": "https://github.com/anomalyco/hex"
+  },
+  {
+   "id": "cicada",
+   "name": "Cicada (知了)",
+   "kind": "app",
+   "source": {
+    "repo": "https://github.com/wquguru/cicada",
+    "homepage": "https://cicada.indaloop.app"
+   },
+   "summary": {
+    "en": "Free open-source live bilingual subtitles, simultaneous interpretation, and AI meeting notes from system audio across macOS, Windows, Linux, and Android.",
+    "zh-TW": "知了 Cicada：直接監聽系統音訊，替任何會議或直播提供即時雙語字幕、同步口譯與 AI 會議紀要"
+   },
+   "tasks": [
+    "captions.asr"
+   ],
+   "interfaces": [
+    "desktop-app"
+   ],
+   "license": {
+    "spdx": "Apache-2.0",
+    "name": "Apache-2.0",
+    "class": "permissive",
+    "commercial_use": "yes"
+   },
+   "agent": {
+    "skills": false,
+    "mcp": false
+   },
+   "github": {
+    "stars": 4945,
+    "last_push": "2026-12-21",
+    "created_at": "2026-11-01",
+    "latest_release": "v1.11.0",
+    "archived": false,
+    "language": "Swift",
+    "license_detected": "Apache-2.0",
+    "description": "知了 Cicada · 任何会议和直播的实时字幕、同声传译、AI 会议纪要，Mac、Windows、Linux、Android 免费开源。Live subtitles, interpreting and meeting notes for any call or stream, on Mac, Windows, Linux and Android."
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-12-18",
+    "history": [
+     {
+      "date": "2026-12-18",
+      "from": null,
+      "to": "listed",
+      "by": "@romanticamaj",
+      "reason": "Sub 2-month radar Top Pick; Gary approved (t24u)"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/wquguru/cicada",
+      "author": "@romanticamaj",
+      "date": "2026-12-18",
+      "evidence": "Sub radar (2026-11-12 tool-scout); Gary approved batch add (t24u)."
+     }
+    ],
+    "verified_on": "2026-12-18"
+   },
+   "home_domain": "voice",
+   "domains": [
+    "voice",
+    "video"
+   ],
+   "health": "active",
+   "agent_score": 0,
+   "url": "https://github.com/wquguru/cicada"
+  },
+  {
    "id": "fun-asr",
    "name": "Fun-ASR",
    "kind": "model",
@@ -10153,10 +11546,10 @@
     "mcp": false
    },
    "github": {
-    "stars": 1616,
-    "last_push": "2026-11-20",
+    "stars": 1649,
+    "last_push": "2026-12-28",
     "created_at": "2025-12-15",
-    "latest_release": "runtime-llamacpp-v0.1.10",
+    "latest_release": "v2026.12.27",
     "archived": false,
     "language": "C",
     "license_detected": "Apache-2.0",
@@ -10231,7 +11624,7 @@
     "mcp": false
    },
    "github": {
-    "stars": 750,
+    "stars": 764,
     "last_push": "2026-06-02",
     "created_at": "2026-02-12",
     "latest_release": null,
@@ -10280,6 +11673,223 @@
    "health": "active",
    "agent_score": 1,
    "url": "https://github.com/FireRedTeam/FireRedASR2S"
+  },
+  {
+   "id": "taiwan-tongues-asr-ce",
+   "name": "Taiwan Tongues ASR CE",
+   "kind": "model",
+   "source": {
+    "repo": "https://github.com/adi-gov-tw/Taiwan-Tongues-ASR-CE"
+   },
+   "summary": {
+    "en": "Open ASR for Taiwan's languages: Mandarin, Taiwanese Hokkien, Hakka and English, with training/fine-tuning scripts and offline + streaming API services",
+    "zh-TW": "台灣多元語言開源語音辨識：國語、台語、客語與英語，附訓練／微調流程與離線、即時 API 服務"
+   },
+   "tasks": [
+    "captions.asr"
+   ],
+   "interfaces": [
+    "library",
+    "http-api"
+   ],
+   "license": {
+    "spdx": "Apache-2.0",
+    "name": "Apache-2.0",
+    "class": "permissive",
+    "commercial_use": "yes"
+   },
+   "agent": {
+    "skills": false,
+    "mcp": false
+   },
+   "github": {
+    "stars": 128,
+    "last_push": "2026-12-18",
+    "created_at": "2025-10-01",
+    "latest_release": null,
+    "archived": false,
+    "language": "Python",
+    "license_detected": "Apache-2.0",
+    "description": "Taiwan Tongues ASR CE 是一個開源語音辨識（Automatic Speech Recognition, ASR）模型專案，專為台灣多元語言環境設計。 本模型支援 國語、台語、客語與英語，提供本地多語混合語音辨識，讓開發者與資訊服務業者可運用此開源模型進行 ASR 模型訓練、微調與發展在地化應用，以低成本、高效率進行 ASR 語音應用落地與智慧服務創新。 本專案為數位發展部數位產業署「114年數位產業跨域軟體基盤系統建置案」之實證成果之一，旨在推動台灣語音技術開源生態，協助資訊服務業者強化智慧應用能量，落實在地 AI 技術自主發展，由台灣大哥大執行與維護。"
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-12-28",
+    "history": [
+     {
+      "date": "2026-12-28",
+      "from": null,
+      "to": "listed",
+      "by": "@romanticamaj",
+      "reason": "Sub radar pick (2026-12-19 to 2026-12-28); Gary approved adding the recommended items (t45u)"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/adi-gov-tw/Taiwan-Tongues-ASR-CE",
+      "author": "@romanticamaj",
+      "date": "2026-12-28",
+      "evidence": "Recommended in Sub's radar candidate report for 2026-12-19 to 2026-12-28; Gary said 加 (t45u). Repo, stars and license checked via GitHub API on 2026-12-28."
+     }
+    ],
+    "verified_on": "2026-12-28"
+   },
+   "home_domain": "voice",
+   "domains": [
+    "voice",
+    "video"
+   ],
+   "health": "active",
+   "agent_score": 2,
+   "url": "https://github.com/adi-gov-tw/Taiwan-Tongues-ASR-CE"
+  },
+  {
+   "id": "blackbear-asr",
+   "name": "BlackBear-ASR (黑熊)",
+   "kind": "model",
+   "source": {
+    "repo": "https://github.com/OpenFormosa/blackbear-asr",
+    "homepage": "https://openformosa.com/blog/2026/11/28/blackbear-asr/"
+   },
+   "summary": {
+    "en": "Open-source streaming ASR model that recognizes both Taiwanese Mandarin and Taiwanese Hokkien (Taigi) in a single model.",
+    "zh-TW": "OpenFormosa 黑熊 ASR：單一模型同時聽得懂台灣華語與台語的開源串流語音辨識"
+   },
+   "tasks": [
+    "captions.asr"
+   ],
+   "interfaces": [
+    "library",
+    "cli"
+   ],
+   "license": {
+    "spdx": "Apache-2.0",
+    "name": "Apache-2.0",
+    "class": "permissive",
+    "commercial_use": "yes"
+   },
+   "agent": {
+    "skills": false,
+    "mcp": false
+   },
+   "github": {
+    "stars": 45,
+    "last_push": "2026-12-26",
+    "created_at": "2026-11-28",
+    "latest_release": null,
+    "archived": false,
+    "language": "Python",
+    "license_detected": "Apache-2.0",
+    "description": "開源語音辨識：同一個模型聽得懂臺灣國語與臺語，支援即時字幕與指令。Open ASR for Taiwanese Mandarin and Taiwanese (Taigi), streaming, Apache 2.0."
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-12-18",
+    "history": [
+     {
+      "date": "2026-12-18",
+      "from": null,
+      "to": "listed",
+      "by": "@romanticamaj",
+      "reason": "Sub 2-month radar Top Pick; Gary approved (t24u)"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/OpenFormosa/blackbear-asr",
+      "author": "@romanticamaj",
+      "date": "2026-12-18",
+      "evidence": "Sub radar (2026-12-12 music-tech); Gary approved batch add (t24u)."
+     }
+    ],
+    "verified_on": "2026-12-18"
+   },
+   "home_domain": "voice",
+   "domains": [
+    "voice",
+    "video"
+   ],
+   "health": "active",
+   "agent_score": 2,
+   "url": "https://github.com/OpenFormosa/blackbear-asr"
+  },
+  {
+   "id": "listenmiao",
+   "name": "ListenMiao",
+   "kind": "app",
+   "source": {
+    "repo": "https://github.com/Scorpio-meow/ListenMiao",
+    "homepage": "https://scorpio-meow.github.io/ListenMiao/"
+   },
+   "summary": {
+    "en": "Local subtitle and transcription tool powered by Breeze ASR 25/26 for Taiwanese Mandarin, code-switching, and Taiwanese Hokkien, with diarization, SRT export, CLI, MCP, and Agent Skill.",
+    "zh-TW": "用 Breeze ASR 25／26 在本機把錄音與影片轉成字幕，支援台灣華語、中英夾雜與台語，附講者分離、SRT 匯出、MCP 與 Agent Skill"
+   },
+   "tasks": [
+    "captions.asr"
+   ],
+   "interfaces": [
+    "desktop-app",
+    "cli",
+    "mcp",
+    "agent-skill"
+   ],
+   "license": {
+    "spdx": "MIT",
+    "name": "MIT",
+    "class": "permissive",
+    "commercial_use": "yes"
+   },
+   "agent": {
+    "skills": true,
+    "mcp": true
+   },
+   "github": {
+    "stars": 5,
+    "last_push": "2026-12-26",
+    "created_at": "2026-10-28",
+    "latest_release": "v0.7.32",
+    "archived": false,
+    "language": "Python",
+    "license_detected": "MIT",
+    "description": "Turn meeting recordings, lectures and videos into editable subtitles and transcripts on your own PC or server. Taiwanese Mandarin, Mandarin–English code-switching and Taiwanese Hokkien, with Breeze ASR 25/26. Punctuation, speaker diarization, hotwords, multi-user sharing, SRT/DOCX export, burn-in, CLI, MCP, Agent Skill. CPU, Intel/NVIDIA/AMD GPU."
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-12-18",
+    "history": [
+     {
+      "date": "2026-12-18",
+      "from": null,
+      "to": "listed",
+      "by": "@romanticamaj",
+      "reason": "Sub 2-month radar Top Pick; Gary approved (t24u)"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/Scorpio-meow/ListenMiao",
+      "author": "@romanticamaj",
+      "date": "2026-12-18",
+      "evidence": "Sub radar (2026-12-15 ai-infra); Gary approved batch add (t24u)."
+     }
+    ],
+    "verified_on": "2026-12-18"
+   },
+   "home_domain": "voice",
+   "domains": [
+    "voice",
+    "video"
+   ],
+   "health": "active",
+   "agent_score": 3,
+   "url": "https://github.com/Scorpio-meow/ListenMiao"
   },
   {
    "id": "asr-crosscheck",
@@ -10391,7 +12001,7 @@
    },
    "github": {
     "stars": 0,
-    "last_push": "2026-11-14",
+    "last_push": "2026-12-01",
     "created_at": "2026-06-30",
     "latest_release": null,
     "archived": false,
@@ -10519,7 +12129,7 @@
      }
     ],
     "flags": [
-     "no push for 833 days"
+     "no push for 861 days"
     ]
    },
    "curation": {
@@ -10543,435 +12153,6 @@
    "health": "stale",
    "agent_score": 1,
    "url": "https://github.com/suno-ai/bark"
-  },
-  {
-   "id": "blackbear-asr",
-   "name": "BlackBear-ASR (黑熊)",
-   "kind": "model",
-   "source": {
-    "repo": "https://github.com/OpenFormosa/blackbear-asr",
-    "homepage": "https://openformosa.com/blog/2026/11/28/blackbear-asr/"
-   },
-   "summary": {
-    "en": "Open-source streaming ASR model that recognizes both Taiwanese Mandarin and Taiwanese Hokkien (Taigi) in a single model.",
-    "zh-TW": "OpenFormosa 黑熊 ASR：單一模型同時聽得懂台灣華語與台語的開源串流語音辨識"
-   },
-   "tasks": [
-    "captions.asr"
-   ],
-   "interfaces": [
-    "library",
-    "cli"
-   ],
-   "license": {
-    "spdx": "Apache-2.0",
-    "name": "Apache-2.0",
-    "class": "permissive",
-    "commercial_use": "yes"
-   },
-   "agent": {
-    "skills": false,
-    "mcp": false
-   },
-   "github": {
-    "stars": 39,
-    "last_push": "2026-12-16",
-    "created_at": "2026-11-28",
-    "latest_release": null,
-    "archived": false,
-    "language": "Python",
-    "license_detected": "Apache-2.0",
-    "description": "開源語音辨識：同一個模型聽得懂臺灣國語與臺語，支援即時字幕與指令。Open ASR for Taiwanese Mandarin and Taiwanese (Taigi), streaming, Apache 2.0."
-   },
-   "lifecycle": {
-    "status": "listed",
-    "since": "2026-12-18",
-    "history": [
-     {
-      "date": "2026-12-18",
-      "from": null,
-      "to": "listed",
-      "by": "@romanticamaj",
-      "reason": "Sub 2-month radar Top Pick; Gary approved (t24u)"
-     }
-    ]
-   },
-   "curation": {
-    "sources": [
-     {
-      "url": "https://github.com/OpenFormosa/blackbear-asr",
-      "author": "@romanticamaj",
-      "date": "2026-12-18",
-      "evidence": "Sub radar (2026-12-12 music-tech); Gary approved batch add (t24u)."
-     }
-    ],
-    "verified_on": "2026-12-18"
-   },
-   "home_domain": "voice",
-   "domains": [
-    "voice",
-    "video"
-   ],
-   "health": "active",
-   "agent_score": 2,
-   "url": "https://github.com/OpenFormosa/blackbear-asr"
-  },
-  {
-   "id": "listenmiao",
-   "name": "ListenMiao",
-   "kind": "app",
-   "source": {
-    "repo": "https://github.com/Scorpio-meow/ListenMiao",
-    "homepage": "https://scorpio-meow.github.io/ListenMiao/"
-   },
-   "summary": {
-    "en": "Local subtitle and transcription tool powered by Breeze ASR 25/26 for Taiwanese Mandarin, code-switching, and Taiwanese Hokkien, with diarization, SRT export, CLI, MCP, and Agent Skill.",
-    "zh-TW": "用 Breeze ASR 25／26 在本機把錄音與影片轉成字幕，支援台灣華語、中英夾雜與台語，附講者分離、SRT 匯出、MCP 與 Agent Skill"
-   },
-   "tasks": [
-    "captions.asr"
-   ],
-   "interfaces": [
-    "desktop-app",
-    "cli",
-    "mcp",
-    "agent-skill"
-   ],
-   "license": {
-    "spdx": "MIT",
-    "name": "MIT",
-    "class": "permissive",
-    "commercial_use": "yes"
-   },
-   "agent": {
-    "skills": true,
-    "mcp": true
-   },
-   "github": {
-    "stars": 5,
-    "last_push": "2026-12-16",
-    "created_at": "2026-10-28",
-    "latest_release": "v0.7.26",
-    "archived": false,
-    "language": "Python",
-    "license_detected": "MIT",
-    "description": "Turn meeting recordings, lectures and videos into editable subtitles and transcripts on your own PC. Taiwanese Mandarin, Mandarin–English code-switching and Taiwanese Hokkien; punctuation, speaker diarization, voice library, hotwords, SRT/DOCX export, burn-in, CLI, MCP, Agent Skill. CPU, Intel GPU, NVIDIA/AMD GPU. Speech model: Breeze ASR 25/26."
-   },
-   "lifecycle": {
-    "status": "listed",
-    "since": "2026-12-18",
-    "history": [
-     {
-      "date": "2026-12-18",
-      "from": null,
-      "to": "listed",
-      "by": "@romanticamaj",
-      "reason": "Sub 2-month radar Top Pick; Gary approved (t24u)"
-     }
-    ]
-   },
-   "curation": {
-    "sources": [
-     {
-      "url": "https://github.com/Scorpio-meow/ListenMiao",
-      "author": "@romanticamaj",
-      "date": "2026-12-18",
-      "evidence": "Sub radar (2026-12-15 ai-infra); Gary approved batch add (t24u)."
-     }
-    ],
-    "verified_on": "2026-12-18"
-   },
-   "home_domain": "voice",
-   "domains": [
-    "voice",
-    "video"
-   ],
-   "health": "active",
-   "agent_score": 3,
-   "url": "https://github.com/Scorpio-meow/ListenMiao"
-  },
-  {
-   "id": "hex-dictation",
-   "name": "Hex",
-   "kind": "app",
-   "source": {
-    "repo": "https://github.com/anomalyco/hex",
-    "homepage": "https://anoma.ly/hex"
-   },
-   "summary": {
-    "en": "Cross-platform local voice dictation app (macOS, Windows, Linux): hold a hotkey to speak and paste, with Traditional Chinese UI support.",
-    "zh-TW": "跨平台本機語音輸入工具（按住快捷鍵說話即貼上），介面支援繁體中文"
-   },
-   "tasks": [
-    "captions.asr"
-   ],
-   "interfaces": [
-    "desktop-app"
-   ],
-   "license": {
-    "spdx": "MIT",
-    "name": "MIT",
-    "class": "permissive",
-    "commercial_use": "yes"
-   },
-   "agent": {
-    "skills": false,
-    "mcp": false
-   },
-   "github": {
-    "stars": 10973,
-    "last_push": "2026-12-17",
-    "created_at": "2026-07-17",
-    "latest_release": "v3.9.0",
-    "archived": false,
-    "language": "Rust",
-    "license_detected": "MIT",
-    "description": "Local voice dictation for mac, windows and linux"
-   },
-   "lifecycle": {
-    "status": "listed",
-    "since": "2026-12-18",
-    "history": [
-     {
-      "date": "2026-12-18",
-      "from": null,
-      "to": "listed",
-      "by": "@romanticamaj",
-      "reason": "Sub 2-month radar Top Pick; Gary approved (t24u)"
-     }
-    ]
-   },
-   "curation": {
-    "sources": [
-     {
-      "url": "https://github.com/anomalyco/hex",
-      "author": "@romanticamaj",
-      "date": "2026-12-18",
-      "evidence": "Sub radar (2026-11-04 ai-infra); Gary approved batch add (t24u)."
-     }
-    ],
-    "verified_on": "2026-12-18"
-   },
-   "home_domain": "voice",
-   "domains": [
-    "voice",
-    "video"
-   ],
-   "health": "active",
-   "agent_score": 0,
-   "url": "https://github.com/anomalyco/hex"
-  },
-  {
-   "id": "cicada",
-   "name": "Cicada (知了)",
-   "kind": "app",
-   "source": {
-    "repo": "https://github.com/wquguru/cicada",
-    "homepage": "https://cicada.indaloop.app"
-   },
-   "summary": {
-    "en": "Free open-source live bilingual subtitles, simultaneous interpretation, and AI meeting notes from system audio across macOS, Windows, Linux, and Android.",
-    "zh-TW": "知了 Cicada：直接監聽系統音訊，替任何會議或直播提供即時雙語字幕、同步口譯與 AI 會議紀要"
-   },
-   "tasks": [
-    "captions.asr"
-   ],
-   "interfaces": [
-    "desktop-app"
-   ],
-   "license": {
-    "spdx": "Apache-2.0",
-    "name": "Apache-2.0",
-    "class": "permissive",
-    "commercial_use": "yes"
-   },
-   "agent": {
-    "skills": false,
-    "mcp": false
-   },
-   "github": {
-    "stars": 4719,
-    "last_push": "2026-12-12",
-    "created_at": "2026-11-01",
-    "latest_release": "v1.11.0",
-    "archived": false,
-    "language": "Swift",
-    "license_detected": "Apache-2.0",
-    "description": "知了 Cicada · 任何会议和直播的实时字幕、同声传译、AI 会议纪要，Mac、Windows、Linux、Android 免费开源。Live subtitles, interpreting and meeting notes for any call or stream, on Mac, Windows, Linux and Android."
-   },
-   "lifecycle": {
-    "status": "listed",
-    "since": "2026-12-18",
-    "history": [
-     {
-      "date": "2026-12-18",
-      "from": null,
-      "to": "listed",
-      "by": "@romanticamaj",
-      "reason": "Sub 2-month radar Top Pick; Gary approved (t24u)"
-     }
-    ]
-   },
-   "curation": {
-    "sources": [
-     {
-      "url": "https://github.com/wquguru/cicada",
-      "author": "@romanticamaj",
-      "date": "2026-12-18",
-      "evidence": "Sub radar (2026-11-12 tool-scout); Gary approved batch add (t24u)."
-     }
-    ],
-    "verified_on": "2026-12-18"
-   },
-   "home_domain": "voice",
-   "domains": [
-    "voice",
-    "video"
-   ],
-   "health": "active",
-   "agent_score": 0,
-   "url": "https://github.com/wquguru/cicada"
-  },
-  {
-   "id": "inworld-voice-isolator",
-   "name": "Inworld Voice Isolator",
-   "kind": "model",
-   "source": {
-    "repo": "https://github.com/inworld-ai/voice-isolator"
-   },
-   "summary": {
-    "en": "Apache-2.0 48 kHz voice isolation models (64M offline and 58M real-time) for separating clean speech from background noise and mixed audio.",
-    "zh-TW": "Apache-2.0 授權的 48kHz 人聲分離模型（64M 離線版／58M 即時版），可從噪音與混音中抽出乾淨人聲"
-   },
-   "tasks": [
-    "audio.denoise"
-   ],
-   "interfaces": [
-    "library"
-   ],
-   "license": {
-    "spdx": "Apache-2.0",
-    "name": "Apache-2.0",
-    "class": "permissive",
-    "commercial_use": "yes"
-   },
-   "agent": {
-    "skills": false,
-    "mcp": false
-   },
-   "github": {
-    "stars": 713,
-    "last_push": "2026-12-16",
-    "created_at": "2026-11-16",
-    "latest_release": null,
-    "archived": false,
-    "language": "Python",
-    "license_detected": "Apache-2.0",
-    "description": "Voice isolation — separating clean speech from background noise and mixed audio."
-   },
-   "lifecycle": {
-    "status": "listed",
-    "since": "2026-12-18",
-    "history": [
-     {
-      "date": "2026-12-18",
-      "from": null,
-      "to": "listed",
-      "by": "@romanticamaj",
-      "reason": "Sub 2-month radar Top Pick; Gary approved (t24u)"
-     }
-    ]
-   },
-   "curation": {
-    "sources": [
-     {
-      "url": "https://github.com/inworld-ai/voice-isolator",
-      "author": "@romanticamaj",
-      "date": "2026-12-18",
-      "evidence": "Sub radar (2026-11-20 ai-infra); Gary approved batch add (t24u)."
-     }
-    ],
-    "verified_on": "2026-12-18"
-   },
-   "home_domain": "voice",
-   "domains": [
-    "voice",
-    "video"
-   ],
-   "health": "active",
-   "agent_score": 1,
-   "url": "https://github.com/inworld-ai/voice-isolator"
-  },
-  {
-   "id": "taiwan-tongues-asr-ce",
-   "name": "Taiwan Tongues ASR CE",
-   "kind": "model",
-   "source": {
-    "repo": "https://github.com/adi-gov-tw/Taiwan-Tongues-ASR-CE"
-   },
-   "summary": {
-    "en": "Open ASR for Taiwan's languages: Mandarin, Taiwanese Hokkien, Hakka and English, with training/fine-tuning scripts and offline + streaming API services",
-    "zh-TW": "台灣多元語言開源語音辨識：國語、台語、客語與英語，附訓練／微調流程與離線、即時 API 服務"
-   },
-   "tasks": [
-    "captions.asr"
-   ],
-   "interfaces": [
-    "library",
-    "http-api"
-   ],
-   "license": {
-    "spdx": "Apache-2.0",
-    "name": "Apache-2.0",
-    "class": "permissive",
-    "commercial_use": "yes"
-   },
-   "agent": {
-    "skills": false,
-    "mcp": false
-   },
-   "github": {
-    "stars": 128,
-    "last_push": "2026-12-18",
-    "created_at": "2025-10-01",
-    "latest_release": null,
-    "archived": false,
-    "language": "Python",
-    "license_detected": "Apache-2.0",
-    "description": "Taiwan Tongues ASR CE 是一個開源語音辨識（Automatic Speech Recognition, ASR）模型專案，專為台灣多元語言環境設計。 本模型支援 國語、台語、客語與英語，提供本地多語混合語音辨識，讓開發者與資訊服務業者可運用此開源模型進行 ASR 模型訓練、微調與發展在地化應用，以低成本、高效率進行 ASR 語音應用落地與智慧服務創新。 本專案為數位發展部數位產業署「114年數位產業跨域軟體基盤系統建置案」之實證成果之一，旨在推動台灣語音技術開源生態，協助資訊服務業者強化智慧應用能量，落實在地 AI 技術自主發展，由台灣大哥大執行與維護。"
-   },
-   "lifecycle": {
-    "status": "listed",
-    "since": "2026-12-28",
-    "history": [
-     {
-      "date": "2026-12-28",
-      "from": null,
-      "to": "listed",
-      "by": "@romanticamaj",
-      "reason": "Sub radar pick (2026-12-19 to 2026-12-28); Gary approved adding the recommended items (t45u)"
-     }
-    ]
-   },
-   "curation": {
-    "sources": [
-     {
-      "url": "https://github.com/adi-gov-tw/Taiwan-Tongues-ASR-CE",
-      "author": "@romanticamaj",
-      "date": "2026-12-28",
-      "evidence": "Recommended in Sub's radar candidate report for 2026-12-19 to 2026-12-28; Gary said 加 (t45u). Repo, stars and license checked via GitHub API on 2026-12-28."
-     }
-    ],
-    "verified_on": "2026-12-28"
-   },
-   "home_domain": "voice",
-   "domains": [
-    "voice",
-    "video"
-   ],
-   "health": "active",
-   "agent_score": 2,
-   "url": "https://github.com/adi-gov-tw/Taiwan-Tongues-ASR-CE"
   }
  ]
 }
